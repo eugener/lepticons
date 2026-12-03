@@ -9,7 +9,7 @@
 
 Icon toolkit for [Leptos](https://leptos.dev), powered by [Lucide](https://lucide.dev) icons. 2,000 icons, an embeddable picker, and animations -- shipped as `<Icon glyph=LucideGlyph::Search />`.
 
-**[Live demo & icon browser at lepticons.9bits.cc](https://lepticons.9bits.cc)**
+**[Live demo & icon browser at lepticons.9bits.dev](https://lepticons.9bits.dev)**
 
 <p align="center">
   <img src="docs/assets/drawicon.gif" alt="Stroke draw-in animation cycling through Lucide icons" width="320">
@@ -33,7 +33,7 @@ Icon toolkit for [Leptos](https://leptos.dev), powered by [Lucide](https://lucid
 | [`lepticons-data`](lepticons-data/) | Framework-agnostic data layer -- `LucideGlyph` enum, search, categories, 43 category features ([crates.io](https://crates.io/crates/lepticons-data), [docs.rs](https://docs.rs/lepticons-data)) |
 | [`lepticons-picker`](lepticons-picker/) | Embeddable icon picker -- search, grid, category filter, popover ([crates.io](https://crates.io/crates/lepticons-picker), [docs.rs](https://docs.rs/lepticons-picker)) |
 | [`lepticons-animate`](lepticons-animate/) | Icon animations -- stroke draw-in, spin, pulse, bounce, ping ([crates.io](https://crates.io/crates/lepticons-animate), [docs.rs](https://docs.rs/lepticons-animate)) |
-| [`demo`](demo/) | Demo app deployed to [lepticons.9bits.cc](https://lepticons.9bits.cc) |
+| [`demo`](demo/) | Demo app deployed to [lepticons.9bits.dev](https://lepticons.9bits.dev) |
 | [`codegen`](codegen/) | Code generator that reads Lucide SVGs and produces `lepticons-data/src/lucide_icon_data.rs` |
 
 Most users only need `lepticons`; it re-exports everything from `lepticons-data`. Depend on `lepticons-data` directly only if you want the icon enum + search without a Leptos rendering layer.

@@ -138,7 +138,7 @@ for glyph in lepticons::LucideGlyph::iter() { /* ... */ }
 
 ## Demo
 
-[lepticons.9bits.cc](https://lepticons.9bits.cc)
+[lepticons.9bits.dev](https://lepticons.9bits.dev)
 
 ## License
 

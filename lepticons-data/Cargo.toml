@@ -110,7 +110,7 @@ categories = ["graphics"]
 description = "Lucide icon data, search, and categories -- framework-agnostic core for the Lepticons toolkit."
 documentation = "https://docs.rs/lepticons-data"
 edition = "2021"
-homepage = "https://lepticons.9bits.cc"
+homepage = "https://lepticons.9bits.dev"
 keywords = [
     "icons",
     "lucide",

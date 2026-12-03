@@ -60,7 +60,7 @@ edition = "2021"
 description = "Lucide icon data, search, and categories -- framework-agnostic core for the Lepticons toolkit."
 license = "MIT"
 repository = "https://github.com/eugener/lepticons"
-homepage = "https://lepticons.9bits.cc"
+homepage = "https://lepticons.9bits.dev"
 
 [dependencies]
 strum = { workspace = true }

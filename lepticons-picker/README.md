@@ -212,7 +212,7 @@ Tailwind users: pass classes via `class`, `cell_class`, `kbd_class`, etc. Inline
 
 ## Demo
 
-[lepticons.9bits.cc/components](https://lepticons.9bits.cc/components) -- inline picker, popover trigger, live theming, keyboard nav, copy-as-code, and MRU.
+[lepticons.9bits.dev/components](https://lepticons.9bits.dev/components) -- inline picker, popover trigger, live theming, keyboard nav, copy-as-code, and MRU.
 
 ## License
 
