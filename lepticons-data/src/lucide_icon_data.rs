@@ -40,14 +40,6 @@ pub enum LucideGlyph {
         contributors = "it-is-not,jguddas,danielbayley,ericfennis,vichotech,karsa-mistmere"
     ))]
     ALargeSmall,
-    #[cfg(any(feature = "accessibility", feature = "medical"))]
-    #[strum(props(
-        svg = "<circle cx=\"16\" cy=\"4\" r=\"1\"></circle><path d=\"m18 19 1-7-6 1\"></path><path d=\"m5 8 3-3 5.5 3-2.36 3.5\"></path><path d=\"M4.24 14.5a5 5 0 0 0 6.88 6\"></path><path d=\"M13.76 17.5a5 5 0 0 0-6.88-6\"></path>",
-        categories = "accessibility,medical",
-        tags = "disability,disabled,dda,wheelchair",
-        contributors = "karsa-mistmere,jguddas"
-    ))]
-    Accessibility,
     #[cfg(any(feature = "medical", feature = "account", feature = "social"))]
     #[strum(props(
         svg = "<path d=\"M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2\"></path>",
@@ -433,7 +425,7 @@ pub enum LucideGlyph {
         feature = "files"
     ))]
     #[strum(props(
-        svg = "<path d=\"M14 4v4\"></path><path d=\"M16 17h6\"></path><path d=\"M18 4v4\"></path><path d=\"M19 14v6\"></path><path d=\"M2 8h20\"></path><path d=\"M22 11V6a2 2 0 00-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2h9\"></path>",
+        svg = "<path d=\"M14 4v4\"></path><path d=\"M16 17h6\"></path><path d=\"M18 4v4\"></path><path d=\"M19 14v6\"></path><path d=\"M2 8h20\"></path><path d=\"M22 11V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h9\"></path>",
         categories = "layout,design,development,files",
         tags = "application,app,window,gui,interface,modal,popup,menu bar,pane,executable,instance,integration,software,plus,add,new,create,+,increase,increment,extra,insert,addition,added,open,install,tab,expand",
         contributors = "vaporvee"
@@ -462,7 +454,7 @@ pub enum LucideGlyph {
     AppWindow,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M12 6.52V3a1 1 0 0 1 1-1h0\"></path><path d=\"M18.23 21A15 15 0 0 0 22 11a6 6 0 0 0-10-4.47A6 6 0 0 0 2 11a15.1 15.1 0 0 0 3.76 10 3 3 0 0 0 3.64.648 5.5 5.5 0 0 1 5.17 0A3 3 0 0 0 18.23 21\"></path>",
+        svg = "<path d=\"M12 6.52V3a1 1 0 0 1 1-1\"></path><path d=\"M18.23 21A15 15 0 0 0 22 11a6 6 0 0 0-10-4.47A6 6 0 0 0 2 11a15.1 15.1 0 0 0 3.76 10 3 3 0 0 0 3.64.648 5.5 5.5 0 0 1 5.17 0A3 3 0 0 0 18.23 21\"></path>",
         categories = "food-beverage",
         tags = "fruit,food,healthy,snack,nutrition,fresh,produce,grocery,organic,harvest,vitamin,red,green,juicy,sweet,tart,bite,orchard,plant,core,raw,diet",
         contributors = "karsa-mistmere"
@@ -470,7 +462,7 @@ pub enum LucideGlyph {
     Apple,
     #[cfg(any(feature = "files", feature = "mail"))]
     #[strum(props(
-        svg = "<path d=\"M12 13v8\"></path><path d=\"M20 8v11a2 2 0 01-2 2h-.343\"></path><path d=\"M4 8v11a2 2 0 002 2h.343\"></path><path d=\"m9 18 3 3 3-3\"></path><rect height=\"5\" rx=\"1\" width=\"20\" x=\"2\" y=\"3\"></rect>",
+        svg = "<path d=\"M12 13v8\"></path><path d=\"M20 8v11a2 2 0 0 1-2 2h-.343\"></path><path d=\"M4 8v11a2 2 0 0 0 2 2h.343\"></path><path d=\"m9 18 3 3 3-3\"></path><rect height=\"5\" rx=\"1\" width=\"20\" x=\"2\" y=\"3\"></rect>",
         categories = "files,mail",
         tags = "index,backup,box,storage,records,unarchive,email,download,save",
         contributors = "karsa-mistmere,ericfennis,danielbayley,bduffany"
@@ -478,7 +470,7 @@ pub enum LucideGlyph {
     ArchiveArrowDown,
     #[cfg(any(feature = "files", feature = "mail"))]
     #[strum(props(
-        svg = "<path d=\"M12 13v8\"></path><path d=\"M20 8v11a2 2 0 01-2 2h-2\"></path><path d=\"M4 8v11a2 2 0 002 2h2\"></path><path d=\"m9 16 3-3 3 3\"></path><rect height=\"5\" rx=\"1\" width=\"20\" x=\"2\" y=\"3\"></rect>",
+        svg = "<path d=\"M12 13v8\"></path><path d=\"M20 8v11a2 2 0 0 1-2 2h-2\"></path><path d=\"M4 8v11a2 2 0 0 0 2 2h2\"></path><path d=\"m9 16 3-3 3 3\"></path><rect height=\"5\" rx=\"1\" width=\"20\" x=\"2\" y=\"3\"></rect>",
         categories = "files,mail",
         tags = "index,backup,box,storage,records,unarchive",
         contributors = "karsa-mistmere,ericfennis,danielbayley"
@@ -958,7 +950,7 @@ pub enum LucideGlyph {
     AtSign,
     #[cfg(feature = "science")]
     #[strum(props(
-        svg = "<circle cx=\"12\" cy=\"12\" r=\"1\"></circle><path d=\"M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5Z\"></path><path d=\"M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5Z\"></path>",
+        svg = "<circle cx=\"12\" cy=\"12\" r=\"1\"></circle><path d=\"M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5\"></path><path d=\"M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5\"></path>",
         categories = "science",
         tags = "atomic,nuclear,physics,particle,element,molecule,electricity,energy,chemistry",
         contributors = "danielbayley,karsa-mistmere"
@@ -998,7 +990,7 @@ pub enum LucideGlyph {
     AudioWaveform,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M13.46 3.46a5 5 0 017.07 0 5 5 0 010 7.07c-1.20 1.20-2.38 2.89-2.61 4.57A8 8 0 118.88 6.08c1.68-.235 3.37-1.41 4.57-2.61\"></path><circle cx=\"10\" cy=\"14\" r=\"3\"></circle>",
+        svg = "<path d=\"M13.46 3.46a5 5 0 0 1 7.07 0 5 5 0 0 1 0 7.07c-1.20 1.20-2.38 2.89-2.61 4.57A8 8 0 1 1 8.88 6.08c1.68-.235 3.37-1.41 4.57-2.61\"></path><circle cx=\"10\" cy=\"14\" r=\"3\"></circle>",
         categories = "food-beverage",
         tags = "fruit,snack,meal,lunch,ingredient,cooking,cookery,kitchen,cuisine,eating,healthy,nutrition,diet,guacamole,mexican,green,pit,seed,half,produce,vegetarian,vegan,grocery,supermarket,toast,superfood,plant based,ripe",
         contributors = "danielbayley,devkamani9313,karsa-mistmere"
@@ -1030,7 +1022,7 @@ pub enum LucideGlyph {
     Axis3D,
     #[cfg(feature = "finance")]
     #[strum(props(
-        svg = "<path d=\"M12 4v16\"></path><path d=\"M18 20v-8a6 6 0 00-12 0v8\"></path>",
+        svg = "<path d=\"M12 4v16\"></path><path d=\"M18 20v-8a6 6 0 0 0-12 0v8\"></path>",
         categories = "finance",
         tags = "currency,money,cash,banknote,funds,finance,payment,balance,transaction,bill,invoice,receipt,fee,subscription,price,cost,amount,revenue,income,expense,banking,exchange,financial,economy,pricing,prices,monetization,azerbaijan,azn",
         contributors = "karsa-mistmere"
@@ -1062,7 +1054,7 @@ pub enum LucideGlyph {
     Bacon,
     #[cfg(any(feature = "shopping", feature = "finance"))]
     #[strum(props(
-        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"></path><path d=\"M12 7v10\"></path><path d=\"M15.4 10a4 4 0 1 0 0 4\"></path>",
+        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\"></path><path d=\"M12 7v10\"></path><path d=\"M15.4 10a4 4 0 1 0 0 4\"></path>",
         categories = "shopping,finance",
         tags = "discount,offer,sale,voucher,tag,monetization,marketing,finance,financial,exchange,transaction,payment,cents,dollar,usd,$,¢",
         contributors = "danielbayley"
@@ -1070,7 +1062,7 @@ pub enum LucideGlyph {
     BadgeCent,
     #[cfg(feature = "social")]
     #[strum(props(
-        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"></path><path d=\"m16 9-5.5 5.5L8 12\"></path>",
+        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\"></path><path d=\"m16 9-5.5 5.5L8 12\"></path>",
         categories = "social",
         tags = "seal,emblem,rosette,insignia,sticker,stamp,label,award,achievement,certification,official,status,starburst,scalloped,shape,checkmark,done,completed,finished,successful,confirmed,verified,validated,approved,accepted,correct,valid,ticked,task,todo,selected,okay,ok,enabled,premium,vip,exclusive,pro,guarantee,warranty",
         contributors = "karsa-mistmere,jguddas"
@@ -1078,7 +1070,7 @@ pub enum LucideGlyph {
     BadgeCheck,
     #[cfg(any(feature = "shopping", feature = "finance"))]
     #[strum(props(
-        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"></path><path d=\"M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8\"></path><path d=\"M12 18V6\"></path>",
+        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\"></path><path d=\"M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8\"></path><path d=\"M12 18V6\"></path>",
         categories = "shopping,finance",
         tags = "discount,offer,sale,voucher,tag,monetization,marketing,finance,financial,exchange,transaction,payment,usd,$",
         contributors = "karsa-mistmere,jguddas"
@@ -1086,7 +1078,7 @@ pub enum LucideGlyph {
     BadgeDollarSign,
     #[cfg(any(feature = "shopping", feature = "finance"))]
     #[strum(props(
-        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"></path><path d=\"M7 12h5\"></path><path d=\"M15 9.4a4 4 0 1 0 0 5.2\"></path>",
+        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\"></path><path d=\"M7 12h5\"></path><path d=\"M15 9.4a4 4 0 1 0 0 5.2\"></path>",
         categories = "shopping,finance",
         tags = "currency,money,cash,banknote,funds,finance,payment,balance,transaction,bill,invoice,receipt,fee,subscription,price,cost,amount,revenue,income,expense,banking,exchange,financial,economy,pricing,prices,monetization,discount,offer,sale,voucher,tag,marketing,€",
         contributors = "danielbayley"
@@ -1094,7 +1086,7 @@ pub enum LucideGlyph {
     BadgeEuro,
     #[cfg(any(feature = "account", feature = "social"))]
     #[strum(props(
-        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"></path><line x1=\"12\" x2=\"12\" y1=\"8\" y2=\"12\"></line><line x1=\"12\" x2=\"12.01\" y1=\"16\" y2=\"16\"></line>",
+        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\"></path><line x1=\"12\" x2=\"12\" y1=\"8\" y2=\"12\"></line><line x1=\"12\" x2=\"12.01\" y1=\"16\" y2=\"16\"></line>",
         categories = "account,social",
         tags = "seal,emblem,rosette,insignia,sticker,stamp,label,award,achievement,certification,official,status,starburst,scalloped,shape,alert,warning,danger,caution,notice,error,risk,concern,hazard,exclamation mark,exclamation point,!,critical,urgent,severity,punctuation,symbol,security,safety,issue",
         contributors = "karsa-mistmere,jguddas"
@@ -1102,7 +1094,7 @@ pub enum LucideGlyph {
     BadgeExclamationPoint,
     #[cfg(any(feature = "shopping", feature = "finance"))]
     #[strum(props(
-        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"></path><path d=\"M8 8h8\"></path><path d=\"M8 12h8\"></path><path d=\"m13 17-5-1h1a4 4 0 0 0 0-8\"></path>",
+        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\"></path><path d=\"M8 8h8\"></path><path d=\"M8 12h8\"></path><path d=\"m13 17-5-1h1a4 4 0 0 0 0-8\"></path>",
         categories = "shopping,finance",
         tags = "discount,offer,sale,voucher,tag,monetization,marketing,finance,financial,exchange,transaction,payment,inr,₹",
         contributors = "danielbayley"
@@ -1115,7 +1107,7 @@ pub enum LucideGlyph {
         feature = "social"
     ))]
     #[strum(props(
-        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"></path><line x1=\"12\" x2=\"12\" y1=\"16\" y2=\"12\"></line><line x1=\"12\" x2=\"12.01\" y1=\"8\" y2=\"8\"></line>",
+        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\"></path><line x1=\"12\" x2=\"12\" y1=\"16\" y2=\"12\"></line><line x1=\"12\" x2=\"12.01\" y1=\"8\" y2=\"8\"></line>",
         categories = "letters-digits,account,accessibility,social",
         tags = "seal,emblem,rosette,insignia,sticker,stamp,label,award,achievement,certification,official,status,starburst,scalloped,shape,alphabet,character,text,font,typography,help",
         contributors = "karsa-mistmere,jguddas"
@@ -1123,7 +1115,7 @@ pub enum LucideGlyph {
     BadgeInfo,
     #[cfg(any(feature = "shopping", feature = "finance"))]
     #[strum(props(
-        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"></path><path d=\"m9 8 3 3v7\"></path><path d=\"m12 11 3-3\"></path><path d=\"M9 12h6\"></path><path d=\"M9 16h6\"></path>",
+        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\"></path><path d=\"m9 8 3 3v7\"></path><path d=\"m12 11 3-3\"></path><path d=\"M9 12h6\"></path><path d=\"M9 16h6\"></path>",
         categories = "shopping,finance",
         tags = "currency,money,cash,banknote,funds,finance,payment,balance,transaction,bill,invoice,receipt,fee,subscription,price,cost,amount,revenue,income,expense,banking,exchange,financial,economy,pricing,prices,monetization,discount,offer,sale,voucher,tag,marketing,jpy,¥",
         contributors = "danielbayley"
@@ -1131,7 +1123,7 @@ pub enum LucideGlyph {
     BadgeJapaneseYen,
     #[cfg(feature = "social")]
     #[strum(props(
-        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"></path><line x1=\"8\" x2=\"16\" y1=\"12\" y2=\"12\"></line>",
+        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\"></path><line x1=\"8\" x2=\"16\" y1=\"12\" y2=\"12\"></line>",
         categories = "social",
         tags = "seal,emblem,rosette,insignia,sticker,stamp,label,award,achievement,certification,official,status,starburst,scalloped,shape,minus,remove,delete,cancel,erase,subtract,reduce,clear,exclude,-",
         contributors = "karsa-mistmere,jguddas"
@@ -1139,7 +1131,7 @@ pub enum LucideGlyph {
     BadgeMinus,
     #[cfg(any(feature = "finance", feature = "shopping", feature = "math"))]
     #[strum(props(
-        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"></path><path d=\"m15 9-6 6\"></path><path d=\"M9 9h.01\"></path><path d=\"M15 15h.01\"></path>",
+        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\"></path><path d=\"m15 9-6 6\"></path><path d=\"M9 9h.01\"></path><path d=\"M15 15h.01\"></path>",
         categories = "finance,shopping,math",
         tags = "seal,emblem,rosette,insignia,sticker,stamp,label,award,achievement,certification,official,status,starburst,scalloped,shape,discount,sale,offer,deal,markdown,savings,reduction,rate,interest,tax,ratio,fraction,proportion,percentage,%,marketing,reduced,price tag,sell,selling,promotion,promo",
         contributors = "karsa-mistmere,jguddas"
@@ -1147,7 +1139,7 @@ pub enum LucideGlyph {
     BadgePercent,
     #[cfg(feature = "social")]
     #[strum(props(
-        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"></path><line x1=\"12\" x2=\"12\" y1=\"8\" y2=\"16\"></line><line x1=\"8\" x2=\"16\" y1=\"12\" y2=\"12\"></line>",
+        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\"></path><line x1=\"12\" x2=\"12\" y1=\"8\" y2=\"16\"></line><line x1=\"8\" x2=\"16\" y1=\"12\" y2=\"12\"></line>",
         categories = "social",
         tags = "seal,emblem,rosette,insignia,sticker,stamp,label,award,achievement,certification,official,status,starburst,scalloped,shape,plus,add,new,create,+,increase,increment,extra,insert,addition,added",
         contributors = "karsa-mistmere,jguddas"
@@ -1155,7 +1147,7 @@ pub enum LucideGlyph {
     BadgePlus,
     #[cfg(any(feature = "shopping", feature = "finance"))]
     #[strum(props(
-        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"></path><path d=\"M8 12h4\"></path><path d=\"M10 16V9.5a2.5 2.5 0 0 1 5 0\"></path><path d=\"M8 16h7\"></path>",
+        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\"></path><path d=\"M8 12h4\"></path><path d=\"M10 16V9.5a2.5 2.5 0 0 1 5 0\"></path><path d=\"M8 16h7\"></path>",
         categories = "shopping,finance",
         tags = "discount,offer,sale,voucher,tag,monetization,marketing,finance,financial,exchange,transaction,payment,british,gbp,£",
         contributors = "danielbayley"
@@ -1163,7 +1155,7 @@ pub enum LucideGlyph {
     BadgePoundSterling,
     #[cfg(any(feature = "accessibility", feature = "social"))]
     #[strum(props(
-        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"></path><path d=\"M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5\"></path><path d=\"M12 17h.01\"></path>",
+        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\"></path><path d=\"M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5\"></path><path d=\"M12 17h.01\"></path>",
         categories = "accessibility,social",
         tags = "seal,emblem,rosette,insignia,sticker,stamp,label,award,achievement,certification,official,status,starburst,scalloped,shape,help,assistance,support,guide,tutorial,manual,faq,hint,query,unknown,unidentified,unspecified,uncertain,unsure,doubt,undetermined,missing,to be determined,mystery,question,question mark,?,quiz,inquiry,enquiry,ask,punctuation,symbol",
         contributors = "karsa-mistmere,jguddas"
@@ -1171,7 +1163,7 @@ pub enum LucideGlyph {
     BadgeQuestionMark,
     #[cfg(any(feature = "shopping", feature = "finance"))]
     #[strum(props(
-        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"></path><path d=\"M9 16h5\"></path><path d=\"M9 12h5a2 2 0 1 0 0-4h-3v9\"></path>",
+        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\"></path><path d=\"M9 16h5\"></path><path d=\"M9 12h5a2 2 0 1 0 0-4h-3v9\"></path>",
         categories = "shopping,finance",
         tags = "discount,offer,sale,voucher,tag,monetization,marketing,finance,financial,exchange,transaction,payment,rub,₽",
         contributors = "danielbayley"
@@ -1179,7 +1171,7 @@ pub enum LucideGlyph {
     BadgeRussianRuble,
     #[cfg(any(feature = "shopping", feature = "finance"))]
     #[strum(props(
-        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"></path><path d=\"M11 17V8h4\"></path><path d=\"M11 12h3\"></path><path d=\"M9 16h4\"></path>",
+        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\"></path><path d=\"M11 17V8h4\"></path><path d=\"M11 12h3\"></path><path d=\"M9 16h4\"></path>",
         categories = "shopping,finance",
         tags = "discount,offer,sale,voucher,tag,monetization,marketing,finance,financial,exchange,transaction,payment,chf,₣",
         contributors = "danielbayley"
@@ -1195,7 +1187,7 @@ pub enum LucideGlyph {
     BadgeTurkishLira,
     #[cfg(feature = "social")]
     #[strum(props(
-        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"></path><line x1=\"15\" x2=\"9\" y1=\"9\" y2=\"15\"></line><line x1=\"9\" x2=\"15\" y1=\"9\" y2=\"15\"></line>",
+        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\"></path><line x1=\"15\" x2=\"9\" y1=\"9\" y2=\"15\"></line><line x1=\"9\" x2=\"15\" y1=\"9\" y2=\"15\"></line>",
         categories = "social",
         tags = "seal,emblem,rosette,insignia,sticker,stamp,label,award,achievement,certification,official,status,starburst,scalloped,shape,x,remove,delete,cancel,clear,close,discard,dismiss,erase,abort,reject,canceled,cancelled,cancellation,cross,times,ex,×,deny,decline,refuse,disabled,failed,unavailable,error,lost",
         contributors = "karsa-mistmere,jguddas"
@@ -1203,7 +1195,7 @@ pub enum LucideGlyph {
     BadgeX,
     #[cfg(any(feature = "account", feature = "social", feature = "shapes"))]
     #[strum(props(
-        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"></path>",
+        svg = "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\"></path>",
         categories = "account,social,shapes",
         tags = "seal,emblem,rosette,insignia,sticker,stamp,label,award,achievement,certification,official,status,starburst,scalloped,shape",
         contributors = "karsa-mistmere,jguddas"
@@ -1219,7 +1211,7 @@ pub enum LucideGlyph {
     BaggageClaim,
     #[cfg(any(feature = "buildings", feature = "home", feature = "travel"))]
     #[strum(props(
-        svg = "<path d=\"M12 8v14\"></path><path d=\"M16 15v7\"></path><path d=\"M18 15V8A6 6 0 006 8h12\"></path><path d=\"M20 15v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5\"></path><path d=\"M3 15h18\"></path><path d=\"M6 8v7\"></path><path d=\"M8 15v7\"></path>",
+        svg = "<path d=\"M12 8v14\"></path><path d=\"M16 15v7\"></path><path d=\"M18 15V8A6 6 0 0 0 6 8h12\"></path><path d=\"M20 15v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-5\"></path><path d=\"M3 15h18\"></path><path d=\"M6 8v7\"></path><path d=\"M8 15v7\"></path>",
         categories = "buildings,home,travel",
         tags = "accommodation,architecture,balustrade,booking,building,building management,home,home design,hotel,outdoor,patio,property,railing,real estate,terrace,veranda",
         contributors = "AJAyanbisi,karsa-mistmere"
@@ -1251,7 +1243,7 @@ pub enum LucideGlyph {
     Ban,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M4 13c3.5-2 8-2 10 2a5.5 5.5 0 0 1 8 5\"></path><path d=\"M5.15 17.89c5.52-1.52 8.65-6.89 7-12C11.55 4 11.5 2 13 2c3.22 0 5 5.5 5 8 0 6.5-4.2 12-10.49 12C5.11 22 2 22 2 20c0-1.5 1.14-1.55 3.15-2.11Z\"></path>",
+        svg = "<path d=\"M4 13c3.5-2 8-2 10 2a5.5 5.5 0 0 1 8 5\"></path><path d=\"M5.15 17.89c5.52-1.52 8.65-6.89 7-12C11.55 4 11.5 2 13 2c3.22 0 5 5.5 5 8 0 6.5-4.2 12-10.49 12C5.11 22 2 22 2 20c0-1.5 1.14-1.55 3.15-2.11\"></path>",
         categories = "food-beverage",
         tags = "fruit,food",
         contributors = "karsa-mistmere"
@@ -1323,7 +1315,7 @@ pub enum LucideGlyph {
     Barcode,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M10.5 2a34.5 34.5 0 000 20\"></path><path d=\"M13.5 2a34.5 34.5 0 010 20\"></path><path d=\"M4.67 17h14.67\"></path><path d=\"M4.67 7h14.67\"></path><path d=\"M6.23 3.06a19 19 0 000 17.88A2 2 0 008 22h8a2 2 0 001.77-1.06 19 19 0 000-17.88A2 2 0 0016 2H8a2 2 0 00-1.77 1.06\"></path>",
+        svg = "<path d=\"M10.5 2a34.5 34.5 0 0 0 0 20\"></path><path d=\"M13.5 2a34.5 34.5 0 0 1 0 20\"></path><path d=\"M4.67 17h14.67\"></path><path d=\"M4.67 7h14.67\"></path><path d=\"M6.23 3.06a19 19 0 0 0 0 17.88A2 2 0 0 0 8 22h8a2 2 0 0 0 1.77-1.06 19 19 0 0 0 0-17.88A2 2 0 0 0 16 2H8a2 2 0 0 0-1.77 1.06\"></path>",
         categories = "food-beverage",
         tags = "keg,drum,tank,wine,beer,oak,wood,firkin,hogshead,kilderkin,barrique,solera,aging,whiskey,brewery,distillery,winery,vineyard",
         contributors = "karsa-mistmere,jamiemlaw"
@@ -1331,7 +1323,7 @@ pub enum LucideGlyph {
     Barrel,
     #[cfg(any(feature = "sports", feature = "gaming"))]
     #[strum(props(
-        svg = "<circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"M2 12A10 10 0 0012 2\"></path><path d=\"M22 12a10 10 0 00-10 10\"></path><path d=\"m11.5 8.5-2-2\"></path><path d=\"m14.5 17.5-2-2\"></path><path d=\"m17.5 14.5-2-2\"></path><path d=\"m8.5 11.5-2-2\"></path>",
+        svg = "<circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"M2 12A10 10 0 0 0 12 2\"></path><path d=\"M22 12a10 10 0 0 0-10 10\"></path><path d=\"m11.5 8.5-2-2\"></path><path d=\"m14.5 17.5-2-2\"></path><path d=\"m17.5 14.5-2-2\"></path><path d=\"m8.5 11.5-2-2\"></path>",
         categories = "sports,gaming",
         tags = "home run,pitcher,bat,innings,rounders,softball,diamond,catcher",
         contributors = "danielbayley,karsa-mistmere"
@@ -1347,7 +1339,7 @@ pub enum LucideGlyph {
     Baseline,
     #[cfg(any(feature = "sports", feature = "gaming"))]
     #[strum(props(
-        svg = "<path d=\"M19 4.9 5 19.1\"></path><path d=\"M2 12A10 10 0 0012 2\"></path><path d=\"M22 12a10 10 0 00-10 10\"></path><path d=\"m5 4.9 14 14.2\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
+        svg = "<path d=\"M19 4.9 5 19.1\"></path><path d=\"M2 12A10 10 0 0 0 12 2\"></path><path d=\"M22 12a10 10 0 0 0-10 10\"></path><path d=\"m5 4.9 14 14.2\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
         categories = "sports,gaming",
         tags = "bounce,hoop,netball,court,dribble,slam dunk,alley-oop,team,score,nba",
         contributors = "danielbayley,karsa-mistmere"
@@ -1411,7 +1403,7 @@ pub enum LucideGlyph {
     BatteryPlus,
     #[cfg(feature = "devices")]
     #[strum(props(
-        svg = "<path d=\"M 22 14 L 22 10\"></path><rect height=\"12\" rx=\"2\" width=\"16\" x=\"2\" y=\"6\"></rect>",
+        svg = "<path d=\"M22 14v-4\"></path><rect height=\"12\" rx=\"2\" width=\"16\" x=\"2\" y=\"6\"></rect>",
         categories = "devices",
         tags = "power,electricity,energy,accumulator,charge",
         contributors = "colebemis,ericfennis,johnletey,jguddas"
@@ -1419,7 +1411,7 @@ pub enum LucideGlyph {
     Battery,
     #[cfg(any(feature = "travel", feature = "sports", feature = "gaming"))]
     #[strum(props(
-        svg = "<circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"M19.07 4.93A10 4 135 004.93 19.07 10 4 135 0019.07 4.93\"></path>",
+        svg = "<circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"M19.07 4.93A10 4 135 0 0 4.93 19.07 10 4 135 0 0 19.07 4.93\"></path>",
         categories = "travel,sports,gaming",
         tags = "inflatable,summer,holiday,vacation,seaside,toys,kids,children,play,pool",
         contributors = "danielbayley,karsa-mistmere"
@@ -1435,7 +1427,7 @@ pub enum LucideGlyph {
     Beaker,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M9 9c-.64.64-1.52.954-2.40 1.16A6 6 0 0 0 8 22a13.96 13.96 0 0 0 9.9-4.1\"></path><path d=\"M10.75 5.09A6 6 0 0 1 22 8c0 2.41-.61 4.68-1.68 6.66\"></path><path d=\"M5.34 10.62a4 4 0 0 0 6.48 1.20M10.62 5.34a4.01 4.01 0 0 1 2.03 2.04\"></path><line x1=\"2\" x2=\"22\" y1=\"2\" y2=\"22\"></line>",
+        svg = "<path d=\"M9 9c-.64.64-1.52.954-2.40 1.16A6 6 0 0 0 8 22a13.96 13.96 0 0 0 9.9-4.1\"></path><path d=\"M10.75 5.09A6 6 0 0 1 22 8c0 2.41-.61 4.68-1.68 6.66\"></path><path d=\"M5.34 10.62a4 4 0 0 0 6.48 1.20M10.62 5.34a4 4 0 0 1 2.03 2.04\"></path><line x1=\"2\" x2=\"22\" y1=\"2\" y2=\"22\"></line>",
         categories = "food-beverage",
         tags = "legume,soy,food,seed,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,soy free,allergy,intolerance,diet",
         contributors = "karsa-mistmere,ericfennis"
@@ -1443,7 +1435,7 @@ pub enum LucideGlyph {
     BeanOff,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M10.16 6.59C9.95 7.47 9.64 8.36 9 9c-.64.64-1.52.954-2.40 1.16A6 6 0 0 0 8 22c7.73 0 14-6.26 14-14a6 6 0 0 0-11.83-1.40Z\"></path><path d=\"M5.34 10.62a4 4 0 1 0 5.27-5.28\"></path>",
+        svg = "<path d=\"M10.16 6.59C9.95 7.47 9.64 8.36 9 9s-1.52.954-2.40 1.16A6 6 0 0 0 8 22c7.73 0 14-6.26 14-14a6 6 0 0 0-11.83-1.40\"></path><path d=\"M5.34 10.62a4 4 0 1 0 5.27-5.28\"></path>",
         categories = "food-beverage",
         tags = "legume,soy,food,seed",
         contributors = "karsa-mistmere,jguddas"
@@ -1491,7 +1483,7 @@ pub enum LucideGlyph {
     Beef,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M13 13v5\"></path><path d=\"M17 11.47V8\"></path><path d=\"M17 11h1a3 3 0 0 1 2.74 4.21\"></path><path d=\"m2 2 20 20\"></path><path d=\"M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-3\"></path><path d=\"M7.53 7.53C6.76 7.64 6.15 8 5.5 8a2.5 2.5 0 0 1-1.76-4.26\"></path><path d=\"M8.72 3.20C9.30 2.76 9.88 2 11 2c1.56 0 2 1.5 3 1.5s1.72-.5 2.5-.5a1 1 0 1 1 0 5c-.78 0-1.5-.5-2.5-.5a3.14 3.14 0 0 0-.842.12\"></path><path d=\"M9 14.6V18\"></path>",
+        svg = "<path d=\"M13 13v5\"></path><path d=\"M17 11.47V8\"></path><path d=\"M17 11h1a3 3 0 0 1 2.74 4.21\"></path><path d=\"m2 2 20 20\"></path><path d=\"M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-3\"></path><path d=\"M7.53 7.53C6.76 7.64 6.15 8 5.5 8a2.5 2.5 0 0 1-1.76-4.26\"></path><path d=\"M8.72 3.20C9.30 2.76 9.88 2 11 2c1.56 0 2 1.5 3 1.5s1.72-.5 2.5-.5a1 1 0 1 1 0 5c-.78 0-1.5-.5-2.5-.5a3.2 3.2 0 0 0-.842.12\"></path><path d=\"M9 14.6V18\"></path>",
         categories = "food-beverage",
         tags = "alcohol,bar,beverage,brewery,drink,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line",
         contributors = "karsa-mistmere,ericfennis,jguddas"
@@ -1499,7 +1491,7 @@ pub enum LucideGlyph {
     BeerOff,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M17 11h1a3 3 0 0 1 0 6h-1\"></path><path d=\"M9 12v6\"></path><path d=\"M13 12v6\"></path><path d=\"M14 7.5c-1 0-1.44.5-3 .5s-2-.5-3-.5-1.72.5-2.5.5a2.5 2.5 0 0 1 0-5c.78 0 1.57.5 2.5.5S9.44 2 11 2s2 1.5 3 1.5 1.72-.5 2.5-.5a2.5 2.5 0 0 1 0 5c-.78 0-1.5-.5-2.5-.5Z\"></path><path d=\"M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8\"></path>",
+        svg = "<path d=\"M17 11h1a3 3 0 0 1 0 6h-1\"></path><path d=\"M9 12v6\"></path><path d=\"M13 12v6\"></path><path d=\"M14 7.5c-1 0-1.44.5-3 .5s-2-.5-3-.5-1.72.5-2.5.5a2.5 2.5 0 0 1 0-5c.78 0 1.57.5 2.5.5S9.44 2 11 2s2 1.5 3 1.5 1.72-.5 2.5-.5a2.5 2.5 0 0 1 0 5c-.78 0-1.5-.5-2.5-.5\"></path><path d=\"M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8\"></path>",
         categories = "food-beverage",
         tags = "alcohol,bar,beverage,brewery,drink",
         contributors = "karsa-mistmere,ericfennis"
@@ -1507,7 +1499,7 @@ pub enum LucideGlyph {
     Beer,
     #[cfg(feature = "finance")]
     #[strum(props(
-        svg = "<path d=\"M3 16 L13 16\"></path><path d=\"M6 12h9a4 4 0 0 1 0 8H7a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h7\"></path>",
+        svg = "<path d=\"M3 16h10\"></path><path d=\"M6 12h9a4 4 0 0 1 0 8H7a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h7\"></path>",
         categories = "finance",
         tags = "currency,money,cash,banknote,funds,finance,payment,balance,transaction,bill,invoice,receipt,fee,subscription,price,cost,amount,revenue,income,expense,banking,exchange,financial,economy,pricing,prices,monetization,byn,iso4217,fiat,localization,checkout,wallet,exchange-rate",
         contributors = "js-best"
@@ -1515,7 +1507,7 @@ pub enum LucideGlyph {
     BelarusianRuble,
     #[cfg(any(feature = "account", feature = "notifications"))]
     #[strum(props(
-        svg = "<path d=\"M10.26 21a2 2 0 0 0 3.46 0\"></path><path d=\"m15 8 2 2 4-4\"></path><path d=\"M16.86 4.48A6 6 0 0 0 6 8C6 12.49 4.58 13.95 3.26 15.32\"></path><path d=\"M3.26 15.32A1 1 0 0 0 4 17H20A1 1 0 0 0 20.74 15.32C20.20 14.77 19.66 14.21 19.20 13.45\"></path>",
+        svg = "<path d=\"M10.26 21a2 2 0 0 0 3.46 0\"></path><path d=\"m15 8 2 2 4-4\"></path><path d=\"M16.86 4.48A6 6 0 0 0 6 8c0 4.49-1.41 5.95-2.73 7.32\"></path><path d=\"M3.26 15.32A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.67c-.531-.548-1.07-1.10-1.53-1.87\"></path>",
         categories = "account,notifications",
         tags = "alarm,notification,sound,reminder,checkmark,done,completed,finished,successful,confirmed,verified,validated,approved,accepted,correct,valid,ticked,task,todo,selected,okay,ok,enabled",
         contributors = "colebemis,csandman,ericfennis,danielbayley,pettelau"
@@ -1617,14 +1609,6 @@ pub enum LucideGlyph {
         contributors = "karsa-mistmere"
     ))]
     BicepsFlexed,
-    #[cfg(feature = "transportation")]
-    #[strum(props(
-        svg = "<circle cx=\"18.5\" cy=\"17.5\" r=\"3.5\"></circle><circle cx=\"5.5\" cy=\"17.5\" r=\"3.5\"></circle><circle cx=\"15\" cy=\"5\" r=\"1\"></circle><path d=\"M12 17.5V14l-3-3 4-3 2 3h2\"></path>",
-        categories = "transportation",
-        tags = "bicycle,transport,trip",
-        contributors = "ahtohbi4,ericfennis,Andreto,csandman,jguddas,karsa-mistmere"
-    ))]
-    Bike,
     #[cfg(any(feature = "text", feature = "development"))]
     #[strum(props(
         svg = "<rect height=\"6\" rx=\"2\" width=\"4\" x=\"14\" y=\"14\"></rect><rect height=\"6\" rx=\"2\" width=\"4\" x=\"6\" y=\"4\"></rect><path d=\"M6 20h4\"></path><path d=\"M14 10h4\"></path><path d=\"M6 14h2v6\"></path><path d=\"M14 4h2v6\"></path>",
@@ -1635,7 +1619,7 @@ pub enum LucideGlyph {
     Binary,
     #[cfg(any(feature = "navigation", feature = "nature", feature = "travel"))]
     #[strum(props(
-        svg = "<path d=\"M10 10h4\"></path><path d=\"M19 7V4a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3\"></path><path d=\"M20 21a2 2 0 0 0 2-2v-3.85c0-1.39-2-2.96-2-4.82V8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v11a2 2 0 0 0 2 2z\"></path><path d=\"M 22 16 L 2 16\"></path><path d=\"M4 21a2 2 0 0 1-2-2v-3.85c0-1.39 2-2.96 2-4.82V8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v11a2 2 0 0 1-2 2z\"></path><path d=\"M9 7V4a1 1 0 0 0-1-1H6a1 1 0 0 0-1 1v3\"></path>",
+        svg = "<path d=\"M10 10h4\"></path><path d=\"M19 7V4a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3\"></path><path d=\"M20 21a2 2 0 0 0 2-2v-3.85c0-1.39-2-2.96-2-4.82V8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v11a2 2 0 0 0 2 2z\"></path><path d=\"M22 16H2\"></path><path d=\"M4 21a2 2 0 0 1-2-2v-3.85c0-1.39 2-2.96 2-4.82V8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v11a2 2 0 0 1-2 2z\"></path><path d=\"M9 7V4a1 1 0 0 0-1-1H6a1 1 0 0 0-1 1v3\"></path>",
         categories = "navigation,nature,travel",
         tags = "field glasses,lorgnette,pince-nez,observation,sightseeing,nature,wildlife,birdwatching,scouting,surveillance,search,discovery,monitoring,lookout,viewpoint,travel,tourism,research",
         contributors = "karsa-mistmere"
@@ -1643,7 +1627,7 @@ pub enum LucideGlyph {
     Binoculars,
     #[cfg(feature = "science")]
     #[strum(props(
-        svg = "<circle cx=\"12\" cy=\"11.9\" r=\"2\"></circle><path d=\"M6.7 3.4c-.9 2.5 0 5.2 2.2 6.7C6.5 9 3.7 9.6 2 11.6\"></path><path d=\"m8.9 10.1 1.4.8\"></path><path d=\"M17.3 3.4c.9 2.5 0 5.2-2.2 6.7 2.4-1.2 5.2-.6 6.9 1.5\"></path><path d=\"m15.1 10.1-1.4.8\"></path><path d=\"M16.7 20.8c-2.6-.4-4.6-2.6-4.7-5.3-.2 2.6-2.1 4.8-4.7 5.2\"></path><path d=\"M12 13.9v1.6\"></path><path d=\"M13.5 5.4c-1-.2-2-.2-3 0\"></path><path d=\"M17 16.4c.7-.7 1.2-1.6 1.5-2.5\"></path><path d=\"M5.5 13.9c.3.9.8 1.8 1.5 2.5\"></path>",
+        svg = "<circle cx=\"12\" cy=\"11.9\" r=\"2\"></circle><path d=\"M6.7 3.4c-.9 2.5 0 5.2 2.2 6.7C6.5 9 3.7 9.6 2 11.6\"></path><path d=\"m8.9 10.1 1.4.8\"></path><path d=\"M17.3 3.4c.9 2.5 0 5.2-2.2 6.7 2.4-1.2 5.2-.6 6.9 1.5\"></path><path d=\"m15.1 10.1-1.4.8\"></path><path d=\"M16.7 20.8c-2.6-.4-4.6-2.6-4.7-5.3-.2 2.6-2.1 4.8-4.7 5.2\"></path><path d=\"M12 13.9v1.6\"></path><path d=\"M13.5 5.4q-1.5-.3-3 0\"></path><path d=\"M17 16.4c.7-.7 1.2-1.6 1.5-2.5\"></path><path d=\"M5.5 13.9c.3.9.8 1.8 1.5 2.5\"></path>",
         categories = "science",
         tags = "fallout,waste,biology,chemistry,chemical,element",
         contributors = "karsa-mistmere,danielbayley,ericfennis"
@@ -1739,7 +1723,7 @@ pub enum LucideGlyph {
     Bluetooth,
     #[cfg(any(feature = "tools", feature = "home"))]
     #[strum(props(
-        svg = "<path d=\"M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z\"></path><circle cx=\"12\" cy=\"12\" r=\"4\"></circle>",
+        svg = "<path d=\"M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16\"></path><circle cx=\"12\" cy=\"12\" r=\"4\"></circle>",
         categories = "tools,home",
         tags = "nut,screw,settings,preferences,configuration,controls,edit,diy,fixed,build,construction,parts",
         contributors = "danielbayley"
@@ -1792,7 +1776,7 @@ pub enum LucideGlyph {
         feature = "education"
     ))]
     #[strum(props(
-        svg = "<path d=\"M10 2v7.75a.25.25 0 00.40.195l2.28-1.83a.5.5 0 01.62 0l2.28 1.83A.25.25 0 0016 9.75V2\"></path><path d=\"M4 19.5v-15A2.5 2.5 0 016.5 2H19a1 1 0 011 1v18a1 1 0 01-1 1H6.5a1 1 0 010-5H20\"></path>",
+        svg = "<path d=\"M10 2v7.75a.25.25 0 0 0 .407.19l2.28-1.83a.5.5 0 0 1 .627 0l2.28 1.83A.25.25 0 0 0 16 9.75V2\"></path><path d=\"M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20\"></path>",
         categories = "text,development,gaming,education",
         tags = "reading,paperback,booklet,magazine,leaflet,pamphlet,tome,library,writing,written,writer,author,story,script,fiction,novel,information,knowledge,education,high school,university,college,academy,student,study,learning,homework,research,documentation,dictionary,saved,later,future,reference,index,code,coding,version control,git,repository",
         contributors = "danielbayley,karsa-mistmere"
@@ -1913,7 +1897,7 @@ pub enum LucideGlyph {
         feature = "education"
     ))]
     #[strum(props(
-        svg = "<path d=\"M12 5v16\"></path><path d=\"m16 12 2 2 4-4\"></path><path d=\"M22 6V5a2 2 0 00-1.99-2L16 3.00A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.99 2H8a5 5 0 014 2 5 5 0 014-2h4.00A2 2 0 0022 17v-1.34\"></path>",
+        svg = "<path d=\"M12 5v16\"></path><path d=\"m16 12 2 2 4-4\"></path><path d=\"M22 6V5a2 2 0 0 0-1.99-2L16 3.00A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.99 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2h4.00A2 2 0 0 0 22 17v-1.34\"></path>",
         categories = "text,development,gaming,education",
         tags = "reading,paperback,booklet,magazine,leaflet,pamphlet,tome,library,writing,written,writer,author,story,script,fiction,novel,information,knowledge,education,high school,university,college,academy,student,study,learning,homework,research,documentation,pages,screenplay,revealed,blank,plain,checkmark,done,completed,finished,successful,confirmed,verified,validated,approved,accepted,correct,valid,ticked,task,todo,selected,okay,ok,enabled,read,authored,published,informed,knowledgeable,educated,schooled,examined,tested,marked,passed,graduated,studied,learned,lesson,researched,documented,plain language,true,truth,corrected",
         contributors = "schmidt-oliver,karsa-mistmere,ericfennis"
@@ -1921,7 +1905,7 @@ pub enum LucideGlyph {
     BookOpenCheck,
     #[cfg(any(feature = "text", feature = "development", feature = "education"))]
     #[strum(props(
-        svg = "<path d=\"M12 5v16\"></path><path d=\"M16 13h2\"></path><path d=\"M16 9h2\"></path><path d=\"M20.00 19A2 2 0 0022 17V5a2 2 0 00-1.99-2L16 3.00A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.99 2H8a5 5 0 014 2 5 5 0 014-2z\"></path><path d=\"M6 13h2\"></path><path d=\"M6 9h2\"></path>",
+        svg = "<path d=\"M12 5v16\"></path><path d=\"M16 13h2\"></path><path d=\"M16 9h2\"></path><path d=\"M20.00 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.99-2L16 3.00A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.99 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z\"></path><path d=\"M6 13h2\"></path><path d=\"M6 9h2\"></path>",
         categories = "text,development,education",
         tags = "reading,paperback,booklet,magazine,leaflet,pamphlet,tome,library,writing,written,writer,author,story,script,fiction,novel,information,knowledge,education,high school,university,college,academy,student,study,learning,homework,research,documentation,pages,screenplay,revealed,blank,plain,text,typography,typesetting,formatting,lines,paragraph,docs,wiki,knowledge base",
         contributors = "danielbayley,karsa-mistmere"
@@ -1934,7 +1918,7 @@ pub enum LucideGlyph {
         feature = "education"
     ))]
     #[strum(props(
-        svg = "<path d=\"M12 5v16\"></path><path d=\"M20.00 19A2 2 0 0022 17V5a2 2 0 00-1.99-2L16 3.00A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.99 2H8a5 5 0 014 2 5 5 0 014-2z\"></path>",
+        svg = "<path d=\"M12 5v16\"></path><path d=\"M20.00 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.99-2L16 3.00A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.99 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z\"></path>",
         categories = "text,development,gaming,education",
         tags = "reading,paperback,booklet,magazine,leaflet,pamphlet,tome,library,writing,written,writer,author,story,script,fiction,novel,information,knowledge,education,high school,university,college,academy,student,study,learning,homework,research,documentation,pages,screenplay,revealed,blank,plain",
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere"
@@ -2157,7 +2141,7 @@ pub enum LucideGlyph {
     BowArrow,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"m14 12 4-9\"></path><path d=\"m22 5-4 7\"></path><path d=\"M4 12a1 1 0 00-.99 1.13A9 9 0 0012 21a9 9 0 008.99-7.86A1 1 0 0020 12z\"></path><path d=\"M5 11.95a3.5 3.5 0 115 0\"></path><path d=\"M7 21h10\"></path>",
+        svg = "<path d=\"m14 12 4-9\"></path><path d=\"m22 5-4 7\"></path><path d=\"M4 12a1 1 0 0 0-.99 1.13A9 9 0 0 0 12 21a9 9 0 0 0 8.99-7.86A1 1 0 0 0 20 12z\"></path><path d=\"M5 11.95a3.5 3.5 0 1 1 5 0\"></path><path d=\"M7 21h10\"></path>",
         categories = "food-beverage",
         tags = "food,dish,restaurant,course,meal,bowl,starter,ramen,noodles,soup,cuisine,japanese,asian food,broth,udon,soba,pho,miso,noodle soup,noodle bowl,dining,poke,culinary,asian,chinese,oriental,eastern,brunch,lunch,dinner",
         contributors = "HACENE-IHAB,danielbayley,karsa-mistmere,kemie"
@@ -2165,7 +2149,7 @@ pub enum LucideGlyph {
     BowlChopsticks,
     #[cfg(any(feature = "sports", feature = "gaming"))]
     #[strum(props(
-        svg = "<path d=\"M10 14h.01\"></path><path d=\"M11.09 6.07a8 8 0 10.32 15.81\"></path><path d=\"M15 5c0 1.5 1 2 1 4s-2 4-2 7c0 3.05 1.11 4.94 1.63 5.66a.85.85 0 00.69.334h3.25a.85.85 0 00.68-.315C20.81 20.98 22 19.08 22 16c0-3-2-5-2-7s1-2.5 1-4a3 3 0 00-6 0\"></path><path d=\"M16 9h4\"></path><path d=\"M6 13h.01\"></path><path d=\"M9 10h.01\"></path>",
+        svg = "<path d=\"M10 14h.01\"></path><path d=\"M11.09 6.07a8 8 0 1 0 .32 15.81\"></path><path d=\"M15 5c0 1.5 1 2 1 4s-2 4-2 7c0 3.05 1.11 4.94 1.63 5.66a.85.85 0 0 0 .696.33h3.25a.85.85 0 0 0 .68-.315C20.81 20.98 22 19.08 22 16c0-3-2-5-2-7s1-2.5 1-4a3 3 0 0 0-6 0\"></path><path d=\"M16 9h4\"></path><path d=\"M6 13h.01\"></path><path d=\"M9 10h.01\"></path>",
         categories = "sports,gaming",
         tags = "ten-pin,10 pin,pins,ball,lane,alley,strike,spare,score,indoor",
         contributors = "danielbayley,karsa-mistmere"
@@ -2179,7 +2163,7 @@ pub enum LucideGlyph {
         feature = "design"
     ))]
     #[strum(props(
-        svg = "<path d=\"M12 12v3\"></path><path d=\"M12 22v-3\"></path><path d=\"m18.26 18.73 1.73-1a2 2 0 001-1.73V14\"></path><path d=\"M20.7 7 18 8.55\"></path><path d=\"M21 10V8a2 2 0 00-1-1.73l-1.73-1\"></path><path d=\"M3 10V8a2 2 0 011-1.73l1.73-1\"></path><path d=\"M3.3 7 6 8.55\"></path><path d=\"m5.73 18.73-1.73-1A2 2 0 013 16v-2\"></path><path d=\"m9.26 20.73 1.73 1a2 2 0 002-.002l1.73-.998\"></path><path d=\"m9.26 3.27 1.73-1a2 2 0 012 0l1.73 1\"></path><path d=\"m9.46 10.54 2.53 1.46 2.53-1.46\"></path>",
+        svg = "<path d=\"M12 12v3\"></path><path d=\"M12 22v-3\"></path><path d=\"m18.26 18.73 1.73-1a2 2 0 0 0 1-1.73V14\"></path><path d=\"M20.7 7 18 8.55\"></path><path d=\"M21 10V8a2 2 0 0 0-1-1.73l-1.73-1\"></path><path d=\"M3 10V8a2 2 0 0 1 1-1.73l1.73-1\"></path><path d=\"M3.3 7 6 8.55\"></path><path d=\"m5.73 18.73-1.73-1A2 2 0 0 1 3 16v-2\"></path><path d=\"m9.26 20.73 1.73 1a2 2 0 0 0 2-.002l1.73-.998\"></path><path d=\"m9.26 3.27 1.73-1a2 2 0 0 1 2 0l1.73 1\"></path><path d=\"m9.46 10.54 2.53 1.46 2.53-1.46\"></path>",
         categories = "shapes,gaming,development,math,design",
         tags = "cube,package,container,storage,geometry,3d,isometric,dashed,dotted,broken line,augmented reality,ar,bounding box,bounds,spatial boundary,selection volume,placeholder,volume,wireframe,mesh,unrendered,3d scanning,spatial mapping,collision,hitbox,bounding volume,collision detection,selection boundary",
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere"
@@ -2213,7 +2197,7 @@ pub enum LucideGlyph {
         feature = "logistics"
     ))]
     #[strum(props(
-        svg = "<path d=\"M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z\"></path><path d=\"m7 16.5-4.74-2.85\"></path><path d=\"m7 16.5 5-3\"></path><path d=\"M7 16.5v5.17\"></path><path d=\"M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z\"></path><path d=\"m17 16.5-5-3\"></path><path d=\"m17 16.5 4.74-2.85\"></path><path d=\"M17 16.5v5.17\"></path><path d=\"M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z\"></path><path d=\"M12 8 7.26 5.15\"></path><path d=\"m12 8 4.74-2.85\"></path><path d=\"M12 13.5V8\"></path>",
+        svg = "<path d=\"M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3z\"></path><path d=\"m7 16.5-4.74-2.85\"></path><path d=\"m7 16.5 5-3\"></path><path d=\"M7 16.5v5.17\"></path><path d=\"M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5z\"></path><path d=\"m17 16.5-5-3\"></path><path d=\"m17 16.5 4.74-2.85\"></path><path d=\"M17 16.5v5.17\"></path><path d=\"M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0z\"></path><path d=\"M12 8 7.26 5.15\"></path><path d=\"m12 8 4.74-2.85\"></path><path d=\"M12 13.5V8\"></path>",
         categories = "shapes,gaming,development,logistics",
         tags = "cubes,packages,parts,group,units,collection,cluster,geometry",
         contributors = "karsa-mistmere"
@@ -2221,7 +2205,7 @@ pub enum LucideGlyph {
     Boxes,
     #[cfg(any(feature = "sports", feature = "gaming"))]
     #[strum(props(
-        svg = "<path d=\"M12 17h3\"></path><path d=\"M5 7a2 2 0 00-2 2v2.5a5.5 5.5 0 004.1 5.32c.501.13.9.55.9 1.07V20a2 2 0 002 2h7a2 2 0 002-2v-2a1 1 0 01.29-.707C20.29 16.29 21 14 21 12V7a5 5 0 00-5-5h-4a5 5 0 00-5 5z\"></path><path d=\"M7 7v4\"></path>",
+        svg = "<path d=\"M12 17h3\"></path><path d=\"M5 7a2 2 0 0 0-2 2v2.5a5.5 5.5 0 0 0 4.1 5.32c.501.13.9.55.9 1.07V20a2 2 0 0 0 2 2h7a2 2 0 0 0 2-2v-2a1 1 0 0 1 .293-.707C20.29 16.29 21 14 21 12V7a5 5 0 0 0-5-5h-4a5 5 0 0 0-5 5z\"></path><path d=\"M7 7v4\"></path>",
         categories = "sports,gaming",
         tags = "sports,mma,fight,combat,martial arts,training,equipment,athlete,competition,ultimate,fighting,championship,punch,hand,fist,jab,protection,padding",
         contributors = "rrod497"
@@ -2234,7 +2218,7 @@ pub enum LucideGlyph {
         feature = "science"
     ))]
     #[strum(props(
-        svg = "<path d=\"M15 9a1 1 0 00-.999-1H9.49a.5.5 0 00-.416.77l1.77 2.67a1 1 0 010 1.10l-1.77 2.67a.5.5 0 00.41.776h4.60a.9.9 0 00.9-.9\"></path><path d=\"M17 21h1a2 2 0 002-2v-5a2 2 0 012-2 2 2 0 01-2-2V5a2 2 0 00-2-2h-1\"></path><path d=\"M7 3H6a2 2 0 00-2 2v5a2 2 0 01-2 2 2 2 0 012 2v5a2 2 0 002 2h1\"></path>",
+        svg = "<path d=\"M15 9a1 1 0 0 0-.999-1H9.49a.5.5 0 0 0-.416.77l1.77 2.67a1 1 0 0 1 0 1.10l-1.77 2.67a.5.5 0 0 0 .416.77h4.60a.9.9 0 0 0 .9-.9\"></path><path d=\"M17 21h1a2 2 0 0 0 2-2v-5a2 2 0 0 1 2-2 2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1\"></path><path d=\"M7 3H6a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5a2 2 0 0 0 2 2h1\"></path>",
         categories = "math,development,text,science",
         tags = "alphabet,character,text,font,typography,latex,math,formula,sum,expression,structure,curly braces,parse tree,syntax tree,summation notation,equation editor",
         contributors = "LinXruan,danielbayley,karsa-mistmere"
@@ -2258,7 +2242,7 @@ pub enum LucideGlyph {
     Brackets,
     #[cfg(any(feature = "science", feature = "development", feature = "ai"))]
     #[strum(props(
-        svg = "<path d=\"M12 13h4\"></path><path d=\"M12 18h6a2 2 0 012 2v1\"></path><path d=\"M12 8h8\"></path><path d=\"M12 9a4.17 4.17 0 01-3 4\"></path><path d=\"M16 8V5a2 2 0 012-2\"></path><path d=\"M6 18a4 4 0 01-2-7.46\"></path><path d=\"M6.00 5.12a4 4 0 00-2.52 5.77\"></path><path d=\"M6.29 6.29A3 3 0 1112 5v13a4 4 0 11-7.96-.518\"></path><circle cx=\"16\" cy=\"13\" fill=\"currentColor\" r=\"0.5\"></circle><circle cx=\"18\" cy=\"3\" fill=\"currentColor\" r=\"0.5\"></circle><circle cx=\"20\" cy=\"21\" fill=\"currentColor\" r=\"0.5\"></circle><circle cx=\"20\" cy=\"8\" fill=\"currentColor\" r=\"0.5\"></circle>",
+        svg = "<path d=\"M12 13h4\"></path><path d=\"M12 18h6a2 2 0 0 1 2 2v1\"></path><path d=\"M12 8h8\"></path><path d=\"M12 9a4.17 4.17 0 0 1-3 4\"></path><path d=\"M16 8V5a2 2 0 0 1 2-2\"></path><path d=\"M6 18a4 4 0 0 1-2-7.46\"></path><path d=\"M6.00 5.12a4 4 0 0 0-2.52 5.77\"></path><path d=\"M6.29 6.29A3 3 0 1 1 12 5v13a4 4 0 1 1-7.96-.518\"></path><circle cx=\"16\" cy=\"13\" fill=\"currentColor\" r=\".5\"></circle><circle cx=\"18\" cy=\"3\" fill=\"currentColor\" r=\".5\"></circle><circle cx=\"20\" cy=\"21\" fill=\"currentColor\" r=\".5\"></circle><circle cx=\"20\" cy=\"8\" fill=\"currentColor\" r=\".5\"></circle>",
         categories = "science,development,ai",
         tags = "medical,mind,mental,intellect,cerebral,consciousness,genius,artificial intelligence,ai,think,thought,insight,intelligent,smart,deep learning,machine learning,computing,skill,skills,expertise",
         contributors = "karsa-mistmere,jguddas,it-is-not,ericfennis"
@@ -2266,7 +2250,7 @@ pub enum LucideGlyph {
     BrainCircuit,
     #[cfg(any(feature = "science", feature = "development", feature = "ai"))]
     #[strum(props(
-        svg = "<path d=\"m10.85 14.77-.383.92\"></path><path d=\"m10.85 9.22-.383-.923\"></path><path d=\"m13.14 14.77.382.92\"></path><path d=\"m13.53 8.30-.382.92\"></path><path d=\"m14.77 10.85.923-.383\"></path><path d=\"m14.77 13.14.923.38\"></path><path d=\"M17.99 5.12a4 4 0 012.52 5.77\"></path><path d=\"M18 18a4 4 0 002-7.46\"></path><path d=\"M4.03 17.48A4 4 0 0011.46 20c.184-.31.89-.31 1.07 0a4 4 0 007.43-2.51\"></path><path d=\"M6 18a4 4 0 01-2-7.46\"></path><path d=\"M6.00 5.12a4 4 0 00-2.52 5.77\"></path><path d=\"M6.29 6.29a3 3 0 01-.287-1.09l-.004-.07a3 3 0 015.96-.543c.05.02.05.01.05 0a3 3 0 015.96.542l-.004.07a3 3 0 01-.287 1.09\"></path><path d=\"m9.22 10.85-.923-.383\"></path><path d=\"m9.22 13.14-.923.38\"></path><circle cx=\"12\" cy=\"12\" r=\"3\"></circle>",
+        svg = "<path d=\"m10.85 14.77-.383.92\"></path><path d=\"m10.85 9.22-.383-.923\"></path><path d=\"m13.14 14.77.382.92\"></path><path d=\"m13.53 8.30-.382.92\"></path><path d=\"m14.77 10.85.923-.383\"></path><path d=\"m14.77 13.14.923.38\"></path><path d=\"M17.99 5.12a4 4 0 0 1 2.52 5.77\"></path><path d=\"M18 18a4 4 0 0 0 2-7.46\"></path><path d=\"M4.03 17.48A4 4 0 0 0 11.46 20c.184-.31.89-.31 1.07 0a4 4 0 0 0 7.43-2.51\"></path><path d=\"M6 18a4 4 0 0 1-2-7.46\"></path><path d=\"M6.00 5.12a4 4 0 0 0-2.52 5.77\"></path><path d=\"M6.29 6.29a3 3 0 0 1-.287-1.09l-.004-.07a3 3 0 0 1 5.96-.543c.05.02.05.01.05 0a3 3 0 0 1 5.96.542l-.004.07a3 3 0 0 1-.287 1.09\"></path><path d=\"m9.22 10.85-.923-.383\"></path><path d=\"m9.22 13.14-.923.38\"></path><circle cx=\"12\" cy=\"12\" r=\"3\"></circle>",
         categories = "science,development,ai",
         tags = "medical,mind,mental,intellect,cerebral,consciousness,genius,artificial intelligence,ai,think,thought,insight,intelligent,smart,deep learning,machine learning,computing,skill,skills,expertise,cog,cogwheel,gear,pinion,sprocket,settings,configuration,preferences,options,customization,controls,control panel,edit,tools",
         contributors = "karsa-mistmere,jguddas,it-is-not,UsamaKhan"
@@ -2279,7 +2263,7 @@ pub enum LucideGlyph {
         feature = "development"
     ))]
     #[strum(props(
-        svg = "<path d=\"M12 18v-6\"></path><path d=\"M12 5v1.34\"></path><path d=\"M17.70 6.29A3 3 0 1012 5a3 3 0 00-4.12-2.78\"></path><path d=\"M17.99 5.12a4 4 0 012.52 5.77\"></path><path d=\"M19.64 19.64A4 4 0 0112 18a4 4 0 11-7.96-.517\"></path><path d=\"m2 2 20 20\"></path><path d=\"M20 10.53a4 4 0 011.53 5.34\"></path><path d=\"M3.47 10.89a4 4 0 011.87-5.54\"></path><path d=\"M6 18a4 4 0 01-2-7.46\"></path><path d=\"M9 13a4.17 4.17 0 002.16-1.5 4 4 0 00.13-.196\"></path>",
+        svg = "<path d=\"M12 18v-6\"></path><path d=\"M12 5v1.34\"></path><path d=\"M17.70 6.29A3 3 0 1 0 12 5a3 3 0 0 0-4.12-2.78\"></path><path d=\"M17.99 5.12a4 4 0 0 1 2.52 5.77\"></path><path d=\"M19.64 19.64A4 4 0 0 1 12 18a4 4 0 1 1-7.96-.517\"></path><path d=\"m2 2 20 20\"></path><path d=\"M20 10.53a4 4 0 0 1 1.53 5.34\"></path><path d=\"M3.47 10.89a4 4 0 0 1 1.87-5.54\"></path><path d=\"M6 18a4 4 0 0 1-2-7.46\"></path><path d=\"M9 13a4.17 4.17 0 0 0 2.16-1.5 4 4 0 0 0 .138-.196\"></path>",
         categories = "medical,science,ai,development",
         tags = "medical,mind,mental,intellect,cerebral,consciousness,genius,artificial intelligence,ai,think,thought,insight,intelligent,smart,deep learning,machine learning,computing,skill,skills,expertise,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line",
         contributors = "karsa-mistmere,jguddas,it-is-not,jamiemlaw,ej52"
@@ -2287,7 +2271,7 @@ pub enum LucideGlyph {
     BrainOff,
     #[cfg(any(feature = "medical", feature = "science", feature = "ai"))]
     #[strum(props(
-        svg = "<path d=\"M12 18V5\"></path><path d=\"M15 13a4.17 4.17 0 01-3-4 4.17 4.17 0 01-3 4\"></path><path d=\"M17.70 6.29A3 3 0 1012 5a3 3 0 10-5.70 1.29\"></path><path d=\"M17.99 5.12a4 4 0 012.52 5.77\"></path><path d=\"M18 18a4 4 0 002-7.46\"></path><path d=\"M19.96 17.48a4 4 0 11-7.96.517 4 4 0 11-7.96-.517\"></path><path d=\"M6 18a4 4 0 01-2-7.46\"></path><path d=\"M6.00 5.12a4 4 0 00-2.52 5.77\"></path>",
+        svg = "<path d=\"M12 18V5\"></path><path d=\"M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4\"></path><path d=\"M17.70 6.29A3 3 0 1 0 12 5a3 3 0 1 0-5.70 1.29\"></path><path d=\"M17.99 5.12a4 4 0 0 1 2.52 5.77\"></path><path d=\"M18 18a4 4 0 0 0 2-7.46\"></path><path d=\"M19.96 17.48a4 4 0 1 1-7.96.517 4 4 0 1 1-7.96-.517\"></path><path d=\"M6 18a4 4 0 0 1-2-7.46\"></path><path d=\"M6.00 5.12a4 4 0 0 0-2.52 5.77\"></path>",
         categories = "medical,science,ai",
         tags = "medical,mind,mental,intellect,cerebral,consciousness,genius,artificial intelligence,ai,think,thought,insight,intelligent,smart,deep learning,machine learning,computing,skill,skills,expertise",
         contributors = "karsa-mistmere,jguddas,it-is-not,jamiemlaw"
@@ -2351,7 +2335,7 @@ pub enum LucideGlyph {
     BriefcaseMedical,
     #[cfg(any(feature = "travel", feature = "files", feature = "account"))]
     #[strum(props(
-        svg = "<path d=\"M13.35 20H4a2 2 0 01-2-2V8a2 2 0 012-2h16a2 2 0 012 2v3.35\"></path><path d=\"M16 11.35V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v16\"></path><path d=\"M16 17h6\"></path><path d=\"M19 14v6\"></path>",
+        svg = "<path d=\"M13.35 20H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v3.35\"></path><path d=\"M16 11.35V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16\"></path><path d=\"M16 17h6\"></path><path d=\"M19 14v6\"></path>",
         categories = "travel,files,account",
         tags = "work,bag,baggage,folder,job,career,employment,hiring,experience,plus,add,new,create,+,increase,increment,extra,insert,addition,added,briefcase,portfolio,business,professional",
         contributors = "colebemis,csandman,ericfennis,tylerkade,jguddas"
@@ -2375,7 +2359,7 @@ pub enum LucideGlyph {
     BringToFront,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M10 13a3 3 0 01-2.12-5.12\"></path><path d=\"M15.60 14.20c-3.5 1.5-5.89 4.50-8.89 7.50A1 1 0 016 22c-2 0-4-2-4-4a1 1 0 01.29-.707c1.91-1.91 3.82-3.57 5.34-5.44\"></path><path d=\"M16.57 14.73A4 4 0 0114 11\"></path><path d=\"M7.14 10.90a4 4 0 112.75-7.43A4 4 0 0116.7 4.48a2 2 0 012.82 2.82 4 4 0 011.00 6.80 4 4 0 11-7.51 1.59\"></path>",
+        svg = "<path d=\"M10 13a3 3 0 0 1-2.12-5.12\"></path><path d=\"M15.60 14.20c-3.5 1.5-5.89 4.50-8.89 7.50A1 1 0 0 1 6 22c-2 0-4-2-4-4a1 1 0 0 1 .293-.707c1.91-1.91 3.82-3.57 5.34-5.44\"></path><path d=\"M16.57 14.73A4 4 0 0 1 14 11\"></path><path d=\"M7.14 10.90a4 4 0 1 1 2.75-7.43A4 4 0 0 1 16.7 4.48a2 2 0 0 1 2.82 2.82 4 4 0 0 1 1.00 6.80 4 4 0 1 1-7.51 1.59\"></path>",
         categories = "food-beverage",
         tags = "leafy,crisp,fresh,culinary,vegetation,vegetable,food,healthy,vegan,vegetarian,nutrition,diet,plant,green,produce",
         contributors = "rrod497,jamiemlaw,karsa-mistmere,jguddas"
@@ -2383,7 +2367,7 @@ pub enum LucideGlyph {
     Broccoli,
     #[cfg(any(feature = "tools", feature = "home", feature = "gaming"))]
     #[strum(props(
-        svg = "<path d=\"M11 2v2\"></path><path d=\"M12 3h-2\"></path><path d=\"M13.5 10.5 22 2\"></path><path d=\"M14.73 13.84a2 2 0 00-.314-2.42L12.58 9.58a2 2 0 00-2.42-.314l-7.65 4.46A1 1 0 002.3 15.3l6.40 6.40a1 1 0 001.57-.204z\"></path><path d=\"M20 15v4\"></path><path d=\"M22 17h-4\"></path><path d=\"M4 4v4\"></path><path d=\"m5 18 2-2\"></path><path d=\"M6 6H2\"></path><path d=\"m7.69 10.7 5.60 5.60\"></path>",
+        svg = "<path d=\"M11 2v2\"></path><path d=\"M12 3h-2\"></path><path d=\"M13.5 10.5 22 2\"></path><path d=\"M14.73 13.84a2 2 0 0 0-.314-2.42L12.58 9.58a2 2 0 0 0-2.42-.314l-7.65 4.46A1 1 0 0 0 2.3 15.3l6.40 6.40a1 1 0 0 0 1.57-.204z\"></path><path d=\"M20 15v4\"></path><path d=\"M22 17h-4\"></path><path d=\"M4 4v4\"></path><path d=\"m5 18 2-2\"></path><path d=\"M6 6H2\"></path><path d=\"m7.69 10.7 5.60 5.60\"></path>",
         categories = "tools,home,gaming",
         tags = "broomstick,brush,sweep,sweeping,floor,cleaning,housekeeping,chores,tidy,spotless,dust,debris,bristles,handle,janitor,maintenance,witch,halloween,sparkle,magic,ai,stars,glitter,shimmer,twinkle,shine,shiny,enchantment,polish,sanitize,artificial intelligence,smart,assistant,automation,generate,enhancement,pristine",
         contributors = "danielbayley,karsa-mistmere"
@@ -2391,7 +2375,7 @@ pub enum LucideGlyph {
     BroomSparkles,
     #[cfg(any(feature = "tools", feature = "home", feature = "gaming"))]
     #[strum(props(
-        svg = "<path d=\"M13.5 10.5 22 2\"></path><path d=\"M14.73 13.84a2 2 0 00-.314-2.42L12.58 9.58a2 2 0 00-2.42-.314l-7.65 4.46A1 1 0 002.3 15.3l6.40 6.40a1 1 0 001.57-.204z\"></path><path d=\"m5 18 2-2\"></path><path d=\"m7.69 10.7 5.60 5.60\"></path>",
+        svg = "<path d=\"M13.5 10.5 22 2\"></path><path d=\"M14.73 13.84a2 2 0 0 0-.314-2.42L12.58 9.58a2 2 0 0 0-2.42-.314l-7.65 4.46A1 1 0 0 0 2.3 15.3l6.40 6.40a1 1 0 0 0 1.57-.204z\"></path><path d=\"m5 18 2-2\"></path><path d=\"m7.69 10.7 5.60 5.60\"></path>",
         categories = "tools,home,gaming",
         tags = "broomstick,brush,sweep,sweeping,floor,cleaning,housekeeping,chores,tidy,spotless,dust,debris,bristles,handle,janitor,maintenance,witch,halloween",
         contributors = "danielbayley,karsa-mistmere"
@@ -2431,12 +2415,28 @@ pub enum LucideGlyph {
     BugOff,
     #[cfg(any(feature = "development", feature = "animals"))]
     #[strum(props(
-        svg = "<path d=\"M10 19.65A6 6 0 0 1 6 14v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 3.97\"></path><path d=\"M14 15.00a1 1 0 0 1 1.51-.859l4.99 2.99a1 1 0 0 1 0 1.71l-4.99 2.99a1 1 0 0 1-1.51-.86z\"></path><path d=\"M14.12 3.88 16 2\"></path><path d=\"M21 5a4 4 0 0 1-3.55 3.97\"></path><path d=\"M3 21a4 4 0 0 1 3.81-4\"></path><path d=\"M3 5a4 4 0 0 0 3.55 3.97\"></path><path d=\"M6 13H2\"></path><path d=\"m8 2 1.88 1.88\"></path><path d=\"M9 7.13V6a3 3 0 1 1 6 0v1.13\"></path>",
+        svg = "<path d=\"M14.12 3.88 16 2\"></path><path d=\"M18 11.20V11a4 4 0 0 0-4-4h-4a4 4 0 0 0-4 4v3a6 6 0 0 0 6 6v-9\"></path><path d=\"M21 5a4 4 0 0 1-3.55 3.97\"></path><path d=\"M21.03 17.44a.65.65 0 0 1 0 1.12l-4.06 2.35a.65.65 0 0 1-.968-.56v-4.70a.65.65 0 0 1 .967-.56z\"></path><path d=\"M3 21a4 4 0 0 1 3.81-4\"></path><path d=\"M3 5a4 4 0 0 0 3.55 3.97\"></path><path d=\"M6 13H2\"></path><path d=\"m8 2 1.88 1.88\"></path><path d=\"M9 7.13V6a3 3 0 0 1 6 0v1.13\"></path>",
         categories = "development,animals",
         tags = "issue,error,defect,testing,troubleshoot,problem,report,debug,code,insect,beetle,start,run,running,execute,launch,resume,preview,begin,continue,proceed,activate,trigger,initiate,reproduce",
-        contributors = "danielbayley,jguddas,karsa-mistmere,jamiemlaw"
+        contributors = "danielbayley,jguddas,karsa-mistmere,jamiemlaw,rrod497"
     ))]
     BugPlay,
+    #[cfg(any(feature = "development", feature = "animals"))]
+    #[strum(props(
+        svg = "<path d=\"M14.12 3.88 16 2\"></path><path d=\"M18 11a4 4 0 0 0-4-4h-4a4 4 0 0 0-4 4v3a6 6 0 0 0 6 6v-9\"></path><path d=\"M21 5a4 4 0 0 1-3.55 3.97\"></path><path d=\"M3 21a4 4 0 0 1 3.81-4\"></path><path d=\"M3 5a4 4 0 0 0 3.55 3.97\"></path><path d=\"M6 13H2\"></path><path d=\"m8 2 1.88 1.88\"></path><path d=\"M9 7.13V6a3 3 0 0 1 6 0v1.13\"></path><rect height=\"6\" rx=\"1\" width=\"6\" x=\"16\" y=\"15\"></rect>",
+        categories = "development,animals",
+        tags = "issue,error,defect,testing,troubleshoot,problem,report,debug,code,insect,beetle,halt,end,terminate,finish,cancel,abort,discontinue,interrupt,break,cease",
+        contributors = "danielbayley,jamiemlaw,rrod497"
+    ))]
+    BugStop,
+    #[cfg(any(feature = "development", feature = "animals"))]
+    #[strum(props(
+        svg = "<path d=\"M12 11v9a6 6 0 0 1-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v1.53\"></path><path d=\"M14.12 3.88 16 2\"></path><path d=\"m16 21 5-5\"></path><path d=\"m21 21-5-5\"></path><path d=\"M21 5a4 4 0 0 1-3.55 3.97\"></path><path d=\"M3 21a4 4 0 0 1 3.81-4\"></path><path d=\"M3 5a4 4 0 0 0 3.55 3.97\"></path><path d=\"M6 13H2\"></path><path d=\"m8 2 1.88 1.88\"></path><path d=\"M9 7.13V6a3 3 0 0 1 6 0v1.13\"></path>",
+        categories = "development,animals",
+        tags = "issue,error,defect,testing,troubleshoot,problem,report,debug,code,insect,beetle,x,remove,delete,cancel,clear,close,discard,dismiss,erase,abort,reject,canceled,cancelled,cancellation,cross,times,ex,×,deny,decline,refuse,disabled,failed,unavailable,invalid,unresolved",
+        contributors = "danielbayley,jamiemlaw,rrod497"
+    ))]
+    BugX,
     #[cfg(any(feature = "development", feature = "animals"))]
     #[strum(props(
         svg = "<path d=\"M12 20v-9\"></path><path d=\"M14 7a4 4 0 0 1 4 4v3a6 6 0 0 1-12 0v-3a4 4 0 0 1 4-4z\"></path><path d=\"M14.12 3.88 16 2\"></path><path d=\"M21 21a4 4 0 0 0-3.81-4\"></path><path d=\"M21 5a4 4 0 0 1-3.55 3.97\"></path><path d=\"M22 13h-4\"></path><path d=\"M3 21a4 4 0 0 1 3.81-4\"></path><path d=\"M3 5a4 4 0 0 0 3.55 3.97\"></path><path d=\"M6 13H2\"></path><path d=\"m8 2 1.88 1.88\"></path><path d=\"M9 7.13V6a3 3 0 1 1 6 0v1.13\"></path>",
@@ -2447,7 +2447,7 @@ pub enum LucideGlyph {
     Bug,
     #[cfg(any(feature = "account", feature = "buildings"))]
     #[strum(props(
-        svg = "<path d=\"M10 12h4\"></path><path d=\"M10 21v-3a2 2 0 013.05-1.70\"></path><path d=\"M10 8h4\"></path><path d=\"M16 19h6\"></path><path d=\"M18 7h2a2 2 0 012 2v4.35\"></path><path d=\"M19 16v6\"></path><path d=\"M6 10H4a2 2 0 00-2 2v7a2 2 0 002 2h8.53\"></path><path d=\"M6 21V5a2 2 0 012-2h8a2 2 0 012 2v7.12\"></path>",
+        svg = "<path d=\"M10 12h4\"></path><path d=\"M10 21v-3a2 2 0 0 1 3.05-1.70\"></path><path d=\"M10 8h4\"></path><path d=\"M16 19h6\"></path><path d=\"M18 7h2a2 2 0 0 1 2 2v4.35\"></path><path d=\"M19 16v6\"></path><path d=\"M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h8.53\"></path><path d=\"M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v7.12\"></path>",
         categories = "account,buildings",
         tags = "organisation,organization,business,company,enterprise,skyscraper,city,plus,add,new,create,+,increase,increment,extra,insert,addition,added,office,headquarters,startup,registration,onboarding,real estate,property",
         contributors = "maxim-s-barabash,ericfennis,karsa-mistmere,jguddas,tylerkade"
@@ -2479,7 +2479,7 @@ pub enum LucideGlyph {
     BusFront,
     #[cfg(feature = "transportation")]
     #[strum(props(
-        svg = "<path d=\"M8 6v6\"></path><path d=\"M15 6v6\"></path><path d=\"M2 12h19.6\"></path><path d=\"M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3\"></path><circle cx=\"7\" cy=\"18\" r=\"2\"></circle><path d=\"M9 18h5\"></path><circle cx=\"16\" cy=\"18\" r=\"2\"></circle>",
+        svg = "<path d=\"M8 6v6\"></path><path d=\"M15 6v6\"></path><path d=\"M2 12h19.6\"></path><path d=\"M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2s-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3\"></path><circle cx=\"7\" cy=\"18\" r=\"2\"></circle><path d=\"M9 18h5\"></path><circle cx=\"16\" cy=\"18\" r=\"2\"></circle>",
         categories = "transportation",
         tags = "bus,vehicle,transport,trip,coach,road",
         contributors = "ahtohbi4,ericfennis,Andreto,karsa-mistmere"
@@ -2535,7 +2535,7 @@ pub enum LucideGlyph {
     Calendar1,
     #[cfg(feature = "time")]
     #[strum(props(
-        svg = "<path d=\"m15 18 3 3v-6\"></path><path d=\"M16 2v3\"></path><path d=\"m18 21 3-3\"></path><path d=\"M21 12.34V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h7.37\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path>",
+        svg = "<path d=\"m15 18 3 3v-6\"></path><path d=\"M16 2v3\"></path><path d=\"m18 21 3-3\"></path><path d=\"M21 12.34V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7.37\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path>",
         categories = "time",
         tags = "day,date,month,year,timestamp,event,birthday,birthdate,direction,movement,vertical,downward,downwards,south,descend,page down,sort,order,arrange,reorder,ascending,descending,increasing,decreasing,rising,falling,ordering,arrangement,sequence,ranking,filter",
         contributors = "karsa-mistmere,colebemis,ericfennis"
@@ -2543,7 +2543,7 @@ pub enum LucideGlyph {
     CalendarArrowDown,
     #[cfg(feature = "time")]
     #[strum(props(
-        svg = "<path d=\"M16 2v3\"></path><path d=\"M21 9H3\"></path><path d=\"M3 12.34V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2h-7.35\"></path><path d=\"M3 18h6\"></path><path d=\"m6 21-3-3 3-3\"></path><path d=\"M8 2v3\"></path>",
+        svg = "<path d=\"M16 2v3\"></path><path d=\"M21 9H3\"></path><path d=\"M3 12.34V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-7.35\"></path><path d=\"M3 18h6\"></path><path d=\"m6 21-3-3 3-3\"></path><path d=\"M8 2v3\"></path>",
         categories = "time",
         tags = "day,date,month,year,timestamp,event,birthday,birthdate,direction,movement,horizontal,leftward,leftwards,west,navigation,preceding,back,backward,backwards,prior,previous page,arrow,previous,past,earlier,reschedule,postpone,schedule,timeline,date picker",
         contributors = "ryck,karsa-mistmere,ericfennis,jguddas,colebemis,AlexandrePhilibert"
@@ -2551,7 +2551,7 @@ pub enum LucideGlyph {
     CalendarArrowLeft,
     #[cfg(feature = "time")]
     #[strum(props(
-        svg = "<path d=\"M16 2v3\"></path><path d=\"m18 21 3-3h-6\"></path><path d=\"M21 12.34V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h7.35\"></path><path d=\"m21 18-3-3\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path>",
+        svg = "<path d=\"M16 2v3\"></path><path d=\"m18 21 3-3h-6\"></path><path d=\"M21 12.34V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7.35\"></path><path d=\"m21 18-3-3\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path>",
         categories = "time",
         tags = "day,date,month,year,timestamp,event,birthday,birthdate,direction,movement,horizontal,rightward,rightwards,east,navigation,following,forward,forwards,subsequent,next page,arrow,next,future,upcoming,later,reschedule,postpone,defer,schedule,timeline,appointment",
         contributors = "ryck,karsa-mistmere,ericfennis,jguddas,colebemis,AlexandrePhilibert"
@@ -2559,7 +2559,7 @@ pub enum LucideGlyph {
     CalendarArrowRight,
     #[cfg(feature = "time")]
     #[strum(props(
-        svg = "<path d=\"m15 18 3-3 3 3\"></path><path d=\"M16 2v3\"></path><path d=\"M18 21v-6\"></path><path d=\"M21 12.34V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h7\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path>",
+        svg = "<path d=\"m15 18 3-3 3 3\"></path><path d=\"M16 2v3\"></path><path d=\"M18 21v-6\"></path><path d=\"M21 12.34V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path>",
         categories = "time",
         tags = "day,date,month,year,timestamp,event,birthday,birthdate,direction,movement,vertical,upward,upwards,north,ascend,page up,sort,order,arrange,reorder,ascending,descending,increasing,decreasing,rising,falling,ordering,arrangement,sequence,ranking,filter",
         contributors = "karsa-mistmere,colebemis,ericfennis"
@@ -2567,7 +2567,7 @@ pub enum LucideGlyph {
     CalendarArrowUp,
     #[cfg(feature = "time")]
     #[strum(props(
-        svg = "<path d=\"M 19 3 L 5 3\"></path><path d=\"M 21 13 L 21 5\"></path><path d=\"M 21 5 A2 2 0 0 0 19 3\"></path><path d=\"M 3 19 A2 2 0 0 0 5 21\"></path><path d=\"M 3 5 L 3 19\"></path><path d=\"M 5 3 A2 2 0 0 0 3 5\"></path><path d=\"m16 19 2 2 4-4\"></path><path d=\"M16 2v3\"></path><path d=\"M3 9h18\"></path><path d=\"M5 21 L12.5 21\"></path><path d=\"M8 2v3\"></path>",
+        svg = "<path d=\"M19 3H5\"></path><path d=\"M21 13V5\"></path><path d=\"M21 5a2 2 0 0 0-2-2\"></path><path d=\"M3 19a2 2 0 0 0 2 2\"></path><path d=\"M3 5v14\"></path><path d=\"M5 3a2 2 0 0 0-2 2\"></path><path d=\"m16 19 2 2 4-4\"></path><path d=\"M16 2v3\"></path><path d=\"M3 9h18\"></path><path d=\"M5 21h7.5\"></path><path d=\"M8 2v3\"></path>",
         categories = "time",
         tags = "day,date,month,year,timestamp,event,birthday,birthdate,checkmark,done,completed,finished,successful,confirmed,verified,validated,approved,accepted,correct,valid,ticked,task,todo,selected,okay,ok,enabled,subscribe,schedule,today",
         contributors = "karsa-mistmere,ericfennis"
@@ -2583,7 +2583,7 @@ pub enum LucideGlyph {
     CalendarCheck,
     #[cfg(feature = "time")]
     #[strum(props(
-        svg = "<path d=\"m11 21-3-3 3-3\"></path><path d=\"M16 2v3\"></path><path d=\"M21 9H3\"></path><path d=\"M3 11.5V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2h-4\"></path><path d=\"m5 21-3-3 3-3\"></path><path d=\"M8 2v3\"></path>",
+        svg = "<path d=\"m11 21-3-3 3-3\"></path><path d=\"M16 2v3\"></path><path d=\"M21 9H3\"></path><path d=\"M3 11.5V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4\"></path><path d=\"m5 21-3-3 3-3\"></path><path d=\"M8 2v3\"></path>",
         categories = "time",
         tags = "day,date,month,year,timestamp,event,birthday,birthdate,direction,movement,horizontal,leftward,leftwards,west,navigation,initial,beginning,home,first page,earliest,preceding,back,backward,backwards,prior,arrow,symbol,pointer,indicator,menu,events",
         contributors = "karsa-mistmere,ericfennis,jguddas,colebemis,AlexandrePhilibert"
@@ -2591,7 +2591,7 @@ pub enum LucideGlyph {
     CalendarChevronsLeft,
     #[cfg(feature = "time")]
     #[strum(props(
-        svg = "<path d=\"m13 21 3-3-3-3\"></path><path d=\"M16 2v3\"></path><path d=\"m19 21 3-3-3-3\"></path><path d=\"M21 11.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h4\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path>",
+        svg = "<path d=\"m13 21 3-3-3-3\"></path><path d=\"M16 2v3\"></path><path d=\"m19 21 3-3-3-3\"></path><path d=\"M21 11.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h4\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path>",
         categories = "time",
         tags = "day,date,month,year,timestamp,event,birthday,birthdate,direction,movement,horizontal,rightward,rightwards,east,navigation,final,ending,end,last page,latest,following,forward,forwards,subsequent,arrow,symbol,pointer,indicator,menu,events",
         contributors = "karsa-mistmere,ericfennis,jguddas,colebemis,AlexandrePhilibert"
@@ -2599,7 +2599,7 @@ pub enum LucideGlyph {
     CalendarChevronsRight,
     #[cfg(feature = "time")]
     #[strum(props(
-        svg = "<path d=\"M16 2v3\"></path><path d=\"M17 15.5v1.7l1 .625\"></path><path d=\"M21 8.93V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h3.93\"></path><path d=\"M3 9h9.87\"></path><path d=\"M8 2v3\"></path><circle cx=\"17\" cy=\"17\" r=\"5\"></circle>",
+        svg = "<path d=\"M16 2v3\"></path><path d=\"M17 15.5v1.7l1 .625\"></path><path d=\"M21 8.93V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.93\"></path><path d=\"M3 9h9.87\"></path><path d=\"M8 2v3\"></path><circle cx=\"17\" cy=\"17\" r=\"5\"></circle>",
         categories = "time",
         tags = "day,date,month,year,timestamp,event,birthday,birthdate,clock,time,hour,minute,second,timer,duration,interval,frequency,schedule,deadline,pending,delayed,watch,history",
         contributors = "karsa-mistmere,ericfennis,jamiemlaw"
@@ -2607,7 +2607,7 @@ pub enum LucideGlyph {
     CalendarClock,
     #[cfg(feature = "time")]
     #[strum(props(
-        svg = "<path d=\"m15.22 16.85-.923-.383\"></path><path d=\"m15.22 19.14-.923.38\"></path><path d=\"M16 2v3\"></path><path d=\"m16.47 14.30.382.92\"></path><path d=\"m16.85 20.77-.383.92\"></path><path d=\"m19.14 15.22.383-.923\"></path><path d=\"m19.53 21.69-.382-.924\"></path><path d=\"m20.77 16.85.924-.383\"></path><path d=\"m20.77 19.14.924.38\"></path><path d=\"M21 10.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h5.5\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path><circle cx=\"18\" cy=\"18\" r=\"3\"></circle>",
+        svg = "<path d=\"m15.22 16.85-.923-.383\"></path><path d=\"m15.22 19.14-.923.38\"></path><path d=\"M16 2v3\"></path><path d=\"m16.47 14.30.382.92\"></path><path d=\"m16.85 20.77-.383.92\"></path><path d=\"m19.14 15.22.383-.923\"></path><path d=\"m19.53 21.69-.382-.924\"></path><path d=\"m20.77 16.85.924-.383\"></path><path d=\"m20.77 19.14.924.38\"></path><path d=\"M21 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5.5\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path><circle cx=\"18\" cy=\"18\" r=\"3\"></circle>",
         categories = "time",
         tags = "day,date,month,year,timestamp,event,birthday,birthdate,cog,cogwheel,gear,pinion,sprocket,settings,configuration,preferences,options,customization,controls,control panel,edit,tools,events",
         contributors = "karsa-mistmere,ericfennis,AlexandrePhilibert,UsamaKhan,jguddas"
@@ -2623,7 +2623,7 @@ pub enum LucideGlyph {
     CalendarDays,
     #[cfg(any(feature = "time", feature = "files"))]
     #[strum(props(
-        svg = "<path d=\"M16 2v3\"></path><path d=\"M21 15V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h10v-5a1 1 0 011-1za2.4 2.4 0 01-.706 1.70l-3.58 3.58A2.4 2.4 0 0115 21\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path>",
+        svg = "<path d=\"M16 2v3\"></path><path d=\"M21 15V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10v-5a1 1 0 0 1 1-1za2.4 2.4 0 0 1-.706 1.70l-3.58 3.58A2.4 2.4 0 0 1 15 21\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path>",
         categories = "time,files",
         tags = "day,date,month,year,timestamp,event,birthday,birthdate,ics",
         contributors = "danielbayley"
@@ -2631,7 +2631,7 @@ pub enum LucideGlyph {
     CalendarFold,
     #[cfg(feature = "time")]
     #[strum(props(
-        svg = "<path d=\"M12.12 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v5.12\"></path><path d=\"M14.62 17.8A2.25 2.25 0 1118 14.83a2.25 2.25 0 113.38 2.96l-2.62 2.85a.998.99 0 01-1.50 0z\"></path><path d=\"M16 2v3\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path>",
+        svg = "<path d=\"M12.12 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5.12\"></path><path d=\"M14.62 17.8A2.25 2.25 0 1 1 18 14.83a2.25 2.25 0 1 1 3.38 2.96l-2.62 2.85a.998.99 0 0 1-1.50 0z\"></path><path d=\"M16 2v3\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path>",
         categories = "time",
         tags = "day,date,month,year,timestamp,event,birthday,birthdate,favorite,favourite,like,love,save,wishlist,reaction,health,subscribe,valentines day",
         contributors = "karsa-mistmere"
@@ -2647,7 +2647,7 @@ pub enum LucideGlyph {
     CalendarMinus2,
     #[cfg(feature = "time")]
     #[strum(props(
-        svg = "<path d=\"M16 18h6\"></path><path d=\"M16 2v3\"></path><path d=\"M21 14V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h8.3\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path>",
+        svg = "<path d=\"M16 18h6\"></path><path d=\"M16 2v3\"></path><path d=\"M21 14V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8.3\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path>",
         categories = "time",
         tags = "day,date,month,year,timestamp,event,birthday,birthdate,minus,remove,delete,cancel,erase,subtract,reduce,clear,exclude,-",
         contributors = "karsa-mistmere,ericfennis,jguddas"
@@ -2655,7 +2655,7 @@ pub enum LucideGlyph {
     CalendarMinus,
     #[cfg(feature = "time")]
     #[strum(props(
-        svg = "<path d=\"M16 2v3\"></path><path d=\"m2 2 20 20\"></path><path d=\"M21 9h-5.5\"></path><path d=\"M3 9h6\"></path><path d=\"M3.58 3.58A2 2 0 003 5v14a2 2 0 002 2h14a2 2 0 001.41-.586\"></path><path d=\"M8.65 3H19a2 2 0 012 2v10.34\"></path>",
+        svg = "<path d=\"M16 2v3\"></path><path d=\"m2 2 20 20\"></path><path d=\"M21 9h-5.5\"></path><path d=\"M3 9h6\"></path><path d=\"M3.58 3.58A2 2 0 0 0 3 5v14a2 2 0 0 0 2 2h14a2 2 0 0 0 1.41-.586\"></path><path d=\"M8.65 3H19a2 2 0 0 1 2 2v10.34\"></path>",
         categories = "time",
         tags = "day,date,month,year,timestamp,event,birthday,birthdate,minus,remove,delete,cancel,erase,subtract,reduce,clear,exclude,-,off,disable,hide,restricted,turn off,block,/,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line",
         contributors = "karsa-mistmere,ericfennis"
@@ -2671,7 +2671,7 @@ pub enum LucideGlyph {
     CalendarPlus2,
     #[cfg(feature = "time")]
     #[strum(props(
-        svg = "<path d=\"M16 18h6\"></path><path d=\"M16 2v3\"></path><path d=\"M19 15v6\"></path><path d=\"M21 11.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h8.3\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path>",
+        svg = "<path d=\"M16 18h6\"></path><path d=\"M16 2v3\"></path><path d=\"M19 15v6\"></path><path d=\"M21 11.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8.3\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path>",
         categories = "time",
         tags = "day,date,month,year,timestamp,event,birthday,birthdate,plus,add,new,create,+,increase,increment,extra,insert,addition,added,subscribe",
         contributors = "karsa-mistmere,ericfennis,jguddas"
@@ -2685,9 +2685,17 @@ pub enum LucideGlyph {
         contributors = "karsa-mistmere,ericfennis"
     ))]
     CalendarRange,
+    #[cfg(any(feature = "time", feature = "social", feature = "communication"))]
+    #[strum(props(
+        svg = "<path d=\"M13 13a8 8 0 0 1 8 8\"></path><path d=\"M13 17a4 4 0 0 1 4 4\"></path><path d=\"M13 21h.01\"></path><path d=\"M16 2v3\"></path><path d=\"M21 12.05V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h4\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path>",
+        categories = "time,social,communication",
+        tags = "day,date,month,year,timestamp,event,birthday,birthdate,feed,subscribe,subscription,publish,publishing,schedule,events,ics,broadcast,syndication,updates,notifications,upcoming,agenda,public,live,follow,following,digest,channels",
+        contributors = "colebemis,ericfennis,jevail,karsa-mistmere,37chengshan"
+    ))]
+    CalendarRss,
     #[cfg(feature = "time")]
     #[strum(props(
-        svg = "<path d=\"M16 2v3\"></path><path d=\"M21 10.69V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h7.25\"></path><path d=\"m22 21-1.87-1.87\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path><circle cx=\"18\" cy=\"17\" r=\"3\"></circle>",
+        svg = "<path d=\"M16 2v3\"></path><path d=\"M21 10.69V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7.25\"></path><path d=\"m22 21-1.87-1.87\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path><circle cx=\"18\" cy=\"17\" r=\"3\"></circle>",
         categories = "time",
         tags = "day,date,month,year,timestamp,event,birthday,birthdate,search,magnifier,scan,scanning,browsing,finding,find,lookup,query,locate,explore,discover,browse,inspect,examine,investigate,magnifying glass,lens,zoom,inspection,visual search,loupe,events",
         contributors = "karsa-mistmere,ericfennis,jguddas"
@@ -2695,7 +2703,7 @@ pub enum LucideGlyph {
     CalendarSearch,
     #[cfg(any(feature = "time", feature = "arrows"))]
     #[strum(props(
-        svg = "<path d=\"M11 10v4h4\"></path><path d=\"m11 14 1.53-1.60a5 5 0 018 1.5\"></path><path d=\"M16 2v3\"></path><path d=\"m21 18-1.53 1.60a5 5 0 01-8-1.5\"></path><path d=\"M21 22v-4h-4\"></path><path d=\"M21 8.51V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h3.51\"></path><path d=\"M3 9h4\"></path><path d=\"M8 2v3\"></path>",
+        svg = "<path d=\"M11 10v4h4\"></path><path d=\"m11 14 1.53-1.60a5 5 0 0 1 8 1.5\"></path><path d=\"M16 2v3\"></path><path d=\"m21 18-1.53 1.60a5 5 0 0 1-8-1.5\"></path><path d=\"M21 22v-4h-4\"></path><path d=\"M21 8.51V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.51\"></path><path d=\"M3 9h4\"></path><path d=\"M8 2v3\"></path>",
         categories = "time,arrows",
         tags = "day,date,month,year,timestamp,event,birthday,birthdate,synchronize,synchronise,refresh,reload,update,reconnect,retry,renew,rerun,repeat,cycle,transfer,backup,subscribe,recurring,schedule,reminder,automatic,auto",
         contributors = "danielbayley,jguddas,karsa-mistmere,chessurisme"
@@ -2703,7 +2711,7 @@ pub enum LucideGlyph {
     CalendarSync,
     #[cfg(feature = "time")]
     #[strum(props(
-        svg = "<path d=\"M16 2v3\"></path><path d=\"m17 16 5 5\"></path><path d=\"m17 21 5-5\"></path><path d=\"M21 12V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h8\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path>",
+        svg = "<path d=\"M16 2v3\"></path><path d=\"m17 16 5 5\"></path><path d=\"m17 21 5-5\"></path><path d=\"M21 12V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8\"></path><path d=\"M3 9h18\"></path><path d=\"M8 2v3\"></path>",
         categories = "time",
         tags = "day,date,month,year,timestamp,event,birthday,birthdate,x,remove,delete,cancel,clear,close,discard,dismiss,erase,abort,reject,canceled,cancelled,cancellation,cross,times,ex,×,deny,decline,refuse,disabled,failed,unavailable,error,busy",
         contributors = "karsa-mistmere,ericfennis"
@@ -2733,6 +2741,22 @@ pub enum LucideGlyph {
         contributors = "colebemis,ericfennis,jguddas,karsa-mistmere"
     ))]
     Calendars,
+    #[cfg(any(feature = "photography", feature = "devices", feature = "multimedia"))]
+    #[strum(props(
+        svg = "<path d=\"M10 10a2 2 0 11-2-2\"></path><path d=\"M10.00 4.34A6 6 0 0113.65 8H20a2 2 0 012 2v4a2 2 0 01-.767 1.57\"></path><path d=\"M12 14.47V18a2 2 0 01-2 2H5.91a2 2 0 01-2-2v-3.60\"></path><path d=\"M12 16h4\"></path><path d=\"M13.12 13.12a6 6 0 11-8.24-8.24\"></path><path d=\"m2 2 20 20\"></path>",
+        categories = "photography,devices,multimedia",
+        tags = "camera,video,recording,capture,footage,film,movie,lens,equipment,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line",
+        contributors = "HACENE-IHAB,karsa-mistmere"
+    ))]
+    CamcorderOff,
+    #[cfg(any(feature = "photography", feature = "devices", feature = "multimedia"))]
+    #[strum(props(
+        svg = "<path d=\"M12 14.47V18a2 2 0 01-2 2H5.91a2 2 0 01-2-2v-3.60\"></path><path d=\"M12 16h8a2 2 0 002-2v-4a2 2 0 00-2-2h-6.34\"></path><circle cx=\"8\" cy=\"10\" r=\"2\"></circle><circle cx=\"8\" cy=\"10\" r=\"6\"></circle>",
+        categories = "photography,devices,multimedia",
+        tags = "camera,video,recording,capture,footage,film,movie,lens,equipment",
+        contributors = "HACENE-IHAB,karsa-mistmere"
+    ))]
+    Camcorder,
     #[cfg(any(
         feature = "photography",
         feature = "devices",
@@ -2759,7 +2783,7 @@ pub enum LucideGlyph {
     Camera,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"m17 22 1.66-2.49a2 2 0 00.33-1.11V5.60a2 2 0 00-.336-1.11L17 2\"></path><path d=\"M18 22H6\"></path><path d=\"M18 2H6\"></path><path d=\"M5 17h14\"></path><path d=\"M5 7h14\"></path><path d=\"m7 22-1.66-2.49A2 2 0 015 18.39V5.60a2 2 0 01.33-1.11L7 2\"></path>",
+        svg = "<path d=\"m17 22 1.66-2.49a2 2 0 0 0 .336-1.11V5.60a2 2 0 0 0-.336-1.11L17 2\"></path><path d=\"M18 22H6\"></path><path d=\"M18 2H6\"></path><path d=\"M5 17h14\"></path><path d=\"M5 7h14\"></path><path d=\"m7 22-1.66-2.49A2 2 0 0 1 5 18.39V5.60a2 2 0 0 1 .336-1.11L7 2\"></path>",
         categories = "food-beverage",
         tags = "beverage,drink,food,soda,tin,beer,alcohol,waste",
         contributors = "karsa-mistmere,jaynewey"
@@ -2767,7 +2791,7 @@ pub enum LucideGlyph {
     CanSoda,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M21 10.5a9 2.5 0 01-18 0v8a9 2.5 0 0018 0z\"></path><path d=\"M21 10.5A9 2.5 25.32 004.59 3.47 9 2.5 25.32 0021 10.5\"></path><path d=\"M3 10.5a9 2.5 0 016.52-2.40\"></path><path d=\"M9 16.85a31 31 0 006 0\"></path>",
+        svg = "<path d=\"M21 10.5a9 2.5 0 0 1-18 0v8a9 2.5 0 0 0 18 0z\"></path><path d=\"M21 10.5A9 2.5 25.32 0 0 4.59 3.47 9 2.5 25.32 0 0 21 10.5\"></path><path d=\"M3 10.5a9 2.5 0 0 1 6.52-2.40\"></path><path d=\"M9 16.85a31 31 0 0 0 6 0\"></path>",
         categories = "food-beverage",
         tags = "food,storage,groceries,tin,metal,recyclable,container,pantry,grocery,preserved",
         contributors = "l0uisgrange,karsa-mistmere"
@@ -2815,7 +2839,7 @@ pub enum LucideGlyph {
     Cannabis,
     #[cfg(any(feature = "shopping", feature = "sports"))]
     #[strum(props(
-        svg = "<path d=\"M11.04 4.01a12 12 0 00-2.63 11.10\"></path><path d=\"M5 16c3.29 0 6-3 10-3a8 8 0 016.81 3.79 1.33 1.33 0 01.19.70.5.5 0 01-.5.5c-.732.00-2.04-1.00-3.5-1-3.00.008-5.19 2.98-8 3-2.76 0-5-1.79-5-4-1.5 0-2.54-.664-2.71-1.3A8.5 8.5 0 1119 12.5a8.6 8.6 0 01-.131 1.49\"></path>",
+        svg = "<path d=\"M11.04 4.01a12 12 0 0 0-2.63 11.10\"></path><path d=\"M5 16c3.29 0 6-3 10-3a8 8 0 0 1 6.81 3.79 1.33 1.33 0 0 1 .19.70.5.5 0 0 1-.5.5c-.732.00-2.04-1.00-3.5-1-3.00.008-5.19 2.98-8 3-2.76 0-5-1.79-5-4-1.5 0-2.54-.664-2.71-1.3A8.5 8.5 0 1 1 19 12.5a8.6 8.6 0 0 1-.131 1.49\"></path>",
         categories = "shopping,sports",
         tags = "hat,baseball,baseball cap,snapback,trucker hat,visor,peak,brim,headwear,headgear,sports,merchandise,apparel,fashion,accessory,casual,shopping,store,clothing,clothes",
         contributors = "Flaig82,karsa-mistmere"
@@ -2831,7 +2855,7 @@ pub enum LucideGlyph {
     CaptionsOff,
     #[cfg(any(feature = "multimedia", feature = "accessibility"))]
     #[strum(props(
-        svg = "<rect height=\"14\" rx=\"2\" ry=\"2\" width=\"18\" x=\"3\" y=\"5\"></rect><path d=\"M7 15h4M15 15h2M7 11h2M13 11h4\"></path>",
+        svg = "<rect height=\"14\" rx=\"2\" ry=\"2\" width=\"18\" x=\"3\" y=\"5\"></rect><path d=\"M7 15h4m4 0h2M7 11h2m4 0h4\"></path>",
         categories = "multimedia,accessibility",
         tags = "text,typography,typesetting,formatting,writing,lines,paragraph,closed captions,subtitles,subhead,transcription,transcribe,dialogue,accessibility",
         contributors = "DefaultLP"
@@ -2963,7 +2987,7 @@ pub enum LucideGlyph {
     Carrot,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M10 10H5v10a2 2 0 002 2h10a2 2 0 002-2v-1\"></path><path d=\"M13 22v-9\"></path><path d=\"M13.90 8.24 16 6h-4.34\"></path><path d=\"M19 13.34V10a2 2 0 00-.539-1.36L16 6V3a1 1 0 00-1-1H9a1 1 0 00-.857.48\"></path><path d=\"m2 2 20 20\"></path><path d=\"M7.03 7.03 5.53 8.63A2 2 0 005 10\"></path>",
+        svg = "<path d=\"M10 10H5v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-1\"></path><path d=\"M13 22v-9\"></path><path d=\"M13.90 8.24 16 6h-4.34\"></path><path d=\"M19 13.34V10a2 2 0 0 0-.539-1.36L16 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-.857.48\"></path><path d=\"m2 2 20 20\"></path><path d=\"M7.03 7.03 5.53 8.63A2 2 0 0 0 5 10\"></path>",
         categories = "food-beverage",
         tags = "milk,dairy,beverage,drink,diet,lactose,liquid,liter,litre,pint,pints,pasteurized,skim,skimmed,container,packaging,grocery,juice,cream,cow,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,lactose free,non dairy,allergy,intolerance,vegan",
         contributors = "danielbayley,karsa-mistmere"
@@ -2971,7 +2995,7 @@ pub enum LucideGlyph {
     CartonOff,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M13 22V10a2 2 0 01.53-1.36L16 6H8L5.53 8.63A2 2 0 005 10v10a2 2 0 002 2h10a2 2 0 002-2V10a2 2 0 00-.539-1.36L16 6V3a1 1 0 00-1-1H9a1 1 0 00-1 1v3\"></path><path d=\"M5 10h8\"></path>",
+        svg = "<path d=\"M13 22V10a2 2 0 0 1 .539-1.36L16 6H8L5.53 8.63A2 2 0 0 0 5 10v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V10a2 2 0 0 0-.539-1.36L16 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3\"></path><path d=\"M5 10h8\"></path>",
         categories = "food-beverage",
         tags = "milk,dairy,beverage,drink,diet,lactose,liquid,liter,litre,pint,pints,pasteurized,skim,skimmed,container,packaging,grocery,juice,cream,cow",
         contributors = "danielbayley,karsa-mistmere"
@@ -3027,7 +3051,7 @@ pub enum LucideGlyph {
     Castle,
     #[cfg(feature = "animals")]
     #[strum(props(
-        svg = "<path d=\"M12 5c.67 0 1.35.09 2 .26 1.78-2 5.03-2.84 6.42-2.26 1.4.58-.42 7-.42 7 .57 1.07 1 2.24 1 3.44C21 17.9 16.97 21 12 21s-9-3-9-7.56c0-1.25.5-2.4 1-3.44 0 0-1.89-6.42-.5-7 1.39-.58 4.72.23 6.5 2.23A9.04 9.04 0 0 1 12 5Z\"></path><path d=\"M8 14v.5\"></path><path d=\"M16 14v.5\"></path><path d=\"M11.25 16.25h1.5L12 17l-.75-.75Z\"></path>",
+        svg = "<path d=\"M12 5c.67 0 1.35.09 2 .26 1.78-2 5.03-2.84 6.42-2.26 1.4.58-.42 7-.42 7 .57 1.07 1 2.24 1 3.44C21 17.9 16.97 21 12 21s-9-3-9-7.56c0-1.25.5-2.4 1-3.44 0 0-1.89-6.42-.5-7s4.72.23 6.5 2.23A9 9 0 0 1 12 5\"></path><path d=\"M8 14v.5\"></path><path d=\"M16 14v.5\"></path><path d=\"M11.25 16.25h1.5L12 17z\"></path>",
         categories = "animals",
         tags = "animal,pet,kitten,feline",
         contributors = "kemie"
@@ -3051,7 +3075,7 @@ pub enum LucideGlyph {
     Cctv,
     #[cfg(any(feature = "security", feature = "files"))]
     #[strum(props(
-        svg = "<path d=\"M12 10H6\"></path><path d=\"m20.69 15.47 1.29 4.88a.5.5 0 01-.698.59l-1.84-.849a1 1 0 00-.879.00l-1.84.85a.5.5 0 01-.692-.593l1.29-4.88\"></path><path d=\"M22 6.67V6a2 2 0 00-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2h8\"></path><path d=\"M6 14h4\"></path><circle cx=\"19\" cy=\"13\" r=\"3\"></circle>",
+        svg = "<path d=\"M12 10H6\"></path><path d=\"m20.69 15.47 1.29 4.88a.5.5 0 0 1-.698.59l-1.84-.849a1 1 0 0 0-.879.00l-1.84.85a.5.5 0 0 1-.692-.593l1.29-4.88\"></path><path d=\"M22 6.67V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8\"></path><path d=\"M6 14h4\"></path><circle cx=\"19\" cy=\"13\" r=\"3\"></circle>",
         categories = "security,files",
         tags = "award,ribbon,medal,achievement,pinned,badge,recognition,laurel,commendation,diploma,official,proof,fact,verified,license,warrant,authorization,legal,ownership,credential,ssl,tls,security,trust,cybersecurity,authority,graduation,study",
         contributors = "rrod497"
@@ -3235,7 +3259,7 @@ pub enum LucideGlyph {
     ChartPie,
     #[cfg(any(feature = "charts", feature = "science", feature = "math"))]
     #[strum(props(
-        svg = "<path d=\"M13 3v18\"></path><path d=\"M3 12h18\"></path><path d=\"M3 3v16a2 2 0 002 2h16\"></path><circle cx=\"17.5\" cy=\"5.5\" fill=\"currentColor\" r=\"0.5\"></circle><circle cx=\"19.5\" cy=\"16.5\" fill=\"currentColor\" r=\"0.5\"></circle><circle cx=\"7.5\" cy=\"16.5\" fill=\"currentColor\" r=\"0.5\"></circle><circle cx=\"7.5\" cy=\"7.5\" fill=\"currentColor\" r=\"0.5\"></circle>",
+        svg = "<path d=\"M13 3v18\"></path><path d=\"M3 12h18\"></path><path d=\"M3 3v16a2 2 0 0 0 2 2h16\"></path><circle cx=\"17.5\" cy=\"5.5\" fill=\"currentColor\" r=\".5\"></circle><circle cx=\"19.5\" cy=\"16.5\" fill=\"currentColor\" r=\".5\"></circle><circle cx=\"7.5\" cy=\"16.5\" fill=\"currentColor\" r=\".5\"></circle><circle cx=\"7.5\" cy=\"7.5\" fill=\"currentColor\" r=\".5\"></circle>",
         categories = "charts,science,math",
         tags = "diagram,graph,visualization,data,analytics,analysis,statistics,presentation,reporting,data visualisation,visualisation,analyze,kpi,metrics,insights,quadrant,chart,chart-scatter,scatter plot,2x2,matrix,segmentation,correlation,comparison,risk,swot,clustering",
         contributors = "danielbayley,ericfennis,nito"
@@ -3275,7 +3299,7 @@ pub enum LucideGlyph {
     CheckCheck,
     #[cfg(feature = "notifications")]
     #[strum(props(
-        svg = "<path d=\"M20 4L9 15\"></path><path d=\"M21 19L3 19\"></path><path d=\"M9 15L4 10\"></path>",
+        svg = "<path d=\"M20 4 9 15\"></path><path d=\"M21 19H3\"></path><path d=\"m9 15-5-5\"></path>",
         categories = "notifications",
         tags = "checkmark,done,completed,finished,successful,confirmed,verified,validated,approved,accepted,correct,valid,ticked,task,todo,selected,okay,ok,enabled",
         contributors = "colebemis,oosawy"
@@ -3291,7 +3315,7 @@ pub enum LucideGlyph {
     Check,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M14 11a3 3 0 01-6 0 5 5 0 016 0\"></path><path d=\"M14.29 2.43a1.55 1.55 0 011.46-.088l.278.13A10.33 10.33 0 0122 11v8a2 2 0 01-2 2h-1.75a.28.28 0 01-.265-.25 2 2 0 00-3.97 0 .28.28 0 01-.265.25H4a2 2 0 01-2-2v-.75a.28.28 0 01.25-.265 2 2 0 00-.046-3.97.21.21 0 01-.204-.214v-2.67a2 2 0 01.95-1.70l6.06-3.73a.3.3 0 01.27-.002A2.5 2.5 0 0013 3.5l-.002-.104a.3.3 0 01.12-.24z\"></path><path d=\"M22 11h-8\"></path><path d=\"M8 11H2\"></path>",
+        svg = "<path d=\"M14 11a3 3 0 0 1-6 0 5 5 0 0 1 6 0\"></path><path d=\"M14.29 2.43a1.55 1.55 0 0 1 1.46-.088l.278.13A10.33 10.33 0 0 1 22 11v8a2 2 0 0 1-2 2h-1.75a.28.28 0 0 1-.265-.25 2 2 0 0 0-3.97 0 .28.28 0 0 1-.265.25H4a2 2 0 0 1-2-2v-.75a.28.28 0 0 1 .25-.265 2 2 0 0 0-.046-3.97.21.21 0 0 1-.204-.214v-2.67a2 2 0 0 1 .952-1.70l6.06-3.73a.3.3 0 0 1 .27-.002A2.5 2.5 0 0 0 13 3.5l-.002-.104a.3.3 0 0 1 .122-.24z\"></path><path d=\"M22 11h-8\"></path><path d=\"M8 11H2\"></path>",
         categories = "food-beverage",
         tags = "swiss,holes,fondue,emmental,gouda,edam,cheddar,brie,mozzarella,feta,halloumi,gorgonzola,roquefort,camembert,dairy,snack,dish,restaurant,lunch,meal,savory,savoury,cookery,cooking,grilled",
         contributors = "danielbayley,karsa-mistmere"
@@ -3299,7 +3323,7 @@ pub enum LucideGlyph {
     Cheese,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M10 11v5\"></path><path d=\"M14 11v5\"></path><path d=\"M6 12.65c0-.457-.316-.844-.727-1.04A4 4 0 017.52 4.03a1.53 1.53 0 001.36-.547 4 4 0 016.22 0 1.53 1.53 0 001.36.547 4 4 0 012.24 7.57c-.411.19-.727.58-.727 1.04V19a2 2 0 01-2 2H8a2 2 0 01-2-2z\"></path><path d=\"M6 16h12\"></path>",
+        svg = "<path d=\"M10 11v5\"></path><path d=\"M14 11v5\"></path><path d=\"M6 12.65c0-.457-.316-.844-.727-1.04A4 4 0 0 1 7.52 4.03a1.53 1.53 0 0 0 1.36-.547 4 4 0 0 1 6.22 0 1.53 1.53 0 0 0 1.36.547 4 4 0 0 1 2.24 7.57c-.411.19-.727.58-.727 1.04V19a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z\"></path><path d=\"M6 16h12\"></path>",
         categories = "food-beverage",
         tags = "toque blanche,culinary cap,cooking,baking,culinary,gastronomy,food,kitchen,restaurant,cuisine,catering,meal,dining,gourmet,apron,uniform,menu,toque,cook,baker,cookery,headwear,headgear,cap,kitchen staff,culinary professional,food service,hospitality",
         contributors = "karsa-mistmere,ericfennis,jguddas"
@@ -3307,7 +3331,7 @@ pub enum LucideGlyph {
     ChefHat,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M2 17a5 5 0 0 0 10 0c0-2.76-2.5-5-5-3-2.5-2-5 .24-5 3Z\"></path><path d=\"M12 17a5 5 0 0 0 10 0c0-2.76-2.5-5-5-3-2.5-2-5 .24-5 3Z\"></path><path d=\"M7 14c3.22-2.91 4.29-8.75 5-12 1.66 2.38 4.94 9 5 12\"></path><path d=\"M22 9c-4.29 0-7.14-2.33-10-7 5.71 0 10 4.67 10 7Z\"></path>",
+        svg = "<path d=\"M2 17a5 5 0 0 0 10 0c0-2.76-2.5-5-5-3-2.5-2-5 .24-5 3\"></path><path d=\"M12 17a5 5 0 0 0 10 0c0-2.76-2.5-5-5-3-2.5-2-5 .24-5 3\"></path><path d=\"M7 14c3.22-2.91 4.29-8.75 5-12 1.66 2.38 4.94 9 5 12\"></path><path d=\"M22 9c-4.29 0-7.14-2.33-10-7 5.71 0 10 4.67 10 7\"></path>",
         categories = "food-beverage",
         tags = "fruit,food",
         contributors = "karsa-mistmere"
@@ -3347,7 +3371,7 @@ pub enum LucideGlyph {
     ChessPawn,
     #[cfg(feature = "gaming")]
     #[strum(props(
-        svg = "<path d=\"m10.68 5.49-.996 4.98a.65.65 0 01-1.13.295L5.88 7.66\"></path><path d=\"m13.32 5.5.99 4.98a.65.65 0 001.13.296l2.66-3.11\"></path><path d=\"M20.42 8.95 17.5 18\"></path><path d=\"M4 20a2 2 0 012-2h12a2 2 0 012 2v1a1 1 0 01-1 1H5a1 1 0 01-1-1z\"></path><path d=\"M6.5 18 3.57 8.95\"></path><circle cx=\"12\" cy=\"4\" r=\"2\"></circle><circle cx=\"20\" cy=\"7\" r=\"2\"></circle><circle cx=\"4\" cy=\"7\" r=\"2\"></circle>",
+        svg = "<path d=\"m10.68 5.49-.996 4.98a.65.65 0 0 1-1.13.295L5.88 7.66\"></path><path d=\"m13.32 5.5.99 4.98a.65.65 0 0 0 1.13.296l2.66-3.11\"></path><path d=\"M20.42 8.95 17.5 18\"></path><path d=\"M4 20a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z\"></path><path d=\"M6.5 18 3.57 8.95\"></path><circle cx=\"12\" cy=\"4\" r=\"2\"></circle><circle cx=\"20\" cy=\"7\" r=\"2\"></circle><circle cx=\"4\" cy=\"7\" r=\"2\"></circle>",
         categories = "gaming",
         tags = "ruler,crown,piece,board game,stalemate",
         contributors = "karsa-mistmere"
@@ -3563,7 +3587,7 @@ pub enum LucideGlyph {
     ChevronsUp,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M12 2v10\"></path><path d=\"M17 12V4.4a.4.4 0 00-.4-.4A1.6 1.6 0 0115 2.4a.4.4 0 00-.4-.4H9a2 2 0 00-2 2v8\"></path><path d=\"M5 14a2 2 0 012-2h10a2 2 0 012 2v2a1 1 0 01-1 1 2 2 0 01-.9-.203l-1.2-.594a2 2 0 00-1.8 0l-1.2.59a2 2 0 01-1.8 0l-1.2-.594a2 2 0 00-1.8 0l-1.2.59a2 2 0 01-.9.19A1 1 0 015 16z\"></path><path d=\"M7 16.74V20a2 2 0 002 2h6a2 2 0 002-2v-3.25\"></path><path d=\"M7 7h10\"></path>",
+        svg = "<path d=\"M12 2v10\"></path><path d=\"M17 12V4.4a.4.4 0 0 0-.4-.4A1.6 1.6 0 0 1 15 2.4a.4.4 0 0 0-.4-.4H9a2 2 0 0 0-2 2v8\"></path><path d=\"M5 14a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2a1 1 0 0 1-1 1 2 2 0 0 1-.9-.203l-1.2-.594a2 2 0 0 0-1.8 0l-1.2.59a2 2 0 0 1-1.8 0l-1.2-.594a2 2 0 0 0-1.8 0l-1.2.59a2 2 0 0 1-.9.19A1 1 0 0 1 5 16z\"></path><path d=\"M7 16.74V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-3.25\"></path><path d=\"M7 7h10\"></path>",
         categories = "food-beverage",
         tags = "candy,dessert,snack,sweet,confectionery,cocoa,treat,sugar,nibble,munch",
         contributors = "rrod497,karsa-mistmere"
@@ -3723,7 +3747,7 @@ pub enum LucideGlyph {
     CircleChevronUp,
     #[cfg(feature = "arrows")]
     #[strum(props(
-        svg = "<path d=\"M9 14L12 17L15 14\"></path><path d=\"M9 8L12 11L15 8\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
+        svg = "<path d=\"m9 14 3 3 3-3\"></path><path d=\"m9 8 3 3 3-3\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
         categories = "arrows",
         tags = "direction,movement,vertical,downward,downwards,south,descend,page down,navigation,final,ending,end,last page,latest,following,forward,forwards,subsequent,bottom,page,scroll,jump,caret,button,skip,feed,chat,pagination,fast,media",
         contributors = "ypotti,karsa-mistmere,ericfennis,jguddas,colebemis,AlexandrePhilibert"
@@ -3731,7 +3755,7 @@ pub enum LucideGlyph {
     CircleChevronsDown,
     #[cfg(any(feature = "arrows", feature = "multimedia"))]
     #[strum(props(
-        svg = "<path d=\"M10 9L7 12L10 15\"></path><path d=\"M16 9L13 12L16 15\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
+        svg = "<path d=\"m10 9-3 3 3 3\"></path><path d=\"m16 9-3 3 3 3\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
         categories = "arrows,multimedia",
         tags = "direction,movement,horizontal,leftward,leftwards,west,navigation,initial,beginning,home,first page,earliest,preceding,back,backward,backwards,prior,previous,rewind,first,start,music,caret,button,pagination,skip,skip-back,seek-back,media-controls,player,playlist,track,chapter,jump,timeline,controls",
         contributors = "ypotti,karsa-mistmere,ericfennis,jguddas,colebemis,AlexandrePhilibert"
@@ -3739,7 +3763,7 @@ pub enum LucideGlyph {
     CircleChevronsLeft,
     #[cfg(any(feature = "arrows", feature = "multimedia"))]
     #[strum(props(
-        svg = "<path d=\"M14 15L17 12L14 9\"></path><path d=\"M8 15L11 12L8 9\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
+        svg = "<path d=\"m14 15 3-3-3-3\"></path><path d=\"m8 15 3-3-3-3\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
         categories = "arrows,multimedia",
         tags = "direction,movement,horizontal,rightward,rightwards,east,navigation,final,ending,end,last page,latest,following,forward,forwards,subsequent,next,skip,fast forward,last,music,caret,button,pagination,jump,seek,seek forward,player control,chapter,track,timeline,navigation control",
         contributors = "ypotti,karsa-mistmere,ericfennis,jguddas,colebemis,AlexandrePhilibert"
@@ -3747,7 +3771,7 @@ pub enum LucideGlyph {
     CircleChevronsRight,
     #[cfg(feature = "arrows")]
     #[strum(props(
-        svg = "<path d=\"M15 10L12 7L9 10\"></path><path d=\"M15 16L12 13L9 16\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
+        svg = "<path d=\"m15 10-3-3-3 3\"></path><path d=\"m15 16-3-3-3 3\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
         categories = "arrows",
         tags = "direction,movement,vertical,upward,upwards,north,ascend,page up,navigation,initial,beginning,home,first page,earliest,preceding,back,backward,backwards,prior,top,page,back to top,scroll,jump,caret,button,skip,pagination,fast,fast scroll,rewind,jump to start,floating action button,anchor,timeline",
         contributors = "ypotti,karsa-mistmere,ericfennis,jguddas,colebemis,AlexandrePhilibert"
@@ -3755,7 +3779,7 @@ pub enum LucideGlyph {
     CircleChevronsUp,
     #[cfg(any(feature = "shapes", feature = "development", feature = "notifications"))]
     #[strum(props(
-        svg = "<path d=\"M10.1 2.18a10 10 0 013.8 0\"></path><path d=\"M13.9 21.81a10 10 0 01-3.8 0\"></path><path d=\"m16 9-5.5 5.5L8 12\"></path><path d=\"M17.60 3.72a10 10 0 012.69 2.7\"></path><path d=\"M2.18 13.9a10 10 0 010-3.8\"></path><path d=\"M20.27 17.60a10 10 0 01-2.7 2.69\"></path><path d=\"M21.81 10.1a10 10 0 010 3.8\"></path><path d=\"M3.72 6.39a10 10 0 012.7-2.69\"></path><path d=\"M6.39 20.27a10 10 0 01-2.69-2.7\"></path>",
+        svg = "<path d=\"M10.1 2.18a10 10 0 0 1 3.8 0\"></path><path d=\"M13.9 21.81a10 10 0 0 1-3.8 0\"></path><path d=\"m16 9-5.5 5.5L8 12\"></path><path d=\"M17.60 3.72a10 10 0 0 1 2.69 2.7\"></path><path d=\"M2.18 13.9a10 10 0 0 1 0-3.8\"></path><path d=\"M20.27 17.60a10 10 0 0 1-2.7 2.69\"></path><path d=\"M21.81 10.1a10 10 0 0 1 0 3.8\"></path><path d=\"M3.72 6.39a10 10 0 0 1 2.7-2.69\"></path><path d=\"M6.39 20.27a10 10 0 0 1-2.69-2.7\"></path>",
         categories = "shapes,development,notifications",
         tags = "dashed,dotted,broken line,pending,dot,progress,issue,draft,code,coding,version control,checkmark,done,completed,finished,successful,confirmed,verified,validated,approved,accepted,correct,valid,ticked,task,todo,selected,okay,ok,enabled,changes,revision,reapproval,published,schedule,assignment,request,review",
         contributors = "colebemis,danielbayley,jguddas,karsa-mistmere"
@@ -3787,7 +3811,7 @@ pub enum LucideGlyph {
     CircleDollarSign,
     #[cfg(any(feature = "shapes", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"M10.1 2.18a9.93 9.93 0 0 1 3.8 0\"></path><path d=\"M17.6 3.71a9.95 9.95 0 0 1 2.69 2.7\"></path><path d=\"M21.82 10.1a9.93 9.93 0 0 1 0 3.8\"></path><path d=\"M20.29 17.6a9.95 9.95 0 0 1-2.7 2.69\"></path><path d=\"M13.9 21.82a9.94 9.94 0 0 1-3.8 0\"></path><path d=\"M6.4 20.29a9.95 9.95 0 0 1-2.69-2.7\"></path><path d=\"M2.18 13.9a9.93 9.93 0 0 1 0-3.8\"></path><path d=\"M3.71 6.4a9.95 9.95 0 0 1 2.7-2.69\"></path><circle cx=\"12\" cy=\"12\" r=\"1\"></circle>",
+        svg = "<path d=\"M10.1 2.18a9.9 9.9 0 0 1 3.8 0\"></path><path d=\"M17.6 3.71a10 10 0 0 1 2.69 2.7\"></path><path d=\"M21.82 10.1a9.9 9.9 0 0 1 0 3.8\"></path><path d=\"M20.29 17.6a10 10 0 0 1-2.7 2.69\"></path><path d=\"M13.9 21.82a9.9 9.9 0 0 1-3.8 0\"></path><path d=\"M6.4 20.29a10 10 0 0 1-2.69-2.7\"></path><path d=\"M2.18 13.9a9.9 9.9 0 0 1 0-3.8\"></path><path d=\"M3.71 6.4a10 10 0 0 1 2.7-2.69\"></path><circle cx=\"12\" cy=\"12\" r=\"1\"></circle>",
         categories = "shapes,development",
         tags = "dashed,dotted,broken line,pending,progress,issue,draft,code,coding,version control",
         contributors = "danielbayley"
@@ -3843,7 +3867,7 @@ pub enum LucideGlyph {
     CircleFadingArrowUp,
     #[cfg(feature = "notifications")]
     #[strum(props(
-        svg = "<path d=\"M12 2a10 10 0 017.38 16.75\"></path><path d=\"m16 9-5.5 5.5L8 12\"></path><path d=\"M2.5 8.87a10 10 0 00-.5 3\"></path><path d=\"M2.83 16a10 10 0 002.43 3.4\"></path><path d=\"M4.63 5.23a10 10 0 01.89-.857\"></path><path d=\"M8.64 21.42a10 10 0 007.63-.38\"></path>",
+        svg = "<path d=\"M12 2a10 10 0 0 1 7.38 16.75\"></path><path d=\"m16 9-5.5 5.5L8 12\"></path><path d=\"M2.5 8.87a10 10 0 0 0-.5 3\"></path><path d=\"M2.83 16a10 10 0 0 0 2.43 3.4\"></path><path d=\"M4.63 5.23a10 10 0 0 1 .891-.857\"></path><path d=\"M8.64 21.42a10 10 0 0 0 7.63-.38\"></path>",
         categories = "notifications",
         tags = "checkmark,done,completed,finished,successful,confirmed,verified,validated,approved,accepted,correct,valid,ticked,task,todo,selected,okay,ok,enabled,pending,progress,processing,verifying,loading",
         contributors = "n2duc"
@@ -3883,7 +3907,7 @@ pub enum LucideGlyph {
     CircleLetterA,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M9 12h4.84a2.24 2.24 0 011.52.586 2 2 0 01.00 2.82 2.24 2.24 0 01-1.52.586H9.5a.5.5 0 01-.5-.5v-7a.5.5 0 01.5-.5H13a2 2 0 010 4\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
+        svg = "<path d=\"M9 12h4.84a2.24 2.24 0 0 1 1.52.586 2 2 0 0 1 .001 2.82 2.24 2.24 0 0 1-1.52.586H9.5a.5.5 0 0 1-.5-.5v-7a.5.5 0 0 1 .5-.5H13a2 2 0 0 1 0 4\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
         categories = "letters-digits",
         tags = "strong,emphasis,format,alphabet,character,text,font,typography,uppercase,bold,blood type,byte,computing,b-side,bus,transit",
         contributors = "colebemis,csandman,ericfennis,jguddas,karsa-mistmere"
@@ -3899,7 +3923,7 @@ pub enum LucideGlyph {
     CircleLetterC,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M12 8a4 4 0 010 8H9.41A.41.41 0 019 15.58V8.41A.41.41 0 019.41 8z\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
+        svg = "<path d=\"M12 8a4 4 0 0 1 0 8H9.41A.41.41 0 0 1 9 15.58V8.41A.41.41 0 0 1 9.41 8z\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,drive,gear,diameter,measurement,vitamin,grade,rating",
         contributors = "karsa-mistmere"
@@ -3923,7 +3947,7 @@ pub enum LucideGlyph {
     CircleLetterF,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M12.5 12H15v2.26a.88.88 0 01-.263.65A4 4 0 1112 8h2.5\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
+        svg = "<path d=\"M12.5 12H15v2.26a.88.88 0 0 1-.263.65A4 4 0 1 1 12 8h2.5\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,gravity,g-force,gram,measurement",
         contributors = "karsa-mistmere"
@@ -3947,7 +3971,7 @@ pub enum LucideGlyph {
     CircleLetterI,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M14 8v5.5a1 1 0 01-5 0V13\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
+        svg = "<path d=\"M14 8v5.5a1 1 0 0 1-5 0V13\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,joule,energy,java,javascript,code",
         contributors = "karsa-mistmere"
@@ -3979,7 +4003,7 @@ pub enum LucideGlyph {
     CircleLetterM,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M9 16V8.57a.496.49 0 01.93-.243l4.12 7.43A.496.49 0 0015 15.52V8\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
+        svg = "<path d=\"M9 16V8.57a.496.49 0 0 1 .937-.243l4.12 7.43A.496.49 0 0 0 15 15.52V8\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,north,neutral,gear,new,nitrogen,chemistry,newton,force,sample size,statistics",
         contributors = "karsa-mistmere"
@@ -3999,7 +4023,7 @@ pub enum LucideGlyph {
         feature = "transportation"
     ))]
     #[strum(props(
-        svg = "<path d=\"M12 12h1a2 2 0 000-4H9.5a.5.5 0 00-.5.5V9\"></path><path d=\"M15.65 21.31A10 10 0 012.69 8.34\"></path><path d=\"M22 22 2 2\"></path><path d=\"M4.92 4.92a10 10 0 0116.72 4.48 10 10 0 01-2.58 9.65\"></path><path d=\"M9 14.65V16\"></path>",
+        svg = "<path d=\"M12 12h1a2 2 0 0 0 0-4H9.5a.5.5 0 0 0-.5.5V9\"></path><path d=\"M15.65 21.31A10 10 0 0 1 2.69 8.34\"></path><path d=\"M22 22 2 2\"></path><path d=\"M4.92 4.92a10 10 0 0 1 16.72 4.48 10 10 0 0 1-2.58 9.65\"></path><path d=\"M9 14.65V16\"></path>",
         categories = "letters-digits,navigation,transportation",
         tags = "alphabet,character,text,font,typography,uppercase,parking,phosphorus,chemistry,p-value,statistics,piano,soft,music,page,probability,math,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,no parking",
         contributors = "karsa-mistmere,jguddas,ericfennis"
@@ -4035,7 +4059,7 @@ pub enum LucideGlyph {
     CircleLetterR,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M14.5 8H11a2 2 0 100 4h2a2 2 0 110 4H9\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
+        svg = "<path d=\"M14.5 8H11a2 2 0 1 0 0 4h2a2 2 0 1 1 0 4H9\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,south,small,size,second,time,sulfur,chemistry,save,siemens,electricity",
         contributors = "ericfennis,johnletey,csandman,karsa-mistmere"
@@ -4067,7 +4091,7 @@ pub enum LucideGlyph {
     CircleLetterV,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"m16 8-1.59 7.59a.497.49 0 01-.97.03l-.96-3.27a.5.5 0 00-.959 0l-.96 3.27a.496.49 0 01-.969-.038L8 8\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
+        svg = "<path d=\"m16 8-1.59 7.59a.497.49 0 0 1-.97.03l-.96-3.27a.5.5 0 0 0-.959 0l-.96 3.27a.496.49 0 0 1-.969-.038L8 8\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,watt,power,west,width,measurement,tungsten,chemistry,win",
         contributors = "karsa-mistmere"
@@ -4097,6 +4121,14 @@ pub enum LucideGlyph {
         contributors = "karsa-mistmere"
     ))]
     CircleLetterZ,
+    #[cfg(any(feature = "text", feature = "layout"))]
+    #[strum(props(
+        svg = "<circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"M12 12h4\"></path><path d=\"M12 16h4\"></path><path d=\"M12 8h4\"></path><path d=\"M8 12h.01\"></path><path d=\"M8 16h.01\"></path><path d=\"M8 8h.01\"></path>",
+        categories = "text,layout",
+        tags = "text,typography,typesetting,formatting,writing,lines,paragraph,options,bullets,unordered,items,menu,navigation,view,button",
+        contributors = "karsa-mistmere"
+    ))]
+    CircleList,
     #[cfg(feature = "math")]
     #[strum(props(
         svg = "<circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"M8 12h8\"></path>",
@@ -4184,7 +4216,7 @@ pub enum LucideGlyph {
     CirclePower,
     #[cfg(any(feature = "accessibility", feature = "text", feature = "notifications"))]
     #[strum(props(
-        svg = "<circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5\"></path><path d=\"M12 17h.01\"></path>",
+        svg = "<circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5\"></path><path d=\"M12 17h.01\"></path>",
         categories = "accessibility,text,notifications",
         tags = "help,assistance,support,guide,tutorial,manual,faq,hint,query,unknown,unidentified,unspecified,uncertain,unsure,doubt,undetermined,missing,to be determined,mystery,question,question mark,?,quiz,inquiry,enquiry,ask,punctuation,symbol",
         contributors = "danbovey,colebemis,csandman,ericfennis,danielbayley"
@@ -4216,7 +4248,7 @@ pub enum LucideGlyph {
     CircleSmall,
     #[cfg(feature = "design")]
     #[strum(props(
-        svg = "<path d=\"M6 12H2\"></path><path d=\"M7.33 17 L4 17\"></path><path d=\"M7.33 7 L3.5 7\"></path><circle cx=\"16\" cy=\"12\" r=\"6\"></circle>",
+        svg = "<path d=\"M6 12H2\"></path><path d=\"M7.33 17H4\"></path><path d=\"M7.33 7H3.5\"></path><circle cx=\"16\" cy=\"12\" r=\"6\"></circle>",
         categories = "design",
         tags = "fast,quick,motion,movement,moving,velocity,animation,express,acceleration,rapid,swift,racing,momentum,motion blur",
         contributors = "ericfennis"
@@ -4328,7 +4360,7 @@ pub enum LucideGlyph {
     ClipboardCheck,
     #[cfg(any(feature = "text", feature = "time"))]
     #[strum(props(
-        svg = "<path d=\"M16 4h2a2 2 0 012 2v2.51\"></path><path d=\"M17 15.5v1.7l1 .625\"></path><path d=\"M8 4H6a2 2 0 00-2 2v14a2 2 0 002 2h3.51\"></path><circle cx=\"17\" cy=\"17\" r=\"5\"></circle><rect height=\"4\" rx=\"1\" width=\"8\" x=\"8\" y=\"2\"></rect>",
+        svg = "<path d=\"M16 4h2a2 2 0 0 1 2 2v2.51\"></path><path d=\"M17 15.5v1.7l1 .625\"></path><path d=\"M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.51\"></path><circle cx=\"17\" cy=\"17\" r=\"5\"></circle><rect height=\"4\" rx=\"1\" width=\"8\" x=\"8\" y=\"2\"></rect>",
         categories = "text,time",
         tags = "copy,paste,clock,time,hour,minute,second,timestamp,timer,duration,interval,frequency,schedule,deadline,pending,delayed,watch,history,log,alarm,reminder,scheduled,time tracking,timesheets,appointment,logbook",
         contributors = "beanduong,colebemis,csandman,ericfennis,karsa-mistmere,jamiemlaw"
@@ -4336,7 +4368,7 @@ pub enum LucideGlyph {
     ClipboardClock,
     #[cfg(feature = "text")]
     #[strum(props(
-        svg = "<path d=\"m15 11-3 3 3 3\"></path><path d=\"M16 4h2a2 2 0 012 2v4\"></path><path d=\"M20 14h-8\"></path><path d=\"M8 4H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2v-2\"></path><rect height=\"4\" rx=\"1\" width=\"8\" x=\"8\" y=\"2\"></rect>",
+        svg = "<path d=\"m15 11-3 3 3 3\"></path><path d=\"M16 4h2a2 2 0 0 1 2 2v4\"></path><path d=\"M20 14h-8\"></path><path d=\"M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2\"></path><rect height=\"4\" rx=\"1\" width=\"8\" x=\"8\" y=\"2\"></rect>",
         categories = "text",
         tags = "copy,paste",
         contributors = "mittalyashu,ericfennis,karsa-mistmere"
@@ -4360,7 +4392,7 @@ pub enum LucideGlyph {
     ClipboardMinus,
     #[cfg(feature = "text")]
     #[strum(props(
-        svg = "<path d=\"M12 14h8\"></path><path d=\"M16 4h2a2 2 0 012 2v2.37\"></path><path d=\"m17 17 3-3-3-3\"></path><path d=\"M8 4H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2v-.37\"></path><rect height=\"4\" rx=\"1\" width=\"8\" x=\"8\" y=\"2\"></rect>",
+        svg = "<path d=\"M12 14h8\"></path><path d=\"M16 4h2a2 2 0 0 1 2 2v2.37\"></path><path d=\"m17 17 3-3-3-3\"></path><path d=\"M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-.37\"></path><rect height=\"4\" rx=\"1\" width=\"8\" x=\"8\" y=\"2\"></rect>",
         categories = "text",
         tags = "copy,paste",
         contributors = "xnousnow,ericfennis,jguddas"
@@ -4512,7 +4544,7 @@ pub enum LucideGlyph {
     Clock9,
     #[cfg(feature = "time")]
     #[strum(props(
-        svg = "<path d=\"M12 6v6l2.42 1.21\"></path><path d=\"m18 21-3-3\"></path><path d=\"m21 18-3 3v-6\"></path><path d=\"M21.83 13.84a10 10 0 10-8.56 8.07\"></path>",
+        svg = "<path d=\"M12 6v6l2.42 1.21\"></path><path d=\"m18 21-3-3\"></path><path d=\"m21 18-3 3v-6\"></path><path d=\"M21.83 13.84a10 10 0 1 0-8.56 8.07\"></path>",
         categories = "time",
         tags = "clock,time,hour,minute,second,timestamp,timer,duration,interval,frequency,schedule,deadline,pending,delayed,watch,history,alarm,direction,movement,vertical,downward,downwards,south,descend,page down,sort,order,arrange,reorder,ascending,descending,increasing,decreasing,rising,falling,ordering,arrangement,sequence,ranking,filter",
         contributors = "karsa-mistmere,colebemis"
@@ -4520,7 +4552,7 @@ pub enum LucideGlyph {
     ClockArrowDown,
     #[cfg(feature = "time")]
     #[strum(props(
-        svg = "<path d=\"M12 6v6l2.22 1.11\"></path><path d=\"M13.26 21.92a10 10 0 118.56-8.07\"></path><path d=\"M15 18h6\"></path><path d=\"m18 15-3 3 3 3\"></path>",
+        svg = "<path d=\"M12 6v6l2.22 1.11\"></path><path d=\"M13.26 21.92a10 10 0 1 1 8.56-8.07\"></path><path d=\"M15 18h6\"></path><path d=\"m18 15-3 3 3 3\"></path>",
         categories = "time",
         tags = "clock,time,hour,minute,second,timestamp,timer,duration,interval,frequency,schedule,deadline,pending,delayed,watch,history,alarm,direction,movement,horizontal,leftward,leftwards,west,assign,range",
         contributors = "colebemis,jguddas"
@@ -4528,7 +4560,7 @@ pub enum LucideGlyph {
     ClockArrowLeft,
     #[cfg(feature = "time")]
     #[strum(props(
-        svg = "<path d=\"M12 6v6l2.42 1.21\"></path><path d=\"M13.85 21.83a10 10 0 118.07-8.56\"></path><path d=\"m18 15 3 3-3 3\"></path><path d=\"M21 18h-6\"></path>",
+        svg = "<path d=\"M12 6v6l2.42 1.21\"></path><path d=\"M13.85 21.83a10 10 0 1 1 8.07-8.56\"></path><path d=\"m18 15 3 3-3 3\"></path><path d=\"M21 18h-6\"></path>",
         categories = "time",
         tags = "clock,time,hour,minute,second,timestamp,timer,duration,interval,frequency,schedule,deadline,pending,delayed,watch,history,alarm,direction,movement,horizontal,rightward,rightwards,east,range,unassign",
         contributors = "colebemis,jguddas"
@@ -4536,7 +4568,7 @@ pub enum LucideGlyph {
     ClockArrowRight,
     #[cfg(feature = "time")]
     #[strum(props(
-        svg = "<path d=\"M12 6v6l2.22 1.11\"></path><path d=\"M18 15v6\"></path><path d=\"m21 18-3-3-3 3\"></path><path d=\"M21.92 13.26a10 10 0 10-8.07 8.56\"></path>",
+        svg = "<path d=\"M12 6v6l2.22 1.11\"></path><path d=\"M18 15v6\"></path><path d=\"m21 18-3-3-3 3\"></path><path d=\"M21.92 13.26a10 10 0 1 0-8.07 8.56\"></path>",
         categories = "time",
         tags = "clock,time,hour,minute,second,timestamp,timer,duration,interval,frequency,schedule,deadline,pending,delayed,watch,history,alarm,direction,movement,vertical,upward,upwards,north,ascend,page up,sort,order,arrange,reorder,ascending,descending,increasing,decreasing,rising,falling,ordering,arrangement,sequence,ranking,filter",
         contributors = "karsa-mistmere,colebemis"
@@ -4616,7 +4648,7 @@ pub enum LucideGlyph {
     CloudCog,
     #[cfg(any(feature = "arrows", feature = "files"))]
     #[strum(props(
-        svg = "<path d=\"M12 21v-8\"></path><path d=\"M5 16.74A7 7 0 1115.71 9h1.79a4.5 4.5 0 011.5 8.74\"></path><path d=\"m9 18 3 3 3-3\"></path>",
+        svg = "<path d=\"M12 21v-8\"></path><path d=\"M5 16.74A7 7 0 1 1 15.71 9h1.79a4.5 4.5 0 0 1 1.5 8.74\"></path><path d=\"m9 18 3 3 3-3\"></path>",
         categories = "arrows,files",
         tags = "import,install,installation",
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere"
@@ -4724,7 +4756,7 @@ pub enum LucideGlyph {
     CloudSunRain,
     #[cfg(feature = "weather")]
     #[strum(props(
-        svg = "<path d=\"M12 2v2\"></path><path d=\"m4.93 4.93 1.41 1.41\"></path><path d=\"M20 12h2\"></path><path d=\"m19.07 4.93-1.41 1.41\"></path><path d=\"M15.94 12.65a4 4 0 0 0-5.92-4.12\"></path><path d=\"M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z\"></path>",
+        svg = "<path d=\"M12 2v2\"></path><path d=\"m4.93 4.93 1.41 1.41\"></path><path d=\"M20 12h2\"></path><path d=\"m19.07 4.93-1.41 1.41\"></path><path d=\"M15.94 12.65a4 4 0 0 0-5.92-4.12\"></path><path d=\"M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6\"></path>",
         categories = "weather",
         tags = "weather,partly",
         contributors = "ericfennis,karsa-mistmere"
@@ -4740,7 +4772,7 @@ pub enum LucideGlyph {
     CloudSync,
     #[cfg(any(feature = "arrows", feature = "files"))]
     #[strum(props(
-        svg = "<path d=\"M12 13v8\"></path><path d=\"M5 16.75A7 7 0 1115.71 9h1.79a4.5 4.5 0 011.5 8.74\"></path><path d=\"m9 16 3-3 3 3\"></path>",
+        svg = "<path d=\"M12 13v8\"></path><path d=\"M5 16.75A7 7 0 1 1 15.71 9h1.79a4.5 4.5 0 0 1 1.5 8.74\"></path><path d=\"m9 16 3-3 3 3\"></path>",
         categories = "arrows,files",
         tags = "file,deploy,deployment",
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere,jguddas"
@@ -4748,7 +4780,7 @@ pub enum LucideGlyph {
     CloudUpload,
     #[cfg(feature = "weather")]
     #[strum(props(
-        svg = "<path d=\"M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z\"></path>",
+        svg = "<path d=\"M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9\"></path>",
         categories = "weather",
         tags = "weather",
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere"
@@ -4772,7 +4804,7 @@ pub enum LucideGlyph {
     Clover,
     #[cfg(any(feature = "shapes", feature = "gaming"))]
     #[strum(props(
-        svg = "<path d=\"M17.28 9.05a5.5 5.5 0 1 0-10.56 0A5.5 5.5 0 1 0 12 17.66a5.5 5.5 0 1 0 5.28-8.6Z\"></path><path d=\"M12 17.66L12 22\"></path>",
+        svg = "<path d=\"M17.28 9.05a5.5 5.5 0 1 0-10.56 0A5.5 5.5 0 1 0 12 17.66a5.5 5.5 0 1 0 5.28-8.6Z\"></path><path d=\"M12 17.66V22\"></path>",
         categories = "shapes,gaming",
         tags = "shape,suit,playing,cards",
         contributors = "danielbayley,karsa-mistmere"
@@ -4828,7 +4860,7 @@ pub enum LucideGlyph {
     Columns2PlusLeft,
     #[cfg(any(feature = "layout", feature = "design", feature = "text"))]
     #[strum(props(
-        svg = "<path d=\"M12 3v18\"></path><path d=\"M16 12h6\"></path><path d=\"M19 15V9\"></path><path d=\"M21 5.53V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-.535\"></path>",
+        svg = "<path d=\"M12 3v18\"></path><path d=\"M16 12h6\"></path><path d=\"M19 15V9\"></path><path d=\"M21 5.53V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-.535\"></path>",
         categories = "layout,design,text",
         tags = "lines,list,queue,preview,panel,parallel,series,split,vertical,horizontal,half,center,middle,even,sidebar,drawer,gutter,fold,reflow,typography,pagination,pages,plus,add,new,create,+,increase,increment,extra,insert,addition,added,position,placement,right,right edge,rightmost,right side,inline,x,x-axis,settings,customize,table,grid,adjust,configuration,layout",
         contributors = "JMOAWeber"
@@ -4844,7 +4876,7 @@ pub enum LucideGlyph {
     Columns2,
     #[cfg(any(feature = "layout", feature = "design"))]
     #[strum(props(
-        svg = "<path d=\"M10.6 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v5.6\"></path><path d=\"m14.30 19.53.92-.382\"></path><path d=\"M15 3v7.6\"></path><path d=\"m15.22 16.85-.924-.383\"></path><path d=\"m16.85 15.22-.383-.923\"></path><path d=\"m16.85 20.77-.383.92\"></path><path d=\"m19.14 15.22.383-.923\"></path><path d=\"m19.53 21.69-.382-.924\"></path><path d=\"m20.77 16.85.922-.383\"></path><path d=\"m20.77 19.14.922.38\"></path><path d=\"M9 3v18\"></path><circle cx=\"18\" cy=\"18\" r=\"3\"></circle>",
+        svg = "<path d=\"M10.6 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5.6\"></path><path d=\"m14.30 19.53.92-.382\"></path><path d=\"M15 3v7.6\"></path><path d=\"m15.22 16.85-.924-.383\"></path><path d=\"m16.85 15.22-.383-.923\"></path><path d=\"m16.85 20.77-.383.92\"></path><path d=\"m19.14 15.22.383-.923\"></path><path d=\"m19.53 21.69-.382-.924\"></path><path d=\"m20.77 16.85.922-.383\"></path><path d=\"m20.77 19.14.922.38\"></path><path d=\"M9 3v18\"></path><circle cx=\"18\" cy=\"18\" r=\"3\"></circle>",
         categories = "layout,design",
         tags = "lines,list,queue,preview,parallel,series,split,vertical,horizontal,thirds,triple,center,middle,alignment,even,sidebars,drawers,gutters,fold,reflow,typography,pagination,pages,cog,cogwheel,gear,pinion,sprocket,settings,configuration,preferences,options,customization,controls,control panel,edit,tools,columns,customize,table,grid,adjust,panel,layout",
         contributors = "irvineacosta,danielbayley,karsa-mistmere,kamilasw"
@@ -4932,7 +4964,7 @@ pub enum LucideGlyph {
     Construction,
     #[cfg(any(feature = "account", feature = "communication", feature = "social"))]
     #[strum(props(
-        svg = "<path d=\"M16 2v2\"></path><path d=\"M17.91 21a6 6 0 10-12 0\"></path><path d=\"M8 2v2\"></path><circle cx=\"12\" cy=\"11\" r=\"4\"></circle><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
+        svg = "<path d=\"M16 2v2\"></path><path d=\"M17.91 21a6 6 0 1 0-12 0\"></path><path d=\"M8 2v2\"></path><circle cx=\"12\" cy=\"11\" r=\"4\"></circle><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
         categories = "account,communication,social",
         tags = "user,person,family,friend,acquaintance,listing,networking",
         contributors = "karsa-mistmere,jguddas"
@@ -4940,7 +4972,7 @@ pub enum LucideGlyph {
     ContactRound,
     #[cfg(any(feature = "account", feature = "communication", feature = "social"))]
     #[strum(props(
-        svg = "<path d=\"M16 2v2\"></path><path d=\"M7 21v-2a2 2 0 012-2h6a2 2 0 012 2v2\"></path><path d=\"M8 2v2\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
+        svg = "<path d=\"M16 2v2\"></path><path d=\"M7 21v-2a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2\"></path><path d=\"M8 2v2\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
         categories = "account,communication,social",
         tags = "user,person,family,friend,acquaintance,listing,networking",
         contributors = "lscheibel,karsa-mistmere,FPDK,ericfennis,jguddas"
@@ -4960,7 +4992,7 @@ pub enum LucideGlyph {
     Container,
     #[cfg(any(feature = "photography", feature = "accessibility", feature = "design"))]
     #[strum(props(
-        svg = "<circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"M12 18a6 6 0 0 0 0-12v12z\"></path>",
+        svg = "<circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"M12 18a6 6 0 0 0 0-12z\"></path>",
         categories = "photography,accessibility,design",
         tags = "display,accessibility",
         contributors = "lscheibel,csandman,ericfennis"
@@ -4968,7 +5000,7 @@ pub enum LucideGlyph {
     Contrast,
     #[cfg(any(feature = "account", feature = "food_beverage"))]
     #[strum(props(
-        svg = "<path d=\"M11 17h.01\"></path><path d=\"M11.49 2c.324-.016.55.292.52.615a4 4 0 004.23 4.36.713.71 0 01.75.757 4 4 0 004.36 4.23c.323-.03.63.20.614.52a10 10 0 01-2.91 6.56A1 1 0 114.93 4.91 10 10 0 0111.49 2\"></path><path d=\"M12 12h.01\"></path><path d=\"M16 16h.01\"></path><path d=\"M16 3h.01\"></path><path d=\"M21 4h.01\"></path><path d=\"M21 8h.01\"></path><path d=\"M7 14h.01\"></path><path d=\"M9 8h.01\"></path>",
+        svg = "<path d=\"M11 17h.01\"></path><path d=\"M11.49 2c.324-.016.55.292.52.615a4 4 0 0 0 4.23 4.36.713.71 0 0 1 .758.75 4 4 0 0 0 4.36 4.23c.323-.03.63.20.614.52a10 10 0 0 1-2.91 6.56A1 1 0 1 1 4.93 4.91 10 10 0 0 1 11.49 2\"></path><path d=\"M12 12h.01\"></path><path d=\"M16 16h.01\"></path><path d=\"M16 3h.01\"></path><path d=\"M21 4h.01\"></path><path d=\"M21 8h.01\"></path><path d=\"M7 14h.01\"></path><path d=\"M9 8h.01\"></path>",
         categories = "account,food-beverage",
         tags = "biscuit,snack,dessert,food,sweet,bakery,consent,privacy,legal,tracking,browser,website",
         contributors = "it-is-not,ericfennis,karsa-mistmere"
@@ -5104,7 +5136,7 @@ pub enum LucideGlyph {
     CornerUpRight,
     #[cfg(any(feature = "devices", feature = "development", feature = "ai"))]
     #[strum(props(
-        svg = "<path d=\"M12 20v2\"></path><path d=\"M12 2v2\"></path><path d=\"M16 9v6\"></path><path d=\"M17 20v2\"></path><path d=\"M17 2v2\"></path><path d=\"M2 12h2\"></path><path d=\"M2 17h2\"></path><path d=\"M2 7h2\"></path><path d=\"M20 12h2\"></path><path d=\"M20 17h2\"></path><path d=\"M20 7h2\"></path><path d=\"M7 20v2\"></path><path d=\"M7 2v2\"></path><path d=\"M8 13h4\"></path><path d=\"M8 15v-4a2 2 0 014 0v4\"></path><rect height=\"16\" rx=\"2\" width=\"16\" x=\"4\" y=\"4\"></rect>",
+        svg = "<path d=\"M12 20v2\"></path><path d=\"M12 2v2\"></path><path d=\"M16 9v6\"></path><path d=\"M17 20v2\"></path><path d=\"M17 2v2\"></path><path d=\"M2 12h2\"></path><path d=\"M2 17h2\"></path><path d=\"M2 7h2\"></path><path d=\"M20 12h2\"></path><path d=\"M20 17h2\"></path><path d=\"M20 7h2\"></path><path d=\"M7 20v2\"></path><path d=\"M7 2v2\"></path><path d=\"M8 13h4\"></path><path d=\"M8 15v-4a2 2 0 0 1 4 0v4\"></path><rect height=\"16\" rx=\"2\" width=\"16\" x=\"4\" y=\"4\"></rect>",
         categories = "devices,development,ai",
         tags = "alphabet,character,text,font,typography,ai,artificial intelligence,machine learning,neural network,automation,intelligence,generative,assistant,chatbot,llm,deep learning,inference,training,mlops,model,predictive,on-device,edge,api,service,cognitive,processor,chip",
         contributors = "colebemis,karsa-mistmere,ericfennis,jguddas,signalgridco"
@@ -5128,7 +5160,7 @@ pub enum LucideGlyph {
     CreativeCommons,
     #[cfg(any(feature = "account", feature = "finance", feature = "shopping"))]
     #[strum(props(
-        svg = "<path d=\"M12.5 19H4a2 2 0 01-2-2V7a2 2 0 012-2h16a2 2 0 012 2v4\"></path><path d=\"M2 10h20\"></path><path d=\"M6 14h2\"></path><path d=\"m16 17 2 2 4-4\"></path>",
+        svg = "<path d=\"M12.5 19H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4\"></path><path d=\"M2 10h20\"></path><path d=\"M6 14h2\"></path><path d=\"m16 17 2 2 4-4\"></path>",
         categories = "account,finance,shopping",
         tags = "bank,purchase,payment,cc,cashier,merchant,banking,wallet,checkout,billing,account,cardholder,debit,atm,cash machine,cash point,withdrawal,finance,financial,transaction,spending,budget,shopping,retail,store,mall,consumer,loyalty,points,cashback,contactless,chip,swipe,tap,checkmark,done,completed,finished,successful,confirmed,verified,validated,approved,accepted,correct,valid,ticked,task,todo,selected,okay,ok,enabled,authorized",
         contributors = "colebemis,ericfennis,karsa-mistmere"
@@ -5136,7 +5168,7 @@ pub enum LucideGlyph {
     CreditCardCheck,
     #[cfg(any(feature = "account", feature = "finance", feature = "shopping"))]
     #[strum(props(
-        svg = "<path d=\"M22 13V7a2 2 0 00-2-2H4a2 2 0 00-2 2v10a2 2 0 002 2h8.53\"></path><path d=\"M22 10H2\"></path><path d=\"M6 14h2\"></path><path d=\"M16 17h6\"></path>",
+        svg = "<path d=\"M22 13V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h8.53\"></path><path d=\"M22 10H2\"></path><path d=\"M6 14h2\"></path><path d=\"M16 17h6\"></path>",
         categories = "account,finance,shopping",
         tags = "bank,purchase,payment,cc,cashier,merchant,banking,wallet,checkout,billing,account,cardholder,debit,atm,cash machine,cash point,withdrawal,finance,financial,transaction,spending,budget,shopping,retail,store,mall,consumer,loyalty,points,cashback,contactless,chip,swipe,tap,minus,remove,delete,cancel,erase,subtract,reduce,clear,exclude,-,unlink,revoke,decline,canceled",
         contributors = "colebemis,ericfennis,karsa-mistmere,ameniti-mx"
@@ -5144,7 +5176,7 @@ pub enum LucideGlyph {
     CreditCardMinus,
     #[cfg(any(feature = "account", feature = "finance", feature = "shopping"))]
     #[strum(props(
-        svg = "<path d=\"M22 11.35V7a2 2 0 00-2-2H4a2 2 0 00-2 2v10a2 2 0 002 2h8.53\"></path><path d=\"M22 10H2\"></path><path d=\"M6 14h2\"></path><path d=\"M16 17h6\"></path><path d=\"M19 14v6\"></path>",
+        svg = "<path d=\"M22 11.35V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h8.53\"></path><path d=\"M22 10H2\"></path><path d=\"M6 14h2\"></path><path d=\"M16 17h6\"></path><path d=\"M19 14v6\"></path>",
         categories = "account,finance,shopping",
         tags = "bank,purchase,payment,cc,cashier,merchant,banking,wallet,checkout,billing,account,cardholder,debit,atm,cash machine,cash point,withdrawal,finance,financial,transaction,spending,budget,shopping,retail,store,mall,consumer,loyalty,points,cashback,contactless,chip,swipe,tap,plus,add,new,create,+,increase,increment,extra,insert,addition,added,link,save,method,plastic",
         contributors = "colebemis,ericfennis,karsa-mistmere,ameniti-mx"
@@ -5152,7 +5184,7 @@ pub enum LucideGlyph {
     CreditCardPlus,
     #[cfg(any(feature = "finance", feature = "navigation", feature = "shopping"))]
     #[strum(props(
-        svg = "<path d=\"M15 16v1\"></path><path d=\"M16.96 7.73A1 1 0 0015.99 7H8.00a1 1 0 00-.964.73L4.07 18.46A2 2 0 006 21h12a2 2 0 001.92-2.53z\"></path><path d=\"M2.67 8.5A2 2 0 012 7V5a2 2 0 012-2h16a2 2 0 012 2v2a2 2 0 01-.676 1.49\"></path><path d=\"m9 21 2-14\"></path>",
+        svg = "<path d=\"M15 16v1\"></path><path d=\"M16.96 7.73A1 1 0 0 0 15.99 7H8.00a1 1 0 0 0-.964.73L4.07 18.46A2 2 0 0 0 6 21h12a2 2 0 0 0 1.92-2.53z\"></path><path d=\"M2.67 8.5A2 2 0 0 1 2 7V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v2a2 2 0 0 1-.676 1.49\"></path><path d=\"m9 21 2-14\"></path>",
         categories = "finance,navigation,shopping",
         tags = "bank,purchase,payment,cc,cashier,merchant,banking,wallet,checkout,billing,account,cardholder,debit,atm,cash machine,cash point,withdrawal,finance,financial,transaction,spending,budget,shopping,retail,store,mall,consumer,loyalty,points,cashback,contactless,chip,swipe,tap,terminal,kiosk,pos,point of sale",
         contributors = "jguddas,karsa-mistmere"
@@ -5160,7 +5192,7 @@ pub enum LucideGlyph {
     CreditCardReader,
     #[cfg(any(feature = "account", feature = "finance", feature = "shopping"))]
     #[strum(props(
-        svg = "<path d=\"M12.5 19H4a2 2 0 01-2-2V7a2 2 0 012-2h16a2 2 0 012 2v3.5\"></path><path d=\"M2 10h20\"></path><path d=\"M6 14h2\"></path><path d=\"m16.5 14.5 5 5\"></path><path d=\"m21.5 14.5-5 5\"></path>",
+        svg = "<path d=\"M12.5 19H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v3.5\"></path><path d=\"M2 10h20\"></path><path d=\"M6 14h2\"></path><path d=\"m16.5 14.5 5 5\"></path><path d=\"m21.5 14.5-5 5\"></path>",
         categories = "account,finance,shopping",
         tags = "bank,purchase,payment,cc,cashier,merchant,banking,wallet,checkout,billing,account,cardholder,debit,atm,cash machine,cash point,withdrawal,finance,financial,transaction,spending,budget,shopping,retail,store,mall,consumer,loyalty,points,cashback,contactless,chip,swipe,tap,x,remove,delete,cancel,clear,close,discard,dismiss,erase,abort,reject,canceled,cancelled,cancellation,cross,times,ex,×,deny,decline,refuse,disabled,failed,unavailable,error,declined,rejected,invalid",
         contributors = "colebemis,ericfennis,karsa-mistmere"
@@ -5232,7 +5264,7 @@ pub enum LucideGlyph {
     CupSoda,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M12 22v-9\"></path><path d=\"M14 4h1a3 3 0 013 3l-.004.12A4 4 0 0121 11v2\"></path><path d=\"m15.5 22 1.5-9\"></path><path d=\"M21 13a1 1 0 01.91 1.39l-2.74 6.39A2 2 0 0117.34 22H6.65a2 2 0 01-1.83-1.21l-2.74-6.39A1 1 0 013 13z\"></path><path d=\"M3 13v-2a4 4 0 013.00-3.87L6 7a3 3 0 013-3h1\"></path><path d=\"M8.5 22 7 13\"></path><circle cx=\"12\" cy=\"4\" r=\"2\"></circle>",
+        svg = "<path d=\"M12 22v-9\"></path><path d=\"M14 4h1a3 3 0 0 1 3 3l-.004.12A4 4 0 0 1 21 11v2\"></path><path d=\"m15.5 22 1.5-9\"></path><path d=\"M21 13a1 1 0 0 1 .919 1.39l-2.74 6.39A2 2 0 0 1 17.34 22H6.65a2 2 0 0 1-1.83-1.21l-2.74-6.39A1 1 0 0 1 3 13z\"></path><path d=\"M3 13v-2a4 4 0 0 1 3.00-3.87L6 7a3 3 0 0 1 3-3h1\"></path><path d=\"M8.5 22 7 13\"></path><circle cx=\"12\" cy=\"4\" r=\"2\"></circle>",
         categories = "food-beverage",
         tags = "cake,dessert,food,celebration,sweet,baking,cooking",
         contributors = "AnnaSasDev,briz123,ajokt123,rrod497,karsa-mistmere"
@@ -5268,7 +5300,7 @@ pub enum LucideGlyph {
     Dam,
     #[cfg(any(feature = "devices", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"m16 19 3 3 3-3\"></path><path d=\"M19 16v6\"></path><path d=\"M21 12.53V5\"></path><path d=\"M3 12A9 3 0 0 0 15.18 14.80\"></path><path d=\"M3 5V19A9 3 0 0 0 13.31 21.96\"></path><ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"></ellipse>",
+        svg = "<path d=\"m16 19 3 3 3-3\"></path><path d=\"M19 16v6\"></path><path d=\"M21 12.53V5\"></path><path d=\"M3 12a9 3 0 0 0 12.18 2.80\"></path><path d=\"M3 5v14a9 3 0 0 0 10.31 2.96\"></path><ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"></ellipse>",
         categories = "devices,development",
         tags = "storage,memory,container,tin,pot,bytes,servers,sql,db,query,sqlite,mysql,backup,export,import,dump,restore,migration,schema,records,tables,snapshot,archive,server,attachment,artifact,log,relational,dataset,dbms,structured data,data source,data,direction,movement,vertical,downward,downwards,south,descend,page down,download,pull,downsize",
         contributors = "colebemis,jguddas,Barakudum,rrod497"
@@ -5276,7 +5308,7 @@ pub enum LucideGlyph {
     DatabaseArrowDown,
     #[cfg(any(feature = "devices", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"M19 22v-6\"></path><path d=\"M21 12.53V5\"></path><path d=\"m22 19-3-3-3 3\"></path><path d=\"M3 12A9 3 0 0 0 14.45 14.88\"></path><path d=\"M3 5V19A9 3 0 0 0 13.31 21.96\"></path><ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"></ellipse>",
+        svg = "<path d=\"M19 22v-6\"></path><path d=\"M21 12.53V5\"></path><path d=\"m22 19-3-3-3 3\"></path><path d=\"M3 12a9 3 0 0 0 11.45 2.88\"></path><path d=\"M3 5v14a9 3 0 0 0 10.31 2.96\"></path><ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"></ellipse>",
         categories = "devices,development",
         tags = "storage,memory,container,tin,pot,bytes,servers,sql,db,query,sqlite,mysql,backup,export,import,dump,restore,migration,schema,records,tables,snapshot,archive,server,attachment,artifact,log,relational,dataset,dbms,structured data,data source,data,direction,movement,vertical,upward,upwards,north,ascend,page up,upload,push,upscale",
         contributors = "colebemis,jguddas,Barakudum,rrod497"
@@ -5292,7 +5324,7 @@ pub enum LucideGlyph {
     DatabaseBackup,
     #[cfg(any(feature = "devices", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"m16 19 2 2 4-4\"></path><path d=\"M21 13.12V5\"></path><path d=\"M3 12A9 3 0 0 0 21 12\"></path><path d=\"M3 5V19A9 3 0 0 0 13.31 21.96\"></path><ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"></ellipse>",
+        svg = "<path d=\"m16 19 2 2 4-4\"></path><path d=\"M21 13.12V5\"></path><path d=\"M3 12a9 3 0 0 0 18 0\"></path><path d=\"M3 5v14a9 3 0 0 0 10.31 2.96\"></path><ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"></ellipse>",
         categories = "devices,development",
         tags = "storage,memory,container,tin,pot,bytes,servers,sql,db,query,sqlite,mysql,backup,export,import,dump,restore,migration,schema,records,tables,snapshot,archive,server,attachment,artifact,log,relational,dataset,dbms,structured data,data source,data,checkmark,done,completed,finished,successful,confirmed,verified,validated,approved,accepted,correct,valid,ticked,task,todo,selected,okay,ok,enabled",
         contributors = "colebemis,jguddas,Barakudum,rrod497"
@@ -5308,7 +5340,7 @@ pub enum LucideGlyph {
     DatabaseCog,
     #[cfg(any(feature = "devices", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"M21 15V5\"></path><path d=\"M22 19h-6\"></path><path d=\"M3 12A9 3 0 0 0 21 12\"></path><path d=\"M3 5V19A9 3 0 0 0 13.31 21.96\"></path><ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"></ellipse>",
+        svg = "<path d=\"M21 15V5\"></path><path d=\"M22 19h-6\"></path><path d=\"M3 12a9 3 0 0 0 18 0\"></path><path d=\"M3 5v14a9 3 0 0 0 10.31 2.96\"></path><ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"></ellipse>",
         categories = "devices,development",
         tags = "storage,memory,container,tin,pot,bytes,servers,sql,db,query,sqlite,mysql,backup,export,import,dump,restore,migration,schema,records,tables,snapshot,archive,server,attachment,artifact,log,relational,dataset,dbms,structured data,data source,data,minus,remove,delete,cancel,erase,subtract,reduce,clear,exclude,-",
         contributors = "colebemis,jguddas,Barakudum,rrod497"
@@ -5316,7 +5348,7 @@ pub enum LucideGlyph {
     DatabaseMinus,
     #[cfg(any(feature = "devices", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"M19 16v6\"></path><path d=\"M21 12.53V5\"></path><path d=\"M22 19h-6\"></path><path d=\"M3 12A9 3 0 0 0 15.18 14.80\"></path><path d=\"M3 5V19A9 3 0 0 0 13.31 21.96\"></path><ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"></ellipse>",
+        svg = "<path d=\"M19 16v6\"></path><path d=\"M21 12.53V5\"></path><path d=\"M22 19h-6\"></path><path d=\"M3 12a9 3 0 0 0 12.18 2.80\"></path><path d=\"M3 5v14a9 3 0 0 0 10.31 2.96\"></path><ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"></ellipse>",
         categories = "devices,development",
         tags = "storage,memory,container,tin,pot,bytes,servers,sql,db,query,sqlite,mysql,backup,export,import,dump,restore,migration,schema,records,tables,snapshot,archive,server,attachment,artifact,log,relational,dataset,dbms,structured data,data source,data,plus,add,new,create,+,increase,increment,extra,insert,addition,added,expand",
         contributors = "colebemis,jguddas,Barakudum,rrod497"
@@ -5332,7 +5364,7 @@ pub enum LucideGlyph {
     DatabaseSearch,
     #[cfg(any(feature = "devices", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"m17 17 5 5\"></path><path d=\"M19.32 13.74A9 3 0 0 0 21 12\"></path><path d=\"M21 13.12V5\"></path><path d=\"m22 17-5 5\"></path><path d=\"M3 12A9 3 0 0 0 13.56 14.95\"></path><path d=\"M3 5V19A9 3 0 0 0 13 21.98\"></path><ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"></ellipse>",
+        svg = "<path d=\"m17 17 5 5\"></path><path d=\"M19.32 13.74A9 3 0 0 0 21 12\"></path><path d=\"M21 13.12V5\"></path><path d=\"m22 17-5 5\"></path><path d=\"M3 12a9 3 0 0 0 10.56 2.95\"></path><path d=\"M3 5v14a9 3 0 0 0 10 2.98\"></path><ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"></ellipse>",
         categories = "devices,development",
         tags = "storage,memory,container,tin,pot,bytes,servers,sql,db,query,sqlite,mysql,backup,export,import,dump,restore,migration,schema,records,tables,snapshot,archive,server,attachment,artifact,log,relational,dataset,dbms,structured data,data source,data,x,remove,delete,cancel,clear,close,discard,dismiss,erase,abort,reject,canceled,cancelled,cancellation,cross,times,ex,×,deny,decline,refuse,disabled,failed,unavailable,error,invalid,rejected,denied,disconnect",
         contributors = "colebemis,jguddas,Barakudum,rrod497"
@@ -5340,7 +5372,7 @@ pub enum LucideGlyph {
     DatabaseX,
     #[cfg(any(feature = "devices", feature = "development"))]
     #[strum(props(
-        svg = "<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"></ellipse><path d=\"M3 5V19A9 3 0 0 0 15 21.84\"></path><path d=\"M21 5V8\"></path><path d=\"M21 12L18 17H22L19 22\"></path><path d=\"M3 12A9 3 0 0 0 14.59 14.87\"></path>",
+        svg = "<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"></ellipse><path d=\"M3 5v14a9 3 0 0 0 12 2.84\"></path><path d=\"M21 5v3\"></path><path d=\"m21 12-3 5h4l-3 5\"></path><path d=\"M3 12a9 3 0 0 0 11.59 2.87\"></path>",
         categories = "devices,development",
         tags = "storage,memory,container,tin,pot,bytes,servers,sql,db,query,sqlite,mysql,backup,export,import,dump,restore,migration,schema,records,tables,snapshot,archive,server,attachment,artifact,log,relational,dataset,dbms,structured data,data source,data,flash,camera,lightning,electricity,energy,power,quick,thunder,thunderbolt,cache busting,crash",
         contributors = "danielbayley"
@@ -5348,7 +5380,7 @@ pub enum LucideGlyph {
     DatabaseZap,
     #[cfg(any(feature = "devices", feature = "development"))]
     #[strum(props(
-        svg = "<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"></ellipse><path d=\"M3 5V19A9 3 0 0 0 21 19V5\"></path><path d=\"M3 12A9 3 0 0 0 21 12\"></path>",
+        svg = "<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"></ellipse><path d=\"M3 5v14a9 3 0 0 0 18 0V5\"></path><path d=\"M3 12a9 3 0 0 0 18 0\"></path>",
         categories = "devices,development",
         tags = "storage,memory,container,tin,pot,bytes,servers,sql,db,query,sqlite,mysql,backup,export,import,dump,restore,migration,schema,records,tables,snapshot,archive,server,attachment,artifact,log,relational,dataset,dbms,structured data,data source,data",
         contributors = "colebemis,jguddas"
@@ -5398,7 +5430,7 @@ pub enum LucideGlyph {
     Dessert,
     #[cfg(any(feature = "design", feature = "charts"))]
     #[strum(props(
-        svg = "<path d=\"M8 12h.5a3.5 3.5 0 013.5 3.5 3.5 3.5 0 003.5 3.5h.5\"></path><path d=\"M8.5 12A3.5 3.5 0 0012 8.5 3.5 3.5 0 0115.5 5h.5\"></path><rect height=\"6\" rx=\"1\" width=\"6\" x=\"16\" y=\"16\"></rect><rect height=\"6\" rx=\"1\" width=\"6\" x=\"16\" y=\"2\"></rect><rect height=\"6\" rx=\"1\" width=\"6\" x=\"2\" y=\"9\"></rect>",
+        svg = "<path d=\"M8 12h.5a3.5 3.5 0 0 1 3.5 3.5 3.5 3.5 0 0 0 3.5 3.5h.5\"></path><path d=\"M8.5 12A3.5 3.5 0 0 0 12 8.5 3.5 3.5 0 0 1 15.5 5h.5\"></path><rect height=\"6\" rx=\"1\" width=\"6\" x=\"16\" y=\"16\"></rect><rect height=\"6\" rx=\"1\" width=\"6\" x=\"16\" y=\"2\"></rect><rect height=\"6\" rx=\"1\" width=\"6\" x=\"2\" y=\"9\"></rect>",
         categories = "design,charts",
         tags = "network,nodes,edges,links,connections,relationships,structure,topology,mind map,visualization,brainstorm,brainstorming,ideas,concepts,planning,hierarchy,branches,organization,tree,workflow,flowchart,process,process mapping,sequence",
         contributors = "linus-sch,karsa-mistmerea"
@@ -5406,7 +5438,7 @@ pub enum LucideGlyph {
     DiagramFlowHorizontal,
     #[cfg(any(feature = "design", feature = "charts", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"M12 8.5a3.5 3.5 0 003.5 3.5 3.5 3.5 0 013.5 3.5v.5\"></path><path d=\"M12 8v.5A3.5 3.5 0 018.5 12 3.5 3.5 0 005 15.5v.5\"></path><rect height=\"6\" rx=\"1\" width=\"6\" x=\"16\" y=\"16\"></rect><rect height=\"6\" rx=\"1\" width=\"6\" x=\"2\" y=\"16\"></rect><rect height=\"6\" rx=\"1\" width=\"6\" x=\"9\" y=\"2\"></rect>",
+        svg = "<path d=\"M12 8.5a3.5 3.5 0 0 0 3.5 3.5 3.5 3.5 0 0 1 3.5 3.5v.5\"></path><path d=\"M12 8v.5A3.5 3.5 0 0 1 8.5 12 3.5 3.5 0 0 0 5 15.5v.5\"></path><rect height=\"6\" rx=\"1\" width=\"6\" x=\"16\" y=\"16\"></rect><rect height=\"6\" rx=\"1\" width=\"6\" x=\"2\" y=\"16\"></rect><rect height=\"6\" rx=\"1\" width=\"6\" x=\"9\" y=\"2\"></rect>",
         categories = "design,charts,development",
         tags = "network,nodes,edges,links,connections,relationships,structure,topology,flowchart,workflow,hierarchy,branches,tree,parent,child,process,sequence,decision tree",
         contributors = "linus-sch,karsa-mistmerea"
@@ -5414,7 +5446,7 @@ pub enum LucideGlyph {
     DiagramFlowVertical,
     #[cfg(any(feature = "charts", feature = "science", feature = "finance"))]
     #[strum(props(
-        svg = "<path d=\"M21 12c-2.53 0-4.05-.492-5.09-1.08-1.06-.606-1.82-1.42-2.73-2.52-.85-1.02-1.97-2.47-3.55-3.55C7.91 3.68 5.81 3 3 3a1 1 0 00-1 1v3a1 1 0 001 1c1.93 0 3.02.444 3.79.97.88.602 1.51 1.4 2.53 2.63.7.84 1.54 1.82 2.69 2.71\"></path><path d=\"M3 16a1 1 0 00-1 1v3a1 1 0 001 1c10 0 10-4 18-4a1 1 0 001-1v-3a1 1 0 00-1-1c-8 0-8 4-18 4\"></path><path d=\"M3 3h18a1 1 0 011 1v3a1 1 0 01-1 1h-8.03\"></path>",
+        svg = "<path d=\"M21 12c-2.53 0-4.05-.492-5.09-1.08-1.06-.606-1.82-1.42-2.73-2.52-.85-1.02-1.97-2.47-3.55-3.55C7.91 3.68 5.81 3 3 3a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1c1.93 0 3.02.444 3.79.97.88.602 1.51 1.4 2.53 2.63.7.84 1.54 1.82 2.69 2.71\"></path><path d=\"M3 16a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1c10 0 10-4 18-4a1 1 0 0 0 1-1v-3a1 1 0 0 0-1-1c-8 0-8 4-18 4\"></path><path d=\"M3 3h18a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-8.03\"></path>",
         categories = "charts,science,finance",
         tags = "sankey,chart,diagram,flow,change,movement,intersection,road,dataflow,streams,links,transfer,allocation,distribution,energy,resources,budget,conversion,throughput",
         contributors = "nito,ericfennis,karsa-mistmere"
@@ -5464,7 +5496,7 @@ pub enum LucideGlyph {
     DiamondPlus,
     #[cfg(any(feature = "shapes", feature = "gaming"))]
     #[strum(props(
-        svg = "<path d=\"M2.7 10.3a2.41 2.41 0 0 0 0 3.41l7.59 7.59a2.41 2.41 0 0 0 3.41 0l7.59-7.59a2.41 2.41 0 0 0 0-3.41l-7.59-7.59a2.41 2.41 0 0 0-3.41 0Z\"></path>",
+        svg = "<path d=\"M2.7 10.3a2.41 2.41 0 0 0 0 3.41l7.59 7.59a2.41 2.41 0 0 0 3.41 0l7.59-7.59a2.41 2.41 0 0 0 0-3.41L13.7 2.71a2.41 2.41 0 0 0-3.41 0Z\"></path>",
         categories = "shapes,gaming",
         tags = "square,rectangle,oblique,rhombus,shape,suit,playing,cards",
         contributors = "karsa-mistmere,ericfennis,jguddas"
@@ -5568,7 +5600,7 @@ pub enum LucideGlyph {
     Disc,
     #[cfg(any(feature = "devices", feature = "multimedia", feature = "connectivity"))]
     #[strum(props(
-        svg = "<path d=\"M2 12.16a2 2 0 00.59 1.42\"></path><path d=\"m2.70 13.70 1.58 1.58\"></path><path d=\"M4.41 15.41a2 2 0 001.42.58\"></path><path d=\"M6 16h15a1 1 0 001-1V9a1 1 0 00-1-1H3a1 1 0 00-1 1v3\"></path><path d=\"M7 12h10\"></path>",
+        svg = "<path d=\"M2 12.16a2 2 0 0 0 .59 1.42\"></path><path d=\"m2.70 13.70 1.58 1.58\"></path><path d=\"M4.41 15.41a2 2 0 0 0 1.42.58\"></path><path d=\"M6 16h15a1 1 0 0 0 1-1V9a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v3\"></path><path d=\"M7 12h10\"></path>",
         categories = "devices,multimedia,connectivity",
         tags = "socket,plug,slot,controller,connector,interface,console,signal,audio,video,visual,av,data,input,output,cable,monitor,screen,digital display,video interface,display interface,computer display,graphics,high resolution",
         contributors = "HACENE-IHAB,karsa-mistmere,danielbayley"
@@ -5608,7 +5640,7 @@ pub enum LucideGlyph {
     Dock,
     #[cfg(feature = "animals")]
     #[strum(props(
-        svg = "<path d=\"M11.25 16.25h1.5L12 17z\"></path><path d=\"M16 14v.5\"></path><path d=\"M4.42 11.24A13.15 13.15 0 0 0 4 14.55C4 18.72 7.58 21 12 21s8-2.27 8-6.44a11.70 11.70 0 0 0-.493-3.30\"></path><path d=\"M8 14v.5\"></path><path d=\"M8.5 8.5c-.384 1.05-1.08 2.02-2.34 2.5-1.93.722-3.57-.297-3.65-1-.113-.994 1.17-6.53 4-7 1.92-.321 3.65.845 3.65 2.23A7.49 7.49 0 0 1 14 5.27c0-1.39 1.84-2.59 3.76-2.27 2.82.47 4.11 6.00 4 7-.08.70-1.72 1.72-3.65 1-1.26-.472-1.85-1.45-2.23-2.5\"></path>",
+        svg = "<path d=\"M11.25 16.25h1.5L12 17z\"></path><path d=\"M16 14v.5\"></path><path d=\"M4.42 11.24A13.2 13.2 0 0 0 4 14.55C4 18.72 7.58 21 12 21s8-2.27 8-6.44a11.7 11.7 0 0 0-.493-3.30\"></path><path d=\"M8 14v.5\"></path><path d=\"M8.5 8.5c-.384 1.05-1.08 2.02-2.34 2.5-1.93.722-3.57-.297-3.65-1-.113-.994 1.17-6.53 4-7 1.92-.321 3.65.845 3.65 2.23A7.5 7.5 0 0 1 14 5.27c0-1.39 1.84-2.59 3.76-2.27 2.82.47 4.11 6.00 4 7-.08.70-1.72 1.72-3.65 1-1.26-.472-1.85-1.45-2.23-2.5\"></path>",
         categories = "animals",
         tags = "animal,pet,puppy,hound,canine",
         contributors = "kemie,jguddas"
@@ -5616,7 +5648,7 @@ pub enum LucideGlyph {
     Dog,
     #[cfg(any(feature = "animals", feature = "home", feature = "buildings"))]
     #[strum(props(
-        svg = "<path d=\"m2 9.71 8.82-6.33a2 2 0 012.36 0L22 9.71\"></path><path d=\"m20 8.28-1.00 10.90A2 2 0 0117 21H7a2 2 0 01-1.99-1.81L4 8.28\"></path><path d=\"M8.5 9.93a7 7 0 017 0\"></path><path d=\"M9 21v-5a3 3 0 016 0v5\"></path>",
+        svg = "<path d=\"m2 9.71 8.82-6.33a2 2 0 0 1 2.36 0L22 9.71\"></path><path d=\"m20 8.28-1.00 10.90A2 2 0 0 1 17 21H7a2 2 0 0 1-1.99-1.81L4 8.28\"></path><path d=\"M8.5 9.93a7 7 0 0 1 7 0\"></path><path d=\"M9 21v-5a3 3 0 0 1 6 0v5\"></path>",
         categories = "animals,home,buildings",
         tags = "kennel,pet,shelter,canine,puppy,backyard",
         contributors = "jarbasaraujojr,rrod497,ericfennis"
@@ -5624,7 +5656,7 @@ pub enum LucideGlyph {
     Doghouse,
     #[cfg(feature = "finance")]
     #[strum(props(
-        svg = "<path d=\"M12 3v18\"></path><path d=\"M17 5H9.5a1 1 0 000 7h5a1 1 0 010 7H6\"></path>",
+        svg = "<path d=\"M12 3v18\"></path><path d=\"M17 5H9.5a1 1 0 0 0 0 7h5a1 1 0 0 1 0 7H6\"></path>",
         categories = "finance",
         tags = "currency,money,cash,banknote,funds,finance,payment,balance,transaction,bill,invoice,receipt,fee,subscription,price,cost,amount,revenue,income,expense,banking,exchange,financial,economy,pricing,prices,monetization",
         contributors = "colebemis,csandman,ericfennis"
@@ -5632,7 +5664,7 @@ pub enum LucideGlyph {
     DollarSign,
     #[cfg(any(feature = "buildings", feature = "navigation", feature = "travel"))]
     #[strum(props(
-        svg = "<path d=\"M10 21v-3a2 2 0 014 0v3\"></path><path d=\"M12 2v2\"></path><path d=\"M18 12v9\"></path><path d=\"M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2v-6a1 1 0 011-1h18a1 1 0 011 1z\"></path><path d=\"M4 12a8 8 0 0116 0\"></path><path d=\"M6 12v9\"></path>",
+        svg = "<path d=\"M10 21v-3a2 2 0 0 1 4 0v3\"></path><path d=\"M12 2v2\"></path><path d=\"M18 12v9\"></path><path d=\"M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6a1 1 0 0 1 1-1h18a1 1 0 0 1 1 1z\"></path><path d=\"M4 12a8 8 0 0 1 16 0\"></path><path d=\"M6 12v9\"></path>",
         categories = "buildings,navigation,travel",
         tags = "roof,cupola,rotunda,shelter,building,architecture,structure,church,christian,orthodox,byzantine,cathedral,basilica,chapel,monument,landmark,museum,observatory,heritage",
         contributors = "swastik7805,rrod497,karsa-mistmere"
@@ -5648,7 +5680,7 @@ pub enum LucideGlyph {
     Donut,
     #[cfg(any(feature = "home", feature = "security"))]
     #[strum(props(
-        svg = "<path d=\"m14.30 19.53.92-.382\"></path><path d=\"m15.22 16.85-.924-.383\"></path><path d=\"m16.85 15.22-.383-.923\"></path><path d=\"m16.85 20.77-.383.92\"></path><path d=\"M19 10.35V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16\"></path><path d=\"m19.14 15.22.383-.923\"></path><path d=\"m19.53 21.69-.382-.924\"></path><path d=\"M2 21h8.58\"></path><path d=\"m20.77 16.85.922-.383\"></path><path d=\"m20.77 19.14.922.38\"></path><path d=\"M9 12h.01\"></path><circle cx=\"18\" cy=\"18\" r=\"3\"></circle>",
+        svg = "<path d=\"m14.30 19.53.92-.382\"></path><path d=\"m15.22 16.85-.924-.383\"></path><path d=\"m16.85 15.22-.383-.923\"></path><path d=\"m16.85 20.77-.383.92\"></path><path d=\"M19 10.35V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16\"></path><path d=\"m19.14 15.22.383-.923\"></path><path d=\"m19.53 21.69-.382-.924\"></path><path d=\"M2 21h8.58\"></path><path d=\"m20.77 16.85.922-.383\"></path><path d=\"m20.77 19.14.922.38\"></path><path d=\"M9 12h.01\"></path><circle cx=\"18\" cy=\"18\" r=\"3\"></circle>",
         categories = "home,security",
         tags = "entrance,entry,exit,ingress,egress,gate,gateway,emergency exit,cog,cogwheel,gear,pinion,sprocket,settings,configuration,preferences,options,customization,controls,control panel,edit,tools,room,access,automation",
         contributors = "karsa-mistmere,lukedukeus,danielbayley,jguddas,UsamaKhan,ajaxjiang96"
@@ -5656,7 +5688,7 @@ pub enum LucideGlyph {
     DoorClosedCog,
     #[cfg(any(feature = "home", feature = "travel", feature = "security"))]
     #[strum(props(
-        svg = "<path d=\"M19 8V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16\"></path><path d=\"M2 21h8\"></path><path d=\"M20 16v-2a2 2 0 00-4 0v2\"></path><path d=\"M9 12h.01\"></path><rect height=\"5\" rx=\"1\" width=\"8\" x=\"14\" y=\"16\"></rect>",
+        svg = "<path d=\"M19 8V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16\"></path><path d=\"M2 21h8\"></path><path d=\"M20 16v-2a2 2 0 0 0-4 0v2\"></path><path d=\"M9 12h.01\"></path><rect height=\"5\" rx=\"1\" width=\"8\" x=\"14\" y=\"16\"></rect>",
         categories = "home,travel,security",
         tags = "entrance,entry,exit,ingress,egress,gate,gateway,emergency exit,lock,padlock,private,privacy,protection,password,secure,security,safety,protected,restricted,encrypted,authorization,read-only,blocked,locked",
         contributors = "karsa-mistmere,lukedukeus"
@@ -5669,7 +5701,7 @@ pub enum LucideGlyph {
         feature = "logistics"
     ))]
     #[strum(props(
-        svg = "<path d=\"M18 13v3\"></path><path d=\"M19 9V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16\"></path><path d=\"M2 21h8\"></path><path d=\"M9 12h.01\"></path><rect height=\"8\" rx=\"1\" width=\"8\" x=\"14\" y=\"13\"></rect>",
+        svg = "<path d=\"M18 13v3\"></path><path d=\"M19 9V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16\"></path><path d=\"M2 21h8\"></path><path d=\"M9 12h.01\"></path><rect height=\"8\" rx=\"1\" width=\"8\" x=\"14\" y=\"13\"></rect>",
         categories = "home,transportation,shopping,logistics",
         tags = "delivery,parcel,doorstep,shipping,drop-off,courier",
         contributors = "karsa-mistmere"
@@ -5677,7 +5709,7 @@ pub enum LucideGlyph {
     DoorClosedPackage,
     #[cfg(any(feature = "home", feature = "travel", feature = "security"))]
     #[strum(props(
-        svg = "<path d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16\"></path><path d=\"M2 21h20\"></path><path d=\"M9 12h.01\"></path>",
+        svg = "<path d=\"M19 21V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16\"></path><path d=\"M2 21h20\"></path><path d=\"M9 12h.01\"></path>",
         categories = "home,travel,security",
         tags = "entrance,entry,exit,ingress,egress,gate,gateway,emergency exit",
         contributors = "karsa-mistmere"
@@ -5685,7 +5717,7 @@ pub enum LucideGlyph {
     DoorClosed,
     #[cfg(any(feature = "home", feature = "travel", feature = "security"))]
     #[strum(props(
-        svg = "<path d=\"M10 21H2\"></path><path d=\"M10 3H7a2 2 0 00-2 2v16\"></path><path d=\"M14 12h.01\"></path><path d=\"M19 21V5a2 2 0 00-1.67-1.97l-6.16-1.01A1 1 0 0010 3v18a1 1 0 001.12.992z\"></path><path d=\"M22 21h-3\"></path>",
+        svg = "<path d=\"M10 21H2\"></path><path d=\"M10 3H7a2 2 0 0 0-2 2v16\"></path><path d=\"M14 12h.01\"></path><path d=\"M19 21V5a2 2 0 0 0-1.67-1.97l-6.16-1.01A1 1 0 0 0 10 3v18a1 1 0 0 0 1.12.992z\"></path><path d=\"M22 21h-3\"></path>",
         categories = "home,travel,security",
         tags = "entrance,entry,exit,ingress,egress,gate,gateway,emergency exit,quit",
         contributors = "karsa-mistmere"
@@ -5693,7 +5725,7 @@ pub enum LucideGlyph {
     DoorOpen,
     #[cfg(any(feature = "buildings", feature = "navigation"))]
     #[strum(props(
-        svg = "<path d=\"M12 17v-3a1 1 0 011-1h6\"></path><path d=\"M19 17h-9a1 1 0 00-1 1v3\"></path><path d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16\"></path><path d=\"M19 9h-3a1 1 0 00-1 1v3\"></path><path d=\"M22 21H2\"></path>",
+        svg = "<path d=\"M12 17v-3a1 1 0 0 1 1-1h6\"></path><path d=\"M19 17h-9a1 1 0 0 0-1 1v3\"></path><path d=\"M19 21V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16\"></path><path d=\"M19 9h-3a1 1 0 0 0-1 1v3\"></path><path d=\"M22 21H2\"></path>",
         categories = "buildings,navigation",
         tags = "staircase,stairway,stairs,steps,ladder,transition,access,structure,spiral,building,vertical,movement,floor,level,entrance,entry,exit,egress,route,indoor,emergency exit",
         contributors = "jguddas,karsa-mistmere"
@@ -5725,7 +5757,7 @@ pub enum LucideGlyph {
     DraftingCompass,
     #[cfg(feature = "multimedia")]
     #[strum(props(
-        svg = "<path d=\"M10 11h.01\"></path><path d=\"M14 6h.01\"></path><path d=\"M18 6h.01\"></path><path d=\"M6.5 13.1h.01\"></path><path d=\"M22 5c0 9-4 12-6 12s-6-3-6-12c0-2 2-3 6-3s6 1 6 3\"></path><path d=\"M17.4 9.9c-.8.8-2 .8-2.8 0\"></path><path d=\"M10.1 7.1C9 7.2 7.7 7.7 6 8.6c-3.5 2-4.7 3.9-3.7 5.6 4.5 7.8 9.5 8.4 11.2 7.4.9-.5 1.9-2.1 1.9-4.7\"></path><path d=\"M9.1 16.5c.3-1.1 1.4-1.7 2.4-1.4\"></path>",
+        svg = "<path d=\"M10 11h.01\"></path><path d=\"M14 6h.01\"></path><path d=\"M18 6h.01\"></path><path d=\"M6.5 13.1h.01\"></path><path d=\"M22 5c0 9-4 12-6 12s-6-3-6-12q0-3 6-3c6 0 6 1 6 3\"></path><path d=\"M17.4 9.9c-.8.8-2 .8-2.8 0\"></path><path d=\"M10.1 7.1C9 7.2 7.7 7.7 6 8.6c-3.5 2-4.7 3.9-3.7 5.6 4.5 7.8 9.5 8.4 11.2 7.4.9-.5 1.9-2.1 1.9-4.7\"></path><path d=\"M9.1 16.5c.3-1.1 1.4-1.7 2.4-1.4\"></path>",
         categories = "multimedia",
         tags = "drama,masks,theater,theatre,entertainment,show",
         contributors = "danielbayley"
@@ -5757,7 +5789,7 @@ pub enum LucideGlyph {
     DropletOff,
     #[cfg(feature = "weather")]
     #[strum(props(
-        svg = "<path d=\"M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z\"></path>",
+        svg = "<path d=\"M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5S5 13 5 15a7 7 0 0 0 7 7\"></path>",
         categories = "weather",
         tags = "water,weather,liquid,fluid,wet,moisture,damp,bead,globule",
         contributors = "colebemis,ericfennis,csandman,johnletey"
@@ -5765,7 +5797,7 @@ pub enum LucideGlyph {
     Droplet,
     #[cfg(feature = "weather")]
     #[strum(props(
-        svg = "<path d=\"M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z\"></path><path d=\"M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97\"></path>",
+        svg = "<path d=\"M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05\"></path><path d=\"M12.56 6.6A11 11 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97\"></path>",
         categories = "weather",
         tags = "water,weather,liquid,fluid,wet,moisture,damp,bead,globule",
         contributors = "Andreto,ericfennis"
@@ -5813,7 +5845,7 @@ pub enum LucideGlyph {
     Ear,
     #[cfg(feature = "devices")]
     #[strum(props(
-        svg = "<path d=\"M10 10v9a2 2 0 01-4 0v-8a5 5 0 01-3.75-1.69A1 1 0 012 8.64V5.35a1 1 0 01.25-.661 5 5 0 011.35-1.08\"></path><path d=\"M14 14v5a2 2 90 004 0v-1\"></path><path d=\"M18 12.34V11a5 5 90 003.75-1.69 1 1 90 00.25-.661V5.35a1 1 90 00-.25-.661A5 5 90 0018 3a4 4 90 00-4 4v1.34\"></path><path d=\"m2 2 20 20\"></path>",
+        svg = "<path d=\"M10 10v9a2 2 0 0 1-4 0v-8a5 5 0 0 1-3.75-1.69A1 1 0 0 1 2 8.64V5.35a1 1 0 0 1 .25-.661 5 5 0 0 1 1.35-1.08\"></path><path d=\"M14 14v5a2 2 90 0 0 4 0v-1\"></path><path d=\"M18 12.34V11a5 5 90 0 0 3.75-1.69 1 1 90 0 0 .25-.661V5.35a1 1 90 0 0-.25-.661A5 5 90 0 0 18 3a4 4 90 0 0-4 4v1.34\"></path><path d=\"m2 2 20 20\"></path>",
         categories = "devices",
         tags = "earphones,audio,sound,bluetooth,wireless,music,noise cancelling,acoustics,stereo,media,listen,pairing,hands-free,speaker,volume,disconnected,disabled,inactive",
         contributors = "rrod497"
@@ -5821,7 +5853,7 @@ pub enum LucideGlyph {
     EarbudsOff,
     #[cfg(feature = "devices")]
     #[strum(props(
-        svg = "<path d=\"M18 3a4 4 90 00-4 4v12a2 2 90 004 0v-8a5 5 90 003.75-1.69 1 1 90 00.25-.661V5.35a1 1 90 00-.25-.661A5 5 90 0018 3\"></path><path d=\"M6 3a4 4 0 014 4v12a2 2 0 01-4 0v-8a5 5 0 01-3.75-1.69A1 1 0 012 8.64V5.35a1 1 0 01.25-.661A5 5 0 016 3\"></path>",
+        svg = "<path d=\"M18 3a4 4 90 0 0-4 4v12a2 2 90 0 0 4 0v-8a5 5 90 0 0 3.75-1.69 1 1 90 0 0 .25-.661V5.35a1 1 90 0 0-.25-.661A5 5 90 0 0 18 3\"></path><path d=\"M6 3a4 4 0 0 1 4 4v12a2 2 0 0 1-4 0v-8a5 5 0 0 1-3.75-1.69A1 1 0 0 1 2 8.64V5.35a1 1 0 0 1 .25-.661A5 5 0 0 1 6 3\"></path>",
         categories = "devices",
         tags = "earphones,audio,sound,bluetooth,wireless,music,noise cancelling,acoustics,stereo,media,listen,pairing,hands-free,speaker,volume",
         contributors = "rrod497"
@@ -5837,7 +5869,7 @@ pub enum LucideGlyph {
     EarthLock,
     #[cfg(feature = "navigation")]
     #[strum(props(
-        svg = "<path d=\"M21.54 15H17a2 2 0 0 0-2 2v4.54\"></path><path d=\"M7 3.34V5a3 3 0 0 0 3 3a2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17\"></path><path d=\"M11 21.95V18a2 2 0 0 0-2-2a2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
+        svg = "<path d=\"M21.54 15H17a2 2 0 0 0-2 2v4.54\"></path><path d=\"M7 3.34V5a3 3 0 0 0 3 3 2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17\"></path><path d=\"M11 21.95V18a2 2 0 0 0-2-2 2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
         categories = "navigation",
         tags = "world,browser,language,translate,globe,www,http,https,website",
         contributors = "mittalyashu,ericfennis,karsa-mistmere"
@@ -5853,7 +5885,7 @@ pub enum LucideGlyph {
     Eclipse,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<circle cx=\"11.5\" cy=\"12.5\" r=\"3.5\"></circle><path d=\"M3 8c0-3.5 2.5-6 6.5-6 5 0 4.83 3 7.5 5s5 2 5 6c0 4.5-2.5 6.5-7 6.5-2.5 0-2.5 2.5-6 2.5s-7-2-7-5.5c0-3 1.5-3 1.5-5C3.5 10 3 9 3 8Z\"></path>",
+        svg = "<circle cx=\"11.5\" cy=\"12.5\" r=\"3.5\"></circle><path d=\"M3 8c0-3.5 2.5-6 6.5-6 5 0 4.83 3 7.5 5s5 2 5 6c0 4.5-2.5 6.5-7 6.5-2.5 0-2.5 2.5-6 2.5s-7-2-7-5.5c0-3 1.5-3 1.5-5C3.5 10 3 9 3 8\"></path>",
         categories = "food-beverage",
         tags = "food,breakfast",
         contributors = "karsa-mistmere,jguddas"
@@ -5907,7 +5939,7 @@ pub enum LucideGlyph {
         feature = "transportation"
     ))]
     #[strum(props(
-        svg = "<path d=\"m18 10 2-2 2 2\"></path><path d=\"m18 14 2 2 2-2\"></path><path d=\"M2 19h14\"></path><path d=\"M4 19V7a2 2 0 012-2h6a2 2 0 012 2v12\"></path><path d=\"M9 5v14\"></path>",
+        svg = "<path d=\"m18 10 2-2 2 2\"></path><path d=\"m18 14 2 2 2-2\"></path><path d=\"M2 19h14\"></path><path d=\"M4 19V7a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v12\"></path><path d=\"M9 5v14\"></path>",
         categories = "accessibility,buildings,home,navigation,transportation",
         tags = "direction,movement,vertical,upward,upwards,north,ascend,page up,downward,downwards,south,descend,page down,building,doors,floor,lift,lobby,shaft,transportation",
         contributors = "AJAyanbisi,ericfennis,karsa-mistmere"
@@ -5947,7 +5979,7 @@ pub enum LucideGlyph {
     EmiratiDirham,
     #[cfg(feature = "transportation")]
     #[strum(props(
-        svg = "<path d=\"M10 3h6\"></path><path d=\"M13 3v4\"></path><path d=\"M2 10v6\"></path><path d=\"M2 13h4\"></path><path d=\"M6 16a2 2 0 002 2h1a2 2 0 011.6.8l.3.4a2 2 0 001.6.8h2.26a2 2 0 001.78-1.10l1.67-3.34a1 1 0 01.89-.553H21a1 1 0 001-1v-4a1 1 0 00-1-1h-3.5a1 1 0 01-.8-.4l-.9-1.2A1 1 0 0015 7h-4a1 1 0 00-.8.4l-.9 1.2a1 1 0 01-.8.4H7a1 1 0 00-1 1z\"></path>",
+        svg = "<path d=\"M10 3h6\"></path><path d=\"M13 3v4\"></path><path d=\"M2 10v6\"></path><path d=\"M2 13h4\"></path><path d=\"M6 16a2 2 0 0 0 2 2h1a2 2 0 0 1 1.6.8l.3.4a2 2 0 0 0 1.6.8h2.26a2 2 0 0 0 1.78-1.10l1.67-3.34a1 1 0 0 1 .895-.553H21a1 1 0 0 0 1-1v-4a1 1 0 0 0-1-1h-3.5a1 1 0 0 1-.8-.4l-.9-1.2A1 1 0 0 0 15 7h-4a1 1 0 0 0-.8.4l-.9 1.2a1 1 0 0 1-.8.4H7a1 1 0 0 0-1 1z\"></path>",
         categories = "transportation",
         tags = "vehicle,power,energy,drive,repair,car,motor,mechanical,diagnostics,maintenance,warning,dashboard,parts",
         contributors = "benhaube,jamiemlaw"
@@ -5995,7 +6027,7 @@ pub enum LucideGlyph {
     Eraser,
     #[cfg(any(feature = "devices", feature = "connectivity"))]
     #[strum(props(
-        svg = "<path d=\"M10 8v1\"></path><path d=\"M14 8v1\"></path><path d=\"M18 8v1\"></path><path d=\"M19 17a2 2 0 00-1.76 1.05l-.47.88A2 2 0 0115 20H9a2 2 0 01-1.76-1.05l-.47-.882A2 2 0 005 17H4a2 2 0 01-2-2V6a2 2 0 012-2h16a2 2 0 012 2v9a2 2 0 01-2 2z\"></path><path d=\"M6 8v1\"></path>",
+        svg = "<path d=\"M10 8v1\"></path><path d=\"M14 8v1\"></path><path d=\"M18 8v1\"></path><path d=\"M19 17a2 2 0 0 0-1.76 1.05l-.47.88A2 2 0 0 1 15 20H9a2 2 0 0 1-1.76-1.05l-.47-.882A2 2 0 0 0 5 17H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2z\"></path><path d=\"M6 8v1\"></path>",
         categories = "devices,connectivity",
         tags = "internet,network,connection,cable,lan,port,router,switch,hub,modem,web,online,networking,communication,socket,plug,slot,controller,connector,interface,console,signal,data,input,output",
         contributors = "ericfennis,karsa-mistmere"
@@ -6078,7 +6110,7 @@ pub enum LucideGlyph {
         feature = "security"
     ))]
     #[strum(props(
-        svg = "<path d=\"M10.73 5.07a10.74 10.74 0 0 1 11.20 6.57 1 1 0 0 1 0 .696 10.74 10.74 0 0 1-1.44 2.49\"></path><path d=\"M14.08 14.15a3 3 0 0 1-4.24-4.24\"></path><path d=\"M17.47 17.49a10.75 10.75 0 0 1-15.41-5.15 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.44-5.14\"></path><path d=\"m2 2 20 20\"></path>",
+        svg = "<path d=\"M10.73 5.07a10.74 10.74 0 0 1 11.20 6.57 1 1 0 0 1 0 .696 10.8 10.8 0 0 1-1.44 2.49\"></path><path d=\"M14.08 14.15a3 3 0 0 1-4.24-4.24\"></path><path d=\"M17.47 17.49a10.75 10.75 0 0 1-15.41-5.15 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.44-5.14\"></path><path d=\"m2 2 20 20\"></path>",
         categories = "accessibility,photography,design,security",
         tags = "view,watch,see,show,expose,reveal,display,visible,visibility,vision,preview,read,eyes,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,conceal,mask",
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere"
@@ -6099,7 +6131,7 @@ pub enum LucideGlyph {
     Eye,
     #[cfg(feature = "emoji")]
     #[strum(props(
-        svg = "<path d=\"M15 12v-1.58\"></path><path d=\"M17 10a5 5 0 00-3 1\"></path><path d=\"M7 10a5 5 0 013 1\"></path><path d=\"M9 12v-1.58\"></path><path d=\"M9 17a5 5 0 016.00 0\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
+        svg = "<path d=\"M15 12v-1.58\"></path><path d=\"M17 10a5 5 0 0 0-3 1\"></path><path d=\"M7 10a5 5 0 0 1 3 1\"></path><path d=\"M9 12v-1.58\"></path><path d=\"M9 17a5 5 0 0 1 6.00 0\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
         categories = "emoji",
         tags = "emoji,emotion,mood,feeling,expression,reaction,anger,rage,fury,resentment,irritation,disgust",
         contributors = "karsa-mistmere,ericfennis"
@@ -6115,7 +6147,7 @@ pub enum LucideGlyph {
     FaceExpressionless,
     #[cfg(feature = "emoji")]
     #[strum(props(
-        svg = "<path d=\"M15 10V9\"></path><path d=\"M7.08 14.30a5.12 5.12 0 009.83 0 .24.24 0 00-.235-.302H7.32a.24.24 0 00-.235.30\"></path><path d=\"M9 10V9\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
+        svg = "<path d=\"M15 10V9\"></path><path d=\"M7.08 14.30a5.12 5.12 0 0 0 9.83 0 .24.24 0 0 0-.235-.302H7.32a.24.24 0 0 0-.235.30\"></path><path d=\"M9 10V9\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
         categories = "emoji",
         tags = "emoji,emotion,mood,feeling,expression,reaction,happy,happiness,good,laugh,broad smile,pleasure,good cheer,humour,funny",
         contributors = "karsa-mistmere,ericfennis"
@@ -6131,7 +6163,7 @@ pub enum LucideGlyph {
     FaceNeutral,
     #[cfg(feature = "emoji")]
     #[strum(props(
-        svg = "<path d=\"M15 10V9\"></path><path d=\"M9 10V9\"></path><path d=\"M9 16a5 5 0 016 0\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
+        svg = "<path d=\"M15 10V9\"></path><path d=\"M9 10V9\"></path><path d=\"M9 16a5 5 0 0 1 6 0\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
         categories = "emoji",
         tags = "emoji,emotion,mood,feeling,expression,reaction,bad,sadness,concern,disappointment",
         contributors = "colebemis,csandman,mittalyashu,ericfennis"
@@ -6139,7 +6171,7 @@ pub enum LucideGlyph {
     FaceSlightlyFrowning,
     #[cfg(any(feature = "emoji", feature = "social", feature = "communication"))]
     #[strum(props(
-        svg = "<path d=\"M13.26 2.08a10 10 0 108.65 8.65\"></path><path d=\"M15 10V9\"></path><path d=\"M16 5h6\"></path><path d=\"M16.47 15a6 6 0 01-8.94 0\"></path><path d=\"M19 2v6\"></path><path d=\"M9 10V9\"></path>",
+        svg = "<path d=\"M13.26 2.08a10 10 0 1 0 8.65 8.65\"></path><path d=\"M15 10V9\"></path><path d=\"M16 5h6\"></path><path d=\"M16.47 15a6 6 0 0 1-8.94 0\"></path><path d=\"M19 2v6\"></path><path d=\"M9 10V9\"></path>",
         categories = "emoji,social,communication",
         tags = "emoji,emotion,mood,feeling,expression,reaction,smile,happy,happiness,good,positive,friendly,patronizing,passive aggressive,ironic,cubes,packages,parts,units,collection,cluster,gather,dashed,plus,add,new,create,+,increase,increment,extra,insert,addition,added,react",
         contributors = "karsa-mistmere,ericfennis"
@@ -6147,7 +6179,7 @@ pub enum LucideGlyph {
     FaceSlightlySmilingPlus,
     #[cfg(feature = "emoji")]
     #[strum(props(
-        svg = "<path d=\"M15 10V9\"></path><path d=\"M16.47 15a6 6 0 01-8.94 0\"></path><path d=\"M9 10V9\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
+        svg = "<path d=\"M15 10V9\"></path><path d=\"M16.47 15a6 6 0 0 1-8.94 0\"></path><path d=\"M9 10V9\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
         categories = "emoji",
         tags = "emoji,emotion,mood,feeling,expression,reaction,smile,happy,happiness,good,positive,friendly,patronizing,passive aggressive,ironic",
         contributors = "colebemis,csandman,mittalyashu,ericfennis"
@@ -6163,7 +6195,7 @@ pub enum LucideGlyph {
     Factory,
     #[cfg(feature = "home")]
     #[strum(props(
-        svg = "<path d=\"M10.82 16.37a6.08 6.08 0 0 1-8.61-7.00l5.41 1.45a6.08 6.08 0 0 1 7.00-8.61l-1.45 5.41a6.08 6.08 0 0 1 8.61 7.00l-5.41-1.45a6.08 6.08 0 0 1-7.00 8.61l1.45-5.41Z\"></path><path d=\"M12 12v.01\"></path>",
+        svg = "<path d=\"M10.82 16.37a6.08 6.08 0 0 1-8.61-7.00l5.41 1.45a6.08 6.08 0 0 1 7.00-8.61l-1.45 5.41a6.08 6.08 0 0 1 8.61 7.00l-5.41-1.45a6.08 6.08 0 0 1-7.00 8.61z\"></path><path d=\"M12 12v.01\"></path>",
         categories = "home",
         tags = "air,cooler,ventilation,ventilator,blower",
         contributors = "karsa-mistmere"
@@ -6184,7 +6216,7 @@ pub enum LucideGlyph {
         feature = "travel"
     ))]
     #[strum(props(
-        svg = "<path d=\"M10.08 5.42 5.57 4.08a2 2 0 10.00 3.83l4.51-1.34\"></path><path d=\"M12 8v3\"></path><path d=\"m13.91 5.42 4.51-1.34a2 2 0 110 3.83l-4.51-1.34\"></path><path d=\"M18 17v-4.00\"></path><path d=\"M22 11v8\"></path><path d=\"M22 12h-3a1 1 0 00-1 .994h-2.53a4 4 0 00-6.91-.012L7 13a5 5 0 00-5 5v1a1 1 0 001 1h2a1 1 0 001-1v-1a1 1 0 01.99-1l1.55.018a4 4 0 006.90 0L18 17a1 1 0 001 1h3\"></path><circle cx=\"12\" cy=\"6\" r=\"2\"></circle>",
+        svg = "<path d=\"M10.08 5.42 5.57 4.08a2 2 0 1 0 .001 3.83l4.51-1.34\"></path><path d=\"M12 8v3\"></path><path d=\"m13.91 5.42 4.51-1.34a2 2 0 1 1 0 3.83l-4.51-1.34\"></path><path d=\"M18 17v-4.00\"></path><path d=\"M22 11v8\"></path><path d=\"M22 12h-3a1 1 0 0 0-1 .994h-2.53a4 4 0 0 0-6.91-.012L7 13a5 5 0 0 0-5 5v1a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-1a1 1 0 0 1 .995-1l1.55.018a4 4 0 0 0 6.90 0L18 17a1 1 0 0 0 1 1h3\"></path><circle cx=\"12\" cy=\"6\" r=\"2\"></circle>",
         categories = "food-beverage,home,navigation,travel",
         tags = "tap,spigot,water,drinking,fresh,source,pipes,plumbing,plumber,sink,basin,kitchen,bathroom,washroom,fixture,valve,flow,drinkable,potable,amenities,utilities,hydration",
         contributors = "danielbayley,karsa-mistmere"
@@ -6192,7 +6224,7 @@ pub enum LucideGlyph {
     Faucet,
     #[cfg(any(feature = "nature", feature = "animals", feature = "text"))]
     #[strum(props(
-        svg = "<path d=\"M14.08 18.41A2 2 0 0112.67 19H5v-7.67a2 2 0 01.58-1.41L11.75 3.75a6 6 0 118.49 8.49z\"></path><path d=\"M16 8 2 22\"></path><path d=\"M17.48 15H9\"></path>",
+        svg = "<path d=\"M14.08 18.41A2 2 0 0 1 12.67 19H5v-7.67a2 2 0 0 1 .586-1.41L11.75 3.75a6 6 0 1 1 8.49 8.49z\"></path><path d=\"M16 8 2 22\"></path><path d=\"M17.48 15H9\"></path>",
         categories = "nature,animals,text",
         tags = "quill,plume,writing,author,literature,poetry,manuscript,bird,plumage,lightweight,soft",
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere"
@@ -6240,7 +6272,7 @@ pub enum LucideGlyph {
     FileBadge,
     #[cfg(any(feature = "files", feature = "design", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"M14 2v5a1 1 0 001 1h5\"></path><path d=\"M14.69 22H18a2 2 0 002-2V8a2.4 2.4 0 00-.706-1.70l-3.58-3.58A2.4 2.4 0 0014 2H6a2 2 0 00-2 2v3.80\"></path><path d=\"M2.26 13.75 7 16.5l4.73-2.74\"></path><path d=\"M2.99 13.01A2 2 0 002 14.74v3.51a2 2 0 00.99 1.73l3 1.74a2 2 0 002.00 0l3-1.74A2 2 0 0012 18.26v-3.51a2 2 0 00-.995-1.73l-3-1.74a2 2 0 00-1.89-.064z\"></path><path d=\"M7 16.5V22\"></path>",
+        svg = "<path d=\"M14 2v5a1 1 0 0 0 1 1h5\"></path><path d=\"M14.69 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.70l-3.58-3.58A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v3.80\"></path><path d=\"M2.26 13.75 7 16.5l4.73-2.74\"></path><path d=\"M2.99 13.01A2 2 0 0 0 2 14.74v3.51a2 2 0 0 0 .996 1.73l3 1.74a2 2 0 0 0 2.00 0l3-1.74A2 2 0 0 0 12 18.26v-3.51a2 2 0 0 0-.995-1.73l-3-1.74a2 2 0 0 0-1.89-.064z\"></path><path d=\"M7 16.5V22\"></path>",
         categories = "files,design,development",
         tags = "document,page,sheet,cube,box,3d,model,asset,object,geometry,mesh,ar,augmented reality,cad,design,blueprint,draft,package,scene",
         contributors = "karsa-mistmere,danielbayley"
@@ -6312,7 +6344,7 @@ pub enum LucideGlyph {
     FileCheck,
     #[cfg(any(feature = "files", feature = "time"))]
     #[strum(props(
-        svg = "<path d=\"M14 2v5a1 1 0 001 1h5\"></path><path d=\"M14.5 22H18a2 2 0 002-2V8a2.4 2.4 0 00-.706-1.70l-3.58-3.58A2.4 2.4 0 0014 2H6a2 2 0 00-2 2v4.51\"></path><path d=\"M7 15.5v1.7l1 .625\"></path><circle cx=\"7\" cy=\"17\" r=\"5\"></circle>",
+        svg = "<path d=\"M14 2v5a1 1 0 0 0 1 1h5\"></path><path d=\"M14.5 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.70l-3.58-3.58A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v4.51\"></path><path d=\"M7 15.5v1.7l1 .625\"></path><circle cx=\"7\" cy=\"17\" r=\"5\"></circle>",
         categories = "files,time",
         tags = "document,clock,time,hour,minute,second,timestamp,timer,duration,interval,frequency,schedule,deadline,pending,delayed,watch,history,log",
         contributors = "karsa-mistmere,danielbayley,jamiemlaw"
@@ -6344,7 +6376,7 @@ pub enum LucideGlyph {
     FileCog,
     #[cfg(any(feature = "files", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"M12 12v8a5 2 0 01-10 0v-8\"></path><path d=\"M12 16a5 2 0 01-10 0\"></path><path d=\"M14 2v5a1 1 0 001 1h5\"></path><path d=\"M4 6.3V4a2 2 0 012-2h8a2.4 2.4 0 011.70.706l3.58 3.58A2.4 2.4 0 0120 8v12a2 2 0 01-2 2h-2.43\"></path><ellipse cx=\"7\" cy=\"12\" rx=\"5\" ry=\"2\"></ellipse>",
+        svg = "<path d=\"M12 12v8a5 2 0 0 1-10 0v-8\"></path><path d=\"M12 16a5 2 0 0 1-10 0\"></path><path d=\"M14 2v5a1 1 0 0 0 1 1h5\"></path><path d=\"M4 6.3V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.70.706l3.58 3.58A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2h-2.43\"></path><ellipse cx=\"7\" cy=\"12\" rx=\"5\" ry=\"2\"></ellipse>",
         categories = "files,development",
         tags = "document,storage,memory,container,tin,pot,bytes,servers,sql,db,query,sqlite,mysql,backup,export,import,dump,restore,migration,schema,records,tables,snapshot,archive,server,attachment,artifact,log,relational,dataset,dbms,structured data,data source,data",
         contributors = "PrimeTestLab"
@@ -6408,7 +6440,7 @@ pub enum LucideGlyph {
     FileImage,
     #[cfg(feature = "files")]
     #[strum(props(
-        svg = "<path d=\"M14 2v5a1 1 0 001 1h5\"></path><path d=\"M4 11V4a2 2 0 012-2h8a2.4 2.4 0 011.70.706l3.58 3.58A2.4 2.4 0 0120 8v12a2 2 0 01-2 2H6a2 2 0 01-2-2v-1\"></path><path d=\"M4 15h8\"></path><path d=\"m9 18 3-3-3-3\"></path>",
+        svg = "<path d=\"M14 2v5a1 1 0 0 0 1 1h5\"></path><path d=\"M4 11V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.70.706l3.58 3.58A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1\"></path><path d=\"M4 15h8\"></path><path d=\"m9 18 3-3-3-3\"></path>",
         categories = "files",
         tags = "document",
         contributors = "Andreto,ericfennis,karsa-mistmere,danielbayley"
@@ -6456,7 +6488,7 @@ pub enum LucideGlyph {
     FileMusic,
     #[cfg(feature = "files")]
     #[strum(props(
-        svg = "<path d=\"M14 2v5a1 1 0 001 1h5\"></path><path d=\"M4 9.34V4a2 2 0 012-2h8a2.4 2.4 0 011.70.706l3.58 3.58A2.4 2.4 0 0120 8v12a2 2 0 01-2 2H6a2 2 0 01-1.82-1.17\"></path><path d=\"m7 12-3 3\"></path><path d=\"m7 18-3-3h8\"></path>",
+        svg = "<path d=\"M14 2v5a1 1 0 0 0 1 1h5\"></path><path d=\"M4 9.34V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.70.706l3.58 3.58A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2H6a2 2 0 0 1-1.82-1.17\"></path><path d=\"m7 12-3 3\"></path><path d=\"m7 18-3-3h8\"></path>",
         categories = "files",
         tags = "document",
         contributors = "Andreto,ericfennis,karsa-mistmere,danielbayley,jguddas"
@@ -6504,7 +6536,7 @@ pub enum LucideGlyph {
     FilePlus,
     #[cfg(feature = "files")]
     #[strum(props(
-        svg = "<path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.70.706l3.58 3.58A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\"></path><path d=\"M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5\"></path><path d=\"M12 17h.01\"></path>",
+        svg = "<path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.70.706l3.58 3.58A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\"></path><path d=\"M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5\"></path><path d=\"M12 17h.01\"></path>",
         categories = "files",
         tags = "document,help,assistance,support,guide,tutorial,manual,faq,hint,query,unknown,unidentified,unspecified,uncertain,unsure,doubt,undetermined,missing,to be determined,mystery,question,question mark,?,quiz,inquiry,enquiry,ask,punctuation,symbol,readme,404,not found,page not found",
         contributors = "karsa-mistmere,danielbayley,jguddas"
@@ -6704,7 +6736,7 @@ pub enum LucideGlyph {
     FireExtinguisher,
     #[cfg(any(feature = "food_beverage", feature = "animals"))]
     #[strum(props(
-        svg = "<path d=\"M18 12.47v.03m0-.5v.47m-.475 5.05A6.74 6.74 0 0 1 15 18c-3.56 0-7.56-2.53-8.5-6 .348-1.28 1.11-2.43 2.12-3.38m3.44-2.08A8.80 8.80 0 0 1 15 6c3.56 0 6.06 2.54 7 6-.309 1.14-.786 2.17-1.41 3.05\"></path><path d=\"M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33m7.48-4.37A9.77 9.77 0 0 1 16 6.07m0 11.86a9.77 9.77 0 0 1-1.72-3.61\"></path><path d=\"m16.01 17.93-.23 1.4A2 2 0 0 1 13.8 21H9.5a5.96 5.96 0 0 0 1.49-3.98M8.53 3h5.27a2 2 0 0 1 1.98 1.67l.23 1.4M2 2l20 20\"></path>",
+        svg = "<path d=\"M18 12.47v.03m0-.5v.47m-.475 5.05A6.7 6.7 0 0 1 15 18c-3.56 0-7.56-2.53-8.5-6 .348-1.28 1.11-2.43 2.12-3.38m3.44-2.08A8.8 8.8 0 0 1 15 6c3.56 0 6.06 2.54 7 6-.309 1.14-.786 2.17-1.41 3.05\"></path><path d=\"M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33m7.48-4.37A9.8 9.8 0 0 1 16 6.07m0 11.86a9.8 9.8 0 0 1-1.72-3.61\"></path><path d=\"m16.01 17.93-.23 1.4A2 2 0 0 1 13.8 21H9.5a5.96 5.96 0 0 0 1.49-3.98M8.53 3h5.27a2 2 0 0 1 1.98 1.67l.23 1.4M2 2l20 20\"></path>",
         categories = "food-beverage,animals",
         tags = "dish,restaurant,course,meal,seafood,pet,sea,marine,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,food,animal,allergy,intolerance,diet",
         contributors = "jguddas,kemie,ericfennis"
@@ -6720,7 +6752,7 @@ pub enum LucideGlyph {
     FishSymbol,
     #[cfg(any(feature = "food_beverage", feature = "animals"))]
     #[strum(props(
-        svg = "<path d=\"M6.5 12c.94-3.46 4.94-6 8.5-6 3.56 0 6.06 2.54 7 6-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6Z\"></path><path d=\"M18 12v.5\"></path><path d=\"M16 17.93a9.77 9.77 0 0 1 0-11.86\"></path><path d=\"M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33\"></path><path d=\"M10.46 7.26C10.2 5.88 9.17 4.24 8 3h5.8a2 2 0 0 1 1.98 1.67l.23 1.4\"></path><path d=\"m16.01 17.93-.23 1.4A2 2 0 0 1 13.8 21H9.5a5.96 5.96 0 0 0 1.49-3.98\"></path>",
+        svg = "<path d=\"M6.5 12c.94-3.46 4.94-6 8.5-6s6.06 2.54 7 6c-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6\"></path><path d=\"M18 12v.5\"></path><path d=\"M16 17.93a9.77 9.77 0 0 1 0-11.86\"></path><path d=\"M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33\"></path><path d=\"M10.46 7.26C10.2 5.88 9.17 4.24 8 3h5.8a2 2 0 0 1 1.98 1.67l.23 1.4\"></path><path d=\"m16.01 17.93-.23 1.4A2 2 0 0 1 13.8 21H9.5a5.96 5.96 0 0 0 1.49-3.98\"></path>",
         categories = "food-beverage,animals",
         tags = "dish,restaurant,course,meal,seafood,pet,sea,marine",
         contributors = "kemie"
@@ -6776,7 +6808,7 @@ pub enum LucideGlyph {
     Flag,
     #[cfg(feature = "nature")]
     #[strum(props(
-        svg = "<path d=\"M12 2c1 3 2.5 3.5 3.5 4.5A5 5 0 0 1 17 10a5 5 0 1 1-10 0c0-.3 0-.6.1-.9a2 2 0 1 0 3.3-2C8 4.5 11 2 12 2Z\"></path><path d=\"m5 22 14-4\"></path><path d=\"m5 18 14 4\"></path>",
+        svg = "<path d=\"M12 2c1 3 2.5 3.5 3.5 4.5A5 5 0 0 1 17 10a5 5 0 1 1-10 0c0-.3 0-.6.1-.9a2 2 0 1 0 3.3-2C8 4.5 11 2 12 2\"></path><path d=\"m5 22 14-4\"></path><path d=\"m5 18 14 4\"></path>",
         categories = "nature",
         tags = "campfire,camping,wilderness,outdoors,lit,warmth,wood,twigs,sticks",
         contributors = "danielbayley"
@@ -6800,7 +6832,7 @@ pub enum LucideGlyph {
     FlashlightOff,
     #[cfg(any(feature = "photography", feature = "devices"))]
     #[strum(props(
-        svg = "<path d=\"M12 13v1\"></path><path d=\"M17 2a1 1 0 0 1 1 1v4a3 3 0 0 1-.6 1.8l-.6.8A4 4 0 0 0 16 12v8a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2v-8a4 4 0 0 0-.8-2.4l-.6-.8A3 3 0 0 1 6 7V3a1 1 0 0 1 1-1z\"></path><path d=\"M6 6h12\"></path>",
+        svg = "<path d=\"M12 13v1\"></path><path d=\"M17 2a1 1 0 0 1 1 1v4a3 3 0 0 1-.6 1.8l-.6.8A4 4 0 0 0 16 12v8a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-8a4 4 0 0 0-.8-2.4l-.6-.8A3 3 0 0 1 6 7V3a1 1 0 0 1 1-1z\"></path><path d=\"M6 6h12\"></path>",
         categories = "photography,devices",
         tags = "torch,light,beam,emergency,safety,tool,bright",
         contributors = "csandman,ericfennis,jamiemlaw"
@@ -6832,7 +6864,7 @@ pub enum LucideGlyph {
     FlaskRound,
     #[cfg(any(feature = "nature", feature = "sustainability"))]
     #[strum(props(
-        svg = "<path d=\"M12 5a3 3 0 1 1 3 3m-3-3a3 3 0 1 0-3 3m3-3v1M9 8a3 3 0 1 0 3 3M9 8h1m5 0a3 3 0 1 1-3 3m3-3h-1m-2 3v-1\"></path><circle cx=\"12\" cy=\"8\" r=\"2\"></circle><path d=\"M12 10v12\"></path><path d=\"M12 22c4.2 0 7-1.66 7-5-4.2 0-7 1.66-7 5Z\"></path><path d=\"M12 22c-4.2 0-7-1.66-7-5 4.2 0 7 1.66 7 5Z\"></path>",
+        svg = "<path d=\"M12 5a3 3 0 1 1 3 3m-3-3a3 3 0 1 0-3 3m3-3v1M9 8a3 3 0 1 0 3 3M9 8h1m5 0a3 3 0 1 1-3 3m3-3h-1m-2 3v-1\"></path><circle cx=\"12\" cy=\"8\" r=\"2\"></circle><path d=\"M12 10v12\"></path><path d=\"M12 22c4.2 0 7-1.66 7-5-4.2 0-7 1.66-7 5\"></path><path d=\"M12 22c-4.2 0-7-1.66-7-5 4.2 0 7 1.66 7 5\"></path>",
         categories = "nature,sustainability",
         tags = "sustainability,nature,plant,spring",
         contributors = "karsa-mistmere"
@@ -6864,7 +6896,7 @@ pub enum LucideGlyph {
     FolderArchive,
     #[cfg(feature = "files")]
     #[strum(props(
-        svg = "<path d=\"M12 6v7.75a.25.25 0 00.40.195l2.28-1.83a.5.5 0 01.62 0l2.28 1.83a.25.25 0 00.40-.195V6\"></path><path d=\"M20 20a2 2 0 002-2V8a2 2 0 00-2-2h-7.9a2 2 0 01-1.69-.9L9.6 3.9A2 2 0 007.93 3H4a2 2 0 00-2 2v13a2 2 0 002 2z\"></path>",
+        svg = "<path d=\"M12 6v7.75a.25.25 0 0 0 .407.19l2.28-1.83a.5.5 0 0 1 .627 0l2.28 1.83a.25.25 0 0 0 .406-.195V6\"></path><path d=\"M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z\"></path>",
         categories = "files",
         tags = "directory,folder,bookmark,file,mark,storage,archive,project,favorite,favourite,save,read later",
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere,siarie,jguddas,swastik7805,Spleefies,ramazansancar"
@@ -6880,7 +6912,7 @@ pub enum LucideGlyph {
     FolderCheck,
     #[cfg(any(feature = "files", feature = "time"))]
     #[strum(props(
-        svg = "<path d=\"M17 15.5v1.7l1 .625\"></path><path d=\"M8.51 20H4a2 2 0 01-2-2V5a2 2 0 012-2h3.9a2 2 0 011.69.9l.81 1.2a2 2 0 001.67.9H20a2 2 0 012 2v1.51\"></path><circle cx=\"17\" cy=\"17\" r=\"5\"></circle>",
+        svg = "<path d=\"M17 15.5v1.7l1 .625\"></path><path d=\"M8.51 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v1.51\"></path><circle cx=\"17\" cy=\"17\" r=\"5\"></circle>",
         categories = "files,time",
         tags = "directory,clock,time,hour,minute,second,timestamp,timer,duration,interval,frequency,schedule,deadline,pending,delayed,watch,history",
         contributors = "karsa-mistmere,jguddas,jamiemlaw"
@@ -6912,7 +6944,7 @@ pub enum LucideGlyph {
     FolderCog,
     #[cfg(any(feature = "files", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z\"></path><circle cx=\"12\" cy=\"13\" r=\"1\"></circle>",
+        svg = "<path d=\"M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2\"></path><circle cx=\"12\" cy=\"13\" r=\"1\"></circle>",
         categories = "files,development",
         tags = "directory,notification,indicator,badge,pill,bullet,spot,marker,new,status,online,active,unread,current,root,project,pinned,cogged,gear,mechanical,machinery,configuration,controls,preferences,settings,system,admin,edit",
         contributors = "danielbayley"
@@ -6952,7 +6984,7 @@ pub enum LucideGlyph {
     FolderHeart,
     #[cfg(feature = "files")]
     #[strum(props(
-        svg = "<path d=\"M2 13h8\"></path><path d=\"M2 9V5a2 2 0 012-2h3.9a2 2 0 011.69.9l.81 1.2a2 2 0 001.67.9H20a2 2 0 012 2v10a2 2 0 01-2 2H4a2 2 0 01-2-2v-1\"></path><path d=\"m7 16 3-3-3-3\"></path>",
+        svg = "<path d=\"M2 13h8\"></path><path d=\"M2 9V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-1\"></path><path d=\"m7 16 3-3-3-3\"></path>",
         categories = "files",
         tags = "directory,import,export",
         contributors = "karsa-mistmere,jguddas"
@@ -6960,7 +6992,7 @@ pub enum LucideGlyph {
     FolderInput,
     #[cfg(any(feature = "files", feature = "charts", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z\"></path><path d=\"M8 10v4\"></path><path d=\"M12 10v2\"></path><path d=\"M16 10v6\"></path>",
+        svg = "<path d=\"M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2\"></path><path d=\"M8 10v4\"></path><path d=\"M12 10v2\"></path><path d=\"M16 10v6\"></path>",
         categories = "files,charts,development",
         tags = "directory,projects,manage,overview,board,tickets,issues,roadmap,plan,intentions,productivity,work,agile,code,coding,project,root",
         contributors = "danielbayley"
@@ -6992,7 +7024,7 @@ pub enum LucideGlyph {
     FolderMinus,
     #[cfg(any(feature = "files", feature = "connectivity", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"M12 14v4\"></path><path d=\"M17 4a2 2 0 012 2v6a2 2 0 01-2 2H7a2 2 0 01-2-2V4a2 2 0 012-2h2.5a1.5 1.5 0 011.2.6l.6.8a1.5 1.5 0 001.2.6z\"></path><path d=\"M21 20h-7\"></path><path d=\"M3 20h7\"></path><circle cx=\"12\" cy=\"20\" r=\"2\"></circle>",
+        svg = "<path d=\"M12 14v4\"></path><path d=\"M17 4a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h2.5a1.5 1.5 0 0 1 1.2.6l.6.8a1.5 1.5 0 0 0 1.2.6z\"></path><path d=\"M21 20h-7\"></path><path d=\"M3 20h7\"></path><circle cx=\"12\" cy=\"20\" r=\"2\"></circle>",
         categories = "files,connectivity,development",
         tags = "directory,network,ftp,sftp,file transfer,file transfer protocol,shared folder,file sharing,network drive,network storage,remote,server,nas,smb,nfs",
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere"
@@ -7016,7 +7048,7 @@ pub enum LucideGlyph {
     FolderOpen,
     #[cfg(feature = "files")]
     #[strum(props(
-        svg = "<path d=\"M2 13h8\"></path><path d=\"M2 7.37V5a2 2 0 012-2h3.9a2 2 0 011.69.9l.81 1.2a2 2 0 001.67.9H20a2 2 0 012 2v10a2 2 0 01-2 2H4a2 2 0 01-1.79-1\"></path><path d=\"m5 10-3 3 3 3\"></path>",
+        svg = "<path d=\"M2 13h8\"></path><path d=\"M2 7.37V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-1.79-1\"></path><path d=\"m5 10-3 3 3 3\"></path>",
         categories = "files",
         tags = "directory,import,export",
         contributors = "karsa-mistmere,jguddas"
@@ -7032,7 +7064,7 @@ pub enum LucideGlyph {
     FolderPen,
     #[cfg(feature = "files")]
     #[strum(props(
-        svg = "<path d=\"M16 17h6\"></path><path d=\"M19 14v6\"></path><path d=\"M22 11.35V8a2 2 0 00-2-2h-7.9a2 2 0 01-1.69-.9L9.6 3.9A2 2 0 007.93 3H4a2 2 0 00-2 2v13a2 2 0 002 2h9.35\"></path>",
+        svg = "<path d=\"M16 17h6\"></path><path d=\"M19 14v6\"></path><path d=\"M22 11.35V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h9.35\"></path>",
         categories = "files",
         tags = "directory,plus,add,new,create,+,increase,increment,extra,insert,addition,added",
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere,nicolasakf,jguddas"
@@ -7048,7 +7080,7 @@ pub enum LucideGlyph {
     FolderPlus,
     #[cfg(any(feature = "files", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z\"></path><circle cx=\"12\" cy=\"13\" r=\"2\"></circle><path d=\"M12 15v5\"></path>",
+        svg = "<path d=\"M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2\"></path><circle cx=\"12\" cy=\"13\" r=\"2\"></circle><path d=\"M12 15v5\"></path>",
         categories = "files,development",
         tags = "directory,root,project,git,repo",
         contributors = "danielbayley"
@@ -7104,7 +7136,7 @@ pub enum LucideGlyph {
     FolderUp,
     #[cfg(any(feature = "files", feature = "account"))]
     #[strum(props(
-        svg = "<path d=\"M10.25 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2V9.25\"></path><path d=\"M22 22a4 4 0 0 0-8 0\"></path><circle cx=\"18\" cy=\"15\" r=\"3\"></circle>",
+        svg = "<path d=\"M10.25 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v1.25\"></path><path d=\"M22 22a4 4 0 0 0-8 0\"></path><circle cx=\"18\" cy=\"15\" r=\"3\"></circle>",
         categories = "files,account",
         tags = "directory,user,people,identity,individual,personal,person,account,contact,profile,member,client,participant,guest,customer,username,document,home folder,shared,access,owner",
         contributors = "rrod497,colebemis,csandman,ericfennis,karsa-mistmere,danielbayley,jguddas"
@@ -7112,7 +7144,7 @@ pub enum LucideGlyph {
     FolderUser,
     #[cfg(any(feature = "files", feature = "account", feature = "people"))]
     #[strum(props(
-        svg = "<path d=\"M5.25 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2V9.25\"></path><circle cx=\"13\" cy=\"15\" r=\"3\"></circle><path d=\"M17 22a4 4 0 0 0-8 0\"></path><path d=\"M22 22A4 4 0 0 0 20.24 18.68 1 1 0 0 1 20.1 17.14 3 3 0 0 0 19.5 12.40\"></path>",
+        svg = "<path d=\"M5.25 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v1.25\"></path><circle cx=\"13\" cy=\"15\" r=\"3\"></circle><path d=\"M17 22a4 4 0 0 0-8 0\"></path><path d=\"M22 22a4 4 0 0 0-1.76-3.31 1 1 0 0 1-.14-1.54 3 3 0 0 0-.6-4.74\"></path>",
         categories = "files,account,people",
         tags = "directory,user,people,identity,individual,personal,person,account,contact,profile,member,client,participant,guest,customer,username,shared,document,group,team,permission,access,collaboration,organization",
         contributors = "rrod497,colebemis,csandman,ericfennis,karsa-mistmere,danielbayley,jguddas"
@@ -7144,7 +7176,7 @@ pub enum LucideGlyph {
     Folders,
     #[cfg(any(feature = "sports", feature = "gaming"))]
     #[strum(props(
-        svg = "<path d=\"M11 13a3 3 0 013-3h6.57c.632 0 1.10-.582.90-1.18A10 10 0 104.79 18.93 3.63 3.63 0 0011 16.36z\"></path><path d=\"M11 14h9a2 2 0 012 2v4a2 2 0 01-2 2 5 5 0 01-5-5v-3\"></path><path d=\"M22 18H10.7\"></path><path d=\"M7 14h.01\"></path>",
+        svg = "<path d=\"M11 13a3 3 0 0 1 3-3h6.57c.632 0 1.10-.582.90-1.18A10 10 0 1 0 4.79 18.93 3.63 3.63 0 0 0 11 16.36z\"></path><path d=\"M11 14h9a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2 5 5 0 0 1-5-5v-3\"></path><path d=\"M22 18H10.7\"></path><path d=\"M7 14h.01\"></path>",
         categories = "sports,gaming",
         tags = "american,gridiron,team,protective equipment,protection,padding,headgear,safety,concussion,nfl",
         contributors = "danielbayley,karsa-mistmere"
@@ -7160,7 +7192,7 @@ pub enum LucideGlyph {
     Football,
     #[cfg(feature = "navigation")]
     #[strum(props(
-        svg = "<path d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z\"></path><path d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z\"></path><path d=\"M16 17h4\"></path><path d=\"M4 13h4\"></path>",
+        svg = "<path d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0\"></path><path d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0\"></path><path d=\"M16 17h4\"></path><path d=\"M4 13h4\"></path>",
         categories = "navigation",
         tags = "steps,walking,foot,feet,trail,shoe",
         contributors = "karsa-mistmere"
@@ -7240,7 +7272,7 @@ pub enum LucideGlyph {
     Funnel,
     #[cfg(feature = "science")]
     #[strum(props(
-        svg = "<path d=\"M16.00 15.10a5.04 6.52 28.25 00-8.00-6.21 5.04 6.52 28.25 008.00 6.21A11.88 7.28-60.76 014.02 7.00\"></path><path d=\"M17 21h.01\"></path><path d=\"M7 3h.01\"></path><path d=\"M7.99 8.89a11.88 7.28-60.75 0111.97 8.10\"></path><circle cx=\"12\" cy=\"12\" fill=\"currentColor\" r=\"1\"></circle>",
+        svg = "<path d=\"M16.00 15.10a5.04 6.52 28.25 0 0-8.00-6.21 5.04 6.52 28.25 0 0 8.00 6.21A11.88 7.28-60.76 0 1 4.02 7.00\"></path><path d=\"M17 21h.01\"></path><path d=\"M7 3h.01\"></path><path d=\"M7.99 8.89a11.88 7.28-60.75 0 1 11.97 8.10\"></path><circle cx=\"12\" cy=\"12\" fill=\"currentColor\" r=\"1\"></circle>",
         categories = "science",
         tags = "astronomy,space,stars,cosmos,universe,spiral,milky way,nebula,cosmology,interstellar,celestial,constellation,stargazing,spaceflight",
         contributors = "karsa-mistmere"
@@ -7298,7 +7330,7 @@ pub enum LucideGlyph {
     GalleryVertical,
     #[cfg(any(feature = "gaming", feature = "devices"))]
     #[strum(props(
-        svg = "<line x1=\"6\" x2=\"10\" y1=\"11\" y2=\"11\"></line><line x1=\"8\" x2=\"8\" y1=\"9\" y2=\"13\"></line><line x1=\"15\" x2=\"15.01\" y1=\"12\" y2=\"12\"></line><line x1=\"18\" x2=\"18.01\" y1=\"10\" y2=\"10\"></line><path d=\"M17.32 5H6.68a4 4 0 0 0-3.97 3.59c-.006.05-.01.10-.017.15C2.60 9.41 2 14.45 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.41-1.41A2 2 0 0 1 9.82 16h4.34a2 2 0 0 1 1.41.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.54-.604-6.58-.685-7.25-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z\"></path>",
+        svg = "<line x1=\"6\" x2=\"10\" y1=\"11\" y2=\"11\"></line><line x1=\"8\" x2=\"8\" y1=\"9\" y2=\"13\"></line><line x1=\"15\" x2=\"15.01\" y1=\"12\" y2=\"12\"></line><line x1=\"18\" x2=\"18.01\" y1=\"10\" y2=\"10\"></line><path d=\"M17.32 5H6.68a4 4 0 0 0-3.97 3.59l-.017.15C2.60 9.41 2 14.45 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.41-1.41A2 2 0 0 1 9.82 16h4.34a2 2 0 0 1 1.41.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.54-.604-6.58-.685-7.25q-.01-.075-.017-.151A4 4 0 0 0 17.32 5\"></path>",
         categories = "gaming,devices",
         tags = "console",
         contributors = "ericfennis,csandman,johnletey"
@@ -7362,7 +7394,7 @@ pub enum LucideGlyph {
     Gem,
     #[cfg(feature = "finance")]
     #[strum(props(
-        svg = "<path d=\"M10 10V3\"></path><path d=\"M14 10V3\"></path><path d=\"M19 13a7 7 0 10-7 7\"></path><path d=\"M5 20h14\"></path>",
+        svg = "<path d=\"M10 10V3\"></path><path d=\"M14 10V3\"></path><path d=\"M19 13a7 7 0 1 0-7 7\"></path><path d=\"M5 20h14\"></path>",
         categories = "finance",
         tags = "currency,money,cash,banknote,funds,finance,payment,balance,transaction,bill,invoice,receipt,fee,subscription,price,cost,amount,revenue,income,expense,banking,exchange,financial,economy,pricing,prices,monetization",
         contributors = "kivicode"
@@ -7370,7 +7402,7 @@ pub enum LucideGlyph {
     GeorgianLari,
     #[cfg(any(feature = "medical", feature = "science"))]
     #[strum(props(
-        svg = "<path d=\"m11 2 .925 1.84\"></path><path d=\"M13 15h.01\"></path><path d=\"M13.42 7.76a2 2 0 112.80 2.80\"></path><path d=\"m16 21-1-2.47\"></path><path d=\"M16.98 16.98A12 12 0 019 20a5 5 0 01-2.75-9.17 8.8 8.8 0 002.30-2.28\"></path><path d=\"m19 2-1 1.80\"></path><path d=\"m2 19 2.74-1.37\"></path><path d=\"m2 2 20 20\"></path><path d=\"m22 16-2.47-2.13a12 12 0 001.37-3.78 6 6 0 00-10.31-5.15\"></path><path d=\"m22 5-1.80 1\"></path><path d=\"m3 10 2 2\"></path><path d=\"M9 16h.01\"></path><path d=\"M9 20v2\"></path>",
+        svg = "<path d=\"m11 2 .925 1.84\"></path><path d=\"M13 15h.01\"></path><path d=\"M13.42 7.76a2 2 0 1 1 2.80 2.80\"></path><path d=\"m16 21-1-2.47\"></path><path d=\"M16.98 16.98A12 12 0 0 1 9 20a5 5 0 0 1-2.75-9.17 8.8 8.8 0 0 0 2.30-2.28\"></path><path d=\"m19 2-1 1.80\"></path><path d=\"m2 19 2.74-1.37\"></path><path d=\"m2 2 20 20\"></path><path d=\"m22 16-2.47-2.13a12 12 0 0 0 1.37-3.78 6 6 0 0 0-10.31-5.15\"></path><path d=\"m22 5-1.80 1\"></path><path d=\"m3 10 2 2\"></path><path d=\"M9 16h.01\"></path><path d=\"M9 20v2\"></path>",
         categories = "medical,science",
         tags = "virus,microbe,bacterium,bacteria,germ,organism,cilia,pathogen,infection,disease,contagion,contamination,microbiology,health,medicine,biology,science,microorganism,pandemic,epidemic,outbreak,amoeba,flu,security,single cell,unicellular,vaccine,immunity,quarantine,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line",
         contributors = "rrod497,karsa-mistmere"
@@ -7378,7 +7410,7 @@ pub enum LucideGlyph {
     GermOff,
     #[cfg(any(feature = "medical", feature = "science"))]
     #[strum(props(
-        svg = "<path d=\"m11 2 .925 1.84\"></path><path d=\"M13 15h.01\"></path><path d=\"m16 21-1-2.47\"></path><path d=\"m19 2-1 1.80\"></path><path d=\"m2 19 2.74-1.37\"></path><path d=\"m22 16-2.47-2.13\"></path><path d=\"m22 5-1.80 1\"></path><path d=\"m3 10 2 2\"></path><path d=\"M9 16h.01\"></path><path d=\"M9 20v2\"></path><path d=\"M9.33 7.03c-.51 1.47-1.78 2.93-3.09 3.79A5 5 0 009 20a12.1 12.1 0 0011.90-9.91A6 6 0 009.33 7.03\"></path><circle cx=\"15\" cy=\"9\" r=\"2\"></circle>",
+        svg = "<path d=\"m11 2 .925 1.84\"></path><path d=\"M13 15h.01\"></path><path d=\"m16 21-1-2.47\"></path><path d=\"m19 2-1 1.80\"></path><path d=\"m2 19 2.74-1.37\"></path><path d=\"m22 16-2.47-2.13\"></path><path d=\"m22 5-1.80 1\"></path><path d=\"m3 10 2 2\"></path><path d=\"M9 16h.01\"></path><path d=\"M9 20v2\"></path><path d=\"M9.33 7.03c-.51 1.47-1.78 2.93-3.09 3.79A5 5 0 0 0 9 20a12.1 12.1 0 0 0 11.90-9.91A6 6 0 0 0 9.33 7.03\"></path><circle cx=\"15\" cy=\"9\" r=\"2\"></circle>",
         categories = "medical,science",
         tags = "virus,microbe,bacterium,bacteria,germ,organism,cilia,pathogen,infection,disease,contagion,contamination,microbiology,health,medicine,biology,science,microorganism,pandemic,epidemic,outbreak,amoeba,flu,security,single cell,unicellular,vaccine,immunity,quarantine",
         contributors = "rrod497,karsa-mistmere"
@@ -7386,7 +7418,7 @@ pub enum LucideGlyph {
     Germ,
     #[cfg(feature = "gaming")]
     #[strum(props(
-        svg = "<path d=\"M15 10v1\"></path><path d=\"M7.52 20.47a1.6 1.6 0 012.27 0l1.05 1.05a1.6 1.6 0 002.27 0l1.05-1.05a1.6 1.6 0 012.27 0l1.11 1.11a1.4 1.4 0 002.41-1V10a8 8 0 00-16 0v10.58a1.4 1.4 0 002.41 1z\"></path><path d=\"M9 10v1\"></path>",
+        svg = "<path d=\"M15 10v1\"></path><path d=\"M7.52 20.47a1.6 1.6 0 0 1 2.27 0l1.05 1.05a1.6 1.6 0 0 0 2.27 0l1.05-1.05a1.6 1.6 0 0 1 2.27 0l1.11 1.11a1.4 1.4 0 0 0 2.41-1V10a8 8 0 0 0-16 0v10.58a1.4 1.4 0 0 0 2.41 1z\"></path><path d=\"M9 10v1\"></path>",
         categories = "gaming",
         tags = "spirit,haunt,specter,apparition,wraith,shade,phantom,entity,shadow,silhouette,pac-man,spooky,halloween,haunted,invisible,hidden,empty,dead,obsolete,outdated,arcade,classic,retro,costume,sheet",
         contributors = "mittalyashu,ericfennis,jguddas"
@@ -7410,7 +7442,7 @@ pub enum LucideGlyph {
     GitBranchMinus,
     #[cfg(feature = "development")]
     #[strum(props(
-        svg = "<path d=\"M6 3v12\"></path><path d=\"M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6z\"></path><path d=\"M6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6z\"></path><path d=\"M15 6a9 9 0 0 0-9 9\"></path><path d=\"M18 15v6\"></path><path d=\"M21 18h-6\"></path>",
+        svg = "<path d=\"M6 3v12\"></path><path d=\"M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6\"></path><path d=\"M6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6\"></path><path d=\"M15 6a9 9 0 0 0-9 9\"></path><path d=\"M18 15v6\"></path><path d=\"M21 18h-6\"></path>",
         categories = "development",
         tags = "code,version control,vcs,repository,plus,add,new,create,+,increase,increment,extra,insert,addition,added",
         contributors = "mittalyashu,ericfennis"
@@ -7554,7 +7586,7 @@ pub enum LucideGlyph {
     Glasses,
     #[cfg(any(feature = "navigation", feature = "connectivity", feature = "security"))]
     #[strum(props(
-        svg = "<path d=\"M12 22a14.48 14.48 0 01-4.00-10C7.99 9.13 9 5.25 11 2.05A10 10 0 0012 22\"></path><path d=\"m15.17 3.17 5.65 5.65\"></path><path d=\"M15.86 14a14.5 14.5 0 01-3.85 8 10 10 0 009.94-9\"></path><path d=\"M2 12h10.5\"></path><circle cx=\"18\" cy=\"6\" r=\"4\"></circle>",
+        svg = "<path d=\"M12 22a14.48 14.48 0 0 1-4.00-10C7.99 9.13 9 5.25 11 2.05A10 10 0 0 0 12 22\"></path><path d=\"m15.17 3.17 5.65 5.65\"></path><path d=\"M15.86 14a14.5 14.5 0 0 1-3.85 8 10 10 0 0 0 9.94-9\"></path><path d=\"M2 12h10.5\"></path><circle cx=\"18\" cy=\"6\" r=\"4\"></circle>",
         categories = "navigation,connectivity,security",
         tags = "world,browser,language,translate,location,country,coverage,publish,connection,global,earth,globe,internet,planet,network,www,http,https,website,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,web,banned,geo blocking,offline,parental controls,content filter,region lock,public access,access control,domain blocking,region restriction",
         contributors = "colebemis,csandman,ericfennis,PrimeTestLab"
@@ -7582,7 +7614,7 @@ pub enum LucideGlyph {
         feature = "development"
     ))]
     #[strum(props(
-        svg = "<path d=\"M15.5 10 13 7.5 15.5 5\"></path><path d=\"M15.86 14A14.5 14.5 0 0112 22a14.48 14.48 0 010-20 10 10 0 109.88 11.5\"></path><path d=\"M19.5 5 22 7.5 19.5 10\"></path><path d=\"M2 12h8.5\"></path>",
+        svg = "<path d=\"M15.5 10 13 7.5 15.5 5\"></path><path d=\"M15.86 14A14.5 14.5 0 0 1 12 22a14.48 14.48 0 0 1 0-20 10 10 0 1 0 9.88 11.5\"></path><path d=\"M19.5 5 22 7.5 19.5 10\"></path><path d=\"M2 12h8.5\"></path>",
         categories = "navigation,connectivity,development",
         tags = "world,browser,language,translate,location,country,coverage,publish,connection,global,earth,globe,internet,planet,network,www,http,https,website,coding,programming,development,developer,dev,digital,access,link",
         contributors = "colebemis,csandman,ericfennis,AleksejDix"
@@ -7606,7 +7638,7 @@ pub enum LucideGlyph {
     GlobeOff,
     #[cfg(any(feature = "navigation", feature = "connectivity"))]
     #[strum(props(
-        svg = "<path d=\"M15.92 10.56A14.5 14.5 0 0112 22a1 1 0 010-20 15 15 0 01.68.76\"></path><path d=\"M19 2v6\"></path><path d=\"M21.92 10.73A10 10 0 0112 22a14.5 14.5 0 010-20 10 10 0 011.26.08\"></path><path d=\"M22 12H2\"></path><path d=\"M22 5h-6\"></path>",
+        svg = "<path d=\"M15.92 10.56A14.5 14.5 0 0 1 12 22a1 1 0 0 1 0-20 15 15 0 0 1 .68.76\"></path><path d=\"M19 2v6\"></path><path d=\"M21.92 10.73A10 10 0 0 1 12 22a14.5 14.5 0 0 1 0-20 10 10 0 0 1 1.26.08\"></path><path d=\"M22 12H2\"></path><path d=\"M22 5h-6\"></path>",
         categories = "navigation,connectivity",
         tags = "world,browser,language,translate,location,country,coverage,publish,connection,global,earth,globe,internet,planet,network,www,http,https,website,plus,add,new,create,+,increase,increment,extra,insert,addition,added",
         contributors = "colebemis,csandman,ericfennis,Turboman3000"
@@ -7742,7 +7774,7 @@ pub enum LucideGlyph {
     Grid3X2,
     #[cfg(any(feature = "text", feature = "layout", feature = "design"))]
     #[strum(props(
-        svg = "<path d=\"M15 9.34V3\"></path><path d=\"m2 2 20 20\"></path><path d=\"M20.41 20.41A2 2 0 0119 21H5a2 2 0 01-2-2V5a2 2 0 01.58-1.41\"></path><path d=\"M20.65 15H21\"></path><path d=\"M21 9h-6.34\"></path><path d=\"M3 15h12v6\"></path><path d=\"M3 9h6v12\"></path><path d=\"M8.65 3H19a2 2 0 012 2v10.34\"></path><path d=\"M9 3v.344\"></path>",
+        svg = "<path d=\"M15 9.34V3\"></path><path d=\"m2 2 20 20\"></path><path d=\"M20.41 20.41A2 2 0 0 1 19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 .586-1.41\"></path><path d=\"M20.65 15H21\"></path><path d=\"M21 9h-6.34\"></path><path d=\"M3 15h12v6\"></path><path d=\"M3 9h6v12\"></path><path d=\"M8.65 3H19a2 2 0 0 1 2 2v10.34\"></path><path d=\"M9 3v.344\"></path>",
         categories = "text,layout,design",
         tags = "table,rows,columns,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,guides,snap,canvas,spreadsheet,cells,data table,diagram,overlay",
         contributors = "colebemis,zenoamaro,ericfennis,csandman,mittalyashu,gridalchemy"
@@ -7756,6 +7788,37 @@ pub enum LucideGlyph {
         contributors = "colebemis,zenoamaro,ericfennis,csandman,mittalyashu"
     ))]
     Grid3X3,
+    #[cfg(any(feature = "layout", feature = "design", feature = "text"))]
+    #[strum(props(
+        svg = "<path d=\"M3 9h18\"></path><path d=\"M3 15h18\"></path>",
+        categories = "layout,design,text",
+        tags = "lines,list,queue,preview,paragraphs,parallel,series,split,vertical,horizontal,half,center,middle,even,drawers,table,rows,borders,dividers,separators,spreadsheet,stripes,ruled",
+        contributors = "danielbayley,anindosarker"
+    ))]
+    GridLinesHorizontal,
+    #[cfg(any(feature = "layout", feature = "design", feature = "text"))]
+    #[strum(props(
+        svg = "<path d=\"M9 3v18\"></path><path d=\"M15 3v18\"></path>",
+        categories = "layout,design,text",
+        tags = "lines,list,queue,preview,parallel,series,split,vertical,horizontal,thirds,triple,center,middle,alignment,even,sidebars,drawers,gutters,fold,reflow,typography,pagination,pages,table,columns,borders,dividers,separators,spreadsheet",
+        contributors = "danielbayley,anindosarker"
+    ))]
+    GridLinesVertical,
+    #[cfg(any(
+        feature = "layout",
+        feature = "design",
+        feature = "text",
+        feature = "tools",
+        feature = "math",
+        feature = "gaming"
+    ))]
+    #[strum(props(
+        svg = "<path d=\"M3 9h18\"></path><path d=\"M3 15h18\"></path><path d=\"M9 3v18\"></path><path d=\"M15 3v18\"></path>",
+        categories = "layout,design,text,tools,math,gaming",
+        tags = "table,rows,columns,cells,borders,dividers,separators,spreadsheet,borderless,frameless,guides,number,pound,tic-tac-toe,noughts and crosses",
+        contributors = "colebemis,zenoamaro,ericfennis,csandman,mittalyashu,anindosarker,danielbayley"
+    ))]
+    GridLines,
     #[cfg(feature = "layout")]
     #[strum(props(
         svg = "<circle cx=\"12\" cy=\"9\" r=\"1\"></circle><circle cx=\"19\" cy=\"9\" r=\"1\"></circle><circle cx=\"5\" cy=\"9\" r=\"1\"></circle><circle cx=\"12\" cy=\"15\" r=\"1\"></circle><circle cx=\"19\" cy=\"15\" r=\"1\"></circle><circle cx=\"5\" cy=\"15\" r=\"1\"></circle>",
@@ -7782,7 +7845,7 @@ pub enum LucideGlyph {
     Grip,
     #[cfg(any(feature = "food_beverage", feature = "shopping"))]
     #[strum(props(
-        svg = "<path d=\"M10 15h4\"></path><path d=\"M19.42 11.09a2.5 2.5 0 00.47-2.30 2 2 0 00.42-3.28 2 2 0 00-2.14-3.32 2 2 0 00-.676.50 2 2 0 00-3.28.424 2.5 2.5 0 00-3.18 2.06A3 3 0 0012 11l4-4\"></path><path d=\"M4 12.00A1 1 0 014.99 11H19a1 1 0 011 1v7a2 2 0 01-2 2H6a2 2 0 01-2-2z\"></path><path d=\"M7 11a4 4 0 01-4-4V5a1 1 0 011-1h2a4 4 0 013.58 2.22\"></path>",
+        svg = "<path d=\"M10 15h4\"></path><path d=\"M19.42 11.09a2.5 2.5 0 0 0 .471-2.30 2 2 0 0 0 .424-3.28 2 2 0 0 0-2.14-3.32 2 2 0 0 0-.676.50 2 2 0 0 0-3.28.424 2.5 2.5 0 0 0-3.18 2.06A3 3 0 0 0 12 11l4-4\"></path><path d=\"M4 12.00A1 1 0 0 1 4.99 11H19a1 1 0 0 1 1 1v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z\"></path><path d=\"M7 11a4 4 0 0 1-4-4V5a1 1 0 0 1 1-1h2a4 4 0 0 1 3.58 2.22\"></path>",
         categories = "food-beverage,shopping",
         tags = "food,vegetables,health,grocery,market,farmer,produce,pantry,paper bag,shop,supermarket,retail,delivery,larder,provisions,takeout",
         contributors = "kemie,rrod497"
@@ -7798,7 +7861,7 @@ pub enum LucideGlyph {
     Group,
     #[cfg(feature = "multimedia")]
     #[strum(props(
-        svg = "<path d=\"m12.17 11.82 4.24-4.24\"></path><path d=\"M16.41 7.58A2 2 0 0017 6.17V5a2 2 0 011.17-1.82L20.59 2.09a1 1 0 011.32 1.32l-1.08 2.41A2 2 0 0119 7h-1a2 2 0 00-1.58.586\"></path><path d=\"m6 16 2 2\"></path><path d=\"M8.23 9.85a3 3 0 011.28-1.45 1 1 0 011.49.815 4 4 0 003.78 3.78 1 1 0 01.81 1.49 3 3 0 01-1.45 1.28l-.92.38A2 2 0 0012 18a4 4 0 01-4 4 6 6 0 01-6-6 4 4 0 014-4 2 2 0 001.85-1.23z\"></path>",
+        svg = "<path d=\"m12.17 11.82 4.24-4.24\"></path><path d=\"M16.41 7.58A2 2 0 0 0 17 6.17V5a2 2 0 0 1 1.17-1.82L20.59 2.09a1 1 0 0 1 1.32 1.32l-1.08 2.41A2 2 0 0 1 19 7h-1a2 2 0 0 0-1.58.586\"></path><path d=\"m6 16 2 2\"></path><path d=\"M8.23 9.85a3 3 0 0 1 1.28-1.45 1 1 0 0 1 1.49.815 4 4 0 0 0 3.78 3.78 1 1 0 0 1 .815 1.49 3 3 0 0 1-1.45 1.28l-.92.38A2 2 0 0 0 12 18a4 4 0 0 1-4 4 6 6 0 0 1-6-6 4 4 0 0 1 4-4 2 2 0 0 0 1.85-1.23z\"></path>",
         categories = "multimedia",
         tags = "acoustic,instrument,strings,riff,rock,band,country,concert,performance,play,lead,loud,music,audio,sound,noise",
         contributors = "danielbayley,jguddas,rrod497"
@@ -7830,7 +7893,7 @@ pub enum LucideGlyph {
     Ham,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M12 16H4a2 2 0 1 1 0-4h16a2 2 0 1 1 0 4h-4.25\"></path><path d=\"M5 12a2 2 0 0 1-2-2 9 7 0 0 1 18 0 2 2 0 0 1-2 2\"></path><path d=\"M5 16a2 2 0 0 0-2 2 3 3 0 0 0 3 3h12a3 3 0 0 0 3-3 2 2 0 0 0-2-2q0 0 0 0\"></path><path d=\"m6.67 12 6.13 4.6a2 2 0 0 0 2.8-.4l3.15-4.2\"></path>",
+        svg = "<path d=\"M12 16H4a2 2 0 1 1 0-4h16a2 2 0 1 1 0 4h-4.25\"></path><path d=\"M5 12a2 2 0 0 1-2-2 9 7 0 0 1 18 0 2 2 0 0 1-2 2\"></path><path d=\"M5 16a2 2 0 0 0-2 2 3 3 0 0 0 3 3h12a3 3 0 0 0 3-3 2 2 0 0 0-2-2\"></path><path d=\"m6.67 12 6.13 4.6a2 2 0 0 0 2.8-.4l3.15-4.2\"></path>",
         categories = "food-beverage",
         tags = "burger,cheeseburger,meat,beef,patty,bun,fast food,junk food,takeaway,takeout,snack,dish,restaurant,lunch,meal,savory,savoury,cookery,cooking,grilled,barbecue,barbeque,bbq,lettuce,tomato,relish,pickles,onions,ketchup,mustard,mayonnaise",
         contributors = "danielbayley,kemie,karsa-mistmere,jguddas,jamiemlaw"
@@ -7854,7 +7917,7 @@ pub enum LucideGlyph {
     HandCoins,
     #[cfg(any(feature = "social", feature = "emoji", feature = "sports"))]
     #[strum(props(
-        svg = "<path d=\"M12.03 17.01a3 3 0 0 0-3-3l-.311-.002a.72.72 0 0 1-.505-1.22l1.19-1.19A2 2 0 0 1 10.82 11H12a2 2 0 0 0 0-4H9.24a3 3 0 0 0-2.12.879l-2.70 2.70A4.83 4.83 0 0 0 3 14a8 8 0 0 0 8 8h2a8 8 0 0 0 8-8V7a2 2 0 1 0-4 0v2a2 2 0 1 0 4 0\"></path><path d=\"M13.88 9.66A2 2 0 0 0 17 8V5A2 2 0 1 0 13 5\"></path><path d=\"M9 5A2 2 0 1 0 5 5V10\"></path><path d=\"M9 7V4A2 2 0 1 1 13 4V7.26\"></path>",
+        svg = "<path d=\"M12.03 17.01a3 3 0 0 0-3-3l-.311-.002a.72.72 0 0 1-.505-1.22l1.19-1.19A2 2 0 0 1 10.82 11H12a2 2 0 0 0 0-4H9.24a3 3 0 0 0-2.12.879l-2.70 2.70A4.83 4.83 0 0 0 3 14a8 8 0 0 0 8 8h2a8 8 0 0 0 8-8V7a2 2 0 1 0-4 0v2a2 2 0 1 0 4 0\"></path><path d=\"M13.88 9.66A2 2 0 0 0 17 8V5a2 2 0 1 0-4 0\"></path><path d=\"M9 5a2 2 0 1 0-4 0v5\"></path><path d=\"M9 7V4a2 2 0 1 1 4 0v3.26\"></path>",
         categories = "social,emoji,sports",
         tags = "clench,strength,power,unity,solidarity,rebellion,victory,triumph,support,fight,combat,brawl",
         contributors = "karsa-mistmere,ericfennis,jguddas"
@@ -7862,7 +7925,7 @@ pub enum LucideGlyph {
     HandFist,
     #[cfg(any(feature = "cursors", feature = "design", feature = "layout"))]
     #[strum(props(
-        svg = "<path d=\"M18 11.5V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1.4\"></path><path d=\"M14 10V8a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2\"></path><path d=\"M10 9.9V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v5\"></path><path d=\"M6 14a2 2 0 0 0-2-2a2 2 0 0 0-2 2\"></path><path d=\"M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-4a8 8 0 0 1-8-8 2 2 0 1 1 4 0\"></path>",
+        svg = "<path d=\"M18 11.5V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v1.4\"></path><path d=\"M14 10V8a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2\"></path><path d=\"M10 9.9V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v5\"></path><path d=\"M6 14a2 2 0 0 0-2-2 2 2 0 0 0-2 2\"></path><path d=\"M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-4a8 8 0 0 1-8-8 2 2 0 1 1 4 0\"></path>",
         categories = "cursors,design,layout",
         tags = "hand",
         contributors = "ericfennis"
@@ -7886,7 +7949,7 @@ pub enum LucideGlyph {
     HandHelping,
     #[cfg(any(feature = "emoji", feature = "multimedia"))]
     #[strum(props(
-        svg = "<path d=\"M18 12.5V10a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1.4\"></path><path d=\"M14 11V9a2 2 0 1 0-4 0v2\"></path><path d=\"M10 10.5V5a2 2 0 1 0-4 0v9\"></path><path d=\"m7 15-1.76-1.76a2 2 0 0 0-2.83 2.82l3.6 3.6C7.5 21.14 9.2 22 12 22h2a8 8 0 0 0 8-8V7a2 2 0 1 0-4 0v5\"></path>",
+        svg = "<path d=\"M18 12.5V10a2 2 0 0 0-2-2 2 2 0 0 0-2 2v1.4\"></path><path d=\"M14 11V9a2 2 0 1 0-4 0v2\"></path><path d=\"M10 10.5V5a2 2 0 1 0-4 0v9\"></path><path d=\"m7 15-1.76-1.76a2 2 0 0 0-2.83 2.82l3.6 3.6C7.5 21.14 9.2 22 12 22h2a8 8 0 0 0 8-8V7a2 2 0 1 0-4 0v5\"></path>",
         categories = "emoji,multimedia",
         tags = "rock",
         contributors = "mittalyashu,ericfennis"
@@ -7910,7 +7973,7 @@ pub enum LucideGlyph {
     HandTruck,
     #[cfg(any(feature = "cursors", feature = "accessibility"))]
     #[strum(props(
-        svg = "<path d=\"M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2\"></path><path d=\"M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2\"></path><path d=\"M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8\"></path><path d=\"M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15\"></path>",
+        svg = "<path d=\"M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2\"></path><path d=\"M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2\"></path><path d=\"M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8\"></path><path d=\"M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15\"></path>",
         categories = "cursors,accessibility",
         tags = "wave,move,mouse,grab,welcome,hello,hi,greeting,goodbye,bye",
         contributors = "ericfennis"
@@ -7932,6 +7995,14 @@ pub enum LucideGlyph {
         contributors = "ocavue"
     ))]
     HandleBottomRight,
+    #[cfg(any(feature = "social", feature = "emoji"))]
+    #[strum(props(
+        svg = "<path d=\"M12 14V4a2 2 0 0 0-4 0v3c0 1.5-1 3-1 4v1c0 1-.667 1.66-1 2l-3.5 3.5\"></path><path d=\"M12 4a2 2 0 0 1 4 0v3c0 1.5 1 3 1 4v1c0 1 .667 1.66 1 2l3.5 3.5\"></path><path d=\"m17.5 21.5-4.32-4.32A4 4 0 0 1 12 14.34a4 4 0 0 1-1.17 2.82L6.5 21.5\"></path><path d=\"m2 17 5 5\"></path><path d=\"m22 17-5 5\"></path>",
+        categories = "social,emoji",
+        tags = "prayer,namaste,anjali mudra,blessing,worship,spiritual,religious,please,thanks,thank you,gratitude,greeting,respect,begging,faith,meditation,mindfulness",
+        contributors = "jamiemlaw,karsa-mistmere,ericfennis"
+    ))]
+    HandsFolded,
     #[cfg(any(feature = "social", feature = "finance"))]
     #[strum(props(
         svg = "<path d=\"m11 17 2 2a1 1 0 1 0 3-3\"></path><path d=\"m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4\"></path><path d=\"m21 3 1 11h-2\"></path><path d=\"M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3\"></path><path d=\"M3 4h8\"></path>",
@@ -8006,7 +8077,7 @@ pub enum LucideGlyph {
     Hd,
     #[cfg(any(feature = "devices", feature = "multimedia", feature = "connectivity"))]
     #[strum(props(
-        svg = "<path d=\"M22 9a1 1 0 00-1-1H3a1 1 0 00-1 1v4a1 1 0 001 1h.5a2 2 0 011.6.8l.3.4A2 2 0 007 16h10a2 2 0 001.6-.8l.3-.4a2 2 0 011.6-.8h.5a1 1 0 001-1z\"></path><path d=\"M8 12h8\"></path>",
+        svg = "<path d=\"M22 9a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h.5a2 2 0 0 1 1.6.8l.3.4A2 2 0 0 0 7 16h10a2 2 0 0 0 1.6-.8l.3-.4a2 2 0 0 1 1.6-.8h.5a1 1 0 0 0 1-1z\"></path><path d=\"M8 12h8\"></path>",
         categories = "devices,multimedia,connectivity",
         tags = "socket,plug,slot,controller,connector,interface,console,signal,audio,video,visual,av,data,input,output",
         contributors = "danielbayley,karsa-mistmere"
@@ -8083,7 +8154,7 @@ pub enum LucideGlyph {
         feature = "communication"
     ))]
     #[strum(props(
-        svg = "<path d=\"M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z\"></path><path d=\"M21 16v2a4 4 0 0 1-4 4h-5\"></path>",
+        svg = "<path d=\"M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z\"></path><path d=\"M21 16v2a4 4 0 0 1-4 4h-5\"></path>",
         categories = "multimedia,devices,gaming,communication",
         tags = "music,audio,sound,gaming,headphones,headset,call,center,phone,telephone,voip,video,customer service,customer support,helpdesk",
         contributors = "ericfennis"
@@ -8177,7 +8248,7 @@ pub enum LucideGlyph {
     Helicopter,
     #[cfg(any(feature = "shapes", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z\"></path>",
+        svg = "<path d=\"M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16\"></path>",
         categories = "shapes,development",
         tags = "shape,node.js,logo",
         contributors = "colebemis,csandman,ericfennis"
@@ -8198,7 +8269,7 @@ pub enum LucideGlyph {
         feature = "navigation"
     ))]
     #[strum(props(
-        svg = "<path d=\"M13.5 10.5 2 22\"></path><path d=\"M16.35 11.64a1.20 1.20 0 01-1.70 0l-2.29-2.29a1.20 1.20 0 010-1.70l.72-.72a2 2 0 011.02-.546l.599-.12a2 2 0 001.56-1.57l.12-.598a2 2 0 01.54-1.02l.72-.72a1.20 1.20 0 011.70 0l2.29 2.29a1.20 1.20 0 010 1.70l-6.02 6.02a1 1 0 103 3l.201-.201A7.4 7.4 0 0021 9.93V7\"></path><path d=\"m6 21-3-3\"></path>",
+        svg = "<path d=\"M13.5 10.5 2 22\"></path><path d=\"M16.35 11.64a1.20 1.20 0 0 1-1.70 0l-2.29-2.29a1.20 1.20 0 0 1 0-1.70l.72-.72a2 2 0 0 1 1.02-.546l.599-.12a2 2 0 0 0 1.56-1.57l.12-.598a2 2 0 0 1 .546-1.02l.72-.72a1.20 1.20 0 0 1 1.70 0l2.29 2.29a1.20 1.20 0 0 1 0 1.70l-6.02 6.02a1 1 0 1 0 3 3l.201-.201A7.4 7.4 0 0 0 21 9.93V7\"></path><path d=\"m6 21-3-3\"></path>",
         categories = "sports,travel,nature,navigation",
         tags = "hiking,walking,stick,trekking,trail,pole,backpacking,outdoors,mountains",
         contributors = "kamilasw,karsa-mistmere"
@@ -8206,7 +8277,7 @@ pub enum LucideGlyph {
     HikingStick,
     #[cfg(feature = "sports")]
     #[strum(props(
-        svg = "<path d=\"M11 4v4c0 1.1-2.02 2-4.5 2S2 9.1 2 8V4\"></path><path d=\"M18.21 3.10a2 2 0 013.57 1.78l-6.89 13.78A6 6 0 019.52 22H4.5a1 1 0 010-5h5.52a2 2 0 001.78-1.10z\"></path><path d=\"m18.59 11.29-3.57-1.78\"></path><path d=\"m20.79 6.89-3.57-1.78\"></path><path d=\"M7 17v5\"></path><ellipse cx=\"6.5\" cy=\"4\" rx=\"4.5\" ry=\"2\"></ellipse>",
+        svg = "<path d=\"M11 4v4c0 1.1-2.02 2-4.5 2S2 9.1 2 8V4\"></path><path d=\"M18.21 3.10a2 2 0 0 1 3.57 1.78l-6.89 13.78A6 6 0 0 1 9.52 22H4.5a1 1 0 0 1 0-5h5.52a2 2 0 0 0 1.78-1.10z\"></path><path d=\"m18.59 11.29-3.57-1.78\"></path><path d=\"m20.79 6.89-3.57-1.78\"></path><path d=\"M7 17v5\"></path><ellipse cx=\"6.5\" cy=\"4\" rx=\"4.5\" ry=\"2\"></ellipse>",
         categories = "sports",
         tags = "sport,campus,puck,athlete,ice,player,goal,cricket,bat,sports,game,equipment,stick,ball,match,play",
         contributors = "joffx,karsa-mistmere"
@@ -8222,7 +8293,7 @@ pub enum LucideGlyph {
     Hole,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M10.82 16.12c1.69.6 3.91.79 5.18.85.28.01.53-.09.7-.27\"></path><path d=\"M11.14 20.57c.52.24 2.44 1.12 4.08 1.37.46.06.86-.25.9-.71.12-1.52-.3-3.43-.5-4.28\"></path><path d=\"M16.13 21.05c1.65.63 3.68.84 4.87.91a.9.9 0 0 0 .7-.26\"></path><path d=\"M17.99 5.52a20.83 20.83 0 0 1 3.15 4.5.8.8 0 0 1-.68 1.13c-1.17.1-2.5.02-3.9-.25\"></path><path d=\"M20.57 11.14c.24.52 1.12 2.44 1.37 4.08.04.3-.08.59-.31.75\"></path><path d=\"M4.93 4.93a10 10 0 0 0-.67 13.4c.35.43.96.4 1.17-.12.69-1.71 1.07-5.07 1.07-6.71 1.34.45 3.1.9 4.88.62a.85.85 0 0 0 .48-.24\"></path><path d=\"M5.52 17.99c1.05.95 2.91 2.42 4.5 3.15a.8.8 0 0 0 1.13-.68c.2-2.34-.33-5.3-1.57-8.28\"></path><path d=\"M8.35 2.68a10 10 0 0 1 9.98 1.58c.43.35.4.96-.12 1.17-1.5.6-4.3.98-6.07 1.05\"></path><path d=\"m2 2 20 20\"></path>",
+        svg = "<path d=\"M10.82 16.12c1.69.6 3.91.79 5.18.85.28.01.53-.09.7-.27\"></path><path d=\"M11.14 20.57c.52.24 2.44 1.12 4.08 1.37.46.06.86-.25.9-.71.12-1.52-.3-3.43-.5-4.28\"></path><path d=\"M16.13 21.05c1.65.63 3.68.84 4.87.91a.9.9 0 0 0 .7-.26\"></path><path d=\"M17.99 5.52a20.8 20.8 0 0 1 3.15 4.5.8.8 0 0 1-.68 1.13c-1.17.1-2.5.02-3.9-.25\"></path><path d=\"M20.57 11.14c.24.52 1.12 2.44 1.37 4.08.04.3-.08.59-.31.75\"></path><path d=\"M4.93 4.93a10 10 0 0 0-.67 13.4c.35.43.96.4 1.17-.12.69-1.71 1.07-5.07 1.07-6.71 1.34.45 3.1.9 4.88.62a.85.85 0 0 0 .48-.24\"></path><path d=\"M5.52 17.99c1.05.95 2.91 2.42 4.5 3.15a.8.8 0 0 0 1.13-.68c.2-2.34-.33-5.3-1.57-8.28\"></path><path d=\"M8.35 2.68a10 10 0 0 1 9.98 1.58c.43.35.4.96-.12 1.17-1.5.6-4.3.98-6.07 1.05\"></path><path d=\"m2 2 20 20\"></path>",
         categories = "food-beverage",
         tags = "beer,brewery,drink,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,hop free,allergy,intolerance,diet",
         contributors = "karsa-mistmere,ericfennis"
@@ -8230,7 +8301,7 @@ pub enum LucideGlyph {
     HopOff,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M10.82 16.12c1.69.6 3.91.79 5.18.85.55.03 1-.42.97-.97-.06-1.27-.26-3.5-.85-5.18\"></path><path d=\"M11.5 6.5c1.64 0 5-.38 6.71-1.07.52-.2.55-.82.12-1.17A10 10 0 0 0 4.26 18.33c.35.43.96.4 1.17-.12.69-1.71 1.07-5.07 1.07-6.71 1.34.45 3.1.9 4.88.62a.88.88 0 0 0 .73-.74c.3-2.14-.15-3.5-.61-4.88\"></path><path d=\"M15.62 16.95c.2.85.62 2.76.5 4.28a.77.77 0 0 1-.9.7 16.64 16.64 0 0 1-4.08-1.36\"></path><path d=\"M16.13 21.05c1.65.63 3.68.84 4.87.91a.9.9 0 0 0 .96-.96 17.68 17.68 0 0 0-.9-4.87\"></path><path d=\"M16.94 15.62c.86.2 2.77.62 4.29.5a.77.77 0 0 0 .7-.9 16.64 16.64 0 0 0-1.36-4.08\"></path><path d=\"M17.99 5.52a20.82 20.82 0 0 1 3.15 4.5.8.8 0 0 1-.68 1.13c-2.33.2-5.3-.32-8.27-1.57\"></path><path d=\"M4.93 4.93 3 3a.7.7 0 0 1 0-1\"></path><path d=\"M9.58 12.18c1.24 2.98 1.77 5.95 1.57 8.28a.8.8 0 0 1-1.13.68 20.82 20.82 0 0 1-4.5-3.15\"></path>",
+        svg = "<path d=\"M10.82 16.12c1.69.6 3.91.79 5.18.85.55.03 1-.42.97-.97-.06-1.27-.26-3.5-.85-5.18\"></path><path d=\"M11.5 6.5c1.64 0 5-.38 6.71-1.07.52-.2.55-.82.12-1.17A10 10 0 0 0 4.26 18.33c.35.43.96.4 1.17-.12.69-1.71 1.07-5.07 1.07-6.71 1.34.45 3.1.9 4.88.62a.88.88 0 0 0 .73-.74c.3-2.14-.15-3.5-.61-4.88\"></path><path d=\"M15.62 16.95c.2.85.62 2.76.5 4.28a.77.77 0 0 1-.9.7 16.6 16.6 0 0 1-4.08-1.36\"></path><path d=\"M16.13 21.05c1.65.63 3.68.84 4.87.91a.9.9 0 0 0 .96-.96 17.7 17.7 0 0 0-.9-4.87\"></path><path d=\"M16.94 15.62c.86.2 2.77.62 4.29.5a.77.77 0 0 0 .7-.9 16.6 16.6 0 0 0-1.36-4.08\"></path><path d=\"M17.99 5.52a20.8 20.8 0 0 1 3.15 4.5.8.8 0 0 1-.68 1.13c-2.33.2-5.3-.32-8.27-1.57\"></path><path d=\"M4.93 4.93 3 3a.7.7 0 0 1 0-1\"></path><path d=\"M9.58 12.18c1.24 2.98 1.77 5.95 1.57 8.28a.8.8 0 0 1-1.13.68 20.8 20.8 0 0 1-4.5-3.15\"></path>",
         categories = "food-beverage",
         tags = "beer,brewery,drink",
         contributors = "karsa-mistmere"
@@ -8283,7 +8354,7 @@ pub enum LucideGlyph {
         feature = "account"
     ))]
     #[strum(props(
-        svg = "<path d=\"M12.34 21H5a2 2 0 01-2-2v-9a2 2 0 01.70-1.52l7-6a2 2 0 012.58 0l7 6A2 2 0 0121 10.00v2.35\"></path><path d=\"m18 15-3 3\"></path><path d=\"M21 18h-6l3 3\"></path><path d=\"M9 21v-8a1 1 0 011-.999h4a1 1 0 01.85.485\"></path>",
+        svg = "<path d=\"M12.34 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .709-1.52l7-6a2 2 0 0 1 2.58 0l7 6A2 2 0 0 1 21 10.00v2.35\"></path><path d=\"m18 15-3 3\"></path><path d=\"M21 18h-6l3 3\"></path><path d=\"M9 21v-8a1 1 0 0 1 1-.999h4a1 1 0 0 1 .857.48\"></path>",
         categories = "buildings,home,arrows,account",
         tags = "home,living,building,residence,architecture,homepage,direction,movement,horizontal,leftward,leftwards,west,enter,entry,check-in,arrival,ingress,sign in,automation,check in,arriving,sign-in,signin,login,presence,presence detection,smart home,iot,geofencing,access,welcome",
         contributors = "jguddas,karsa-mistmere,ericfennis"
@@ -8296,7 +8367,7 @@ pub enum LucideGlyph {
         feature = "account"
     ))]
     #[strum(props(
-        svg = "<path d=\"M12.35 21H5a2 2 0 01-2-2v-9a2 2 0 01.70-1.52l7-6a2 2 0 012.58 0l7 6A2 2 0 0121 10v2.34\"></path><path d=\"M14.87 12.50A1 1 0 0014 12h-4a1 1 0 00-1 1v8\"></path><path d=\"m17.99 21 3-3h-6\"></path><path d=\"m20.99 18-3-3\"></path>",
+        svg = "<path d=\"M12.35 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .709-1.52l7-6a2 2 0 0 1 2.58 0l7 6A2 2 0 0 1 21 10v2.34\"></path><path d=\"M14.87 12.50A1 1 0 0 0 14 12h-4a1 1 0 0 0-1 1v8\"></path><path d=\"m17.99 21 3-3h-6\"></path><path d=\"m20.99 18-3-3\"></path>",
         categories = "buildings,home,arrows,account",
         tags = "home,living,building,residence,architecture,homepage,direction,movement,horizontal,rightward,rightwards,east,exit,checkout,departure,egress,sign out,automation,rental,booking,vacating,move-out,guest,tenant,property management,presence detection,away mode,security,logout",
         contributors = "jguddas,karsa-mistmere,ericfennis"
@@ -8304,7 +8375,7 @@ pub enum LucideGlyph {
     HouseArrowRight,
     #[cfg(any(feature = "buildings", feature = "home"))]
     #[strum(props(
-        svg = "<path d=\"M10.58 21H5a2 2 0 01-2-2v-9a2 2 0 01.70-1.52l7-6a2 2 0 012.58 0l7 6A2 2 0 0121 10.00v.583\"></path><path d=\"M14 12H10a1 1 0 00-1 1v8\"></path><path d=\"m14.30 19.53.92-.382\"></path><path d=\"m15.22 16.85-.924-.383\"></path><path d=\"m16.85 15.22-.383-.923\"></path><path d=\"m16.85 20.77-.383.92\"></path><path d=\"m19.14 15.22.383-.923\"></path><path d=\"m19.53 21.69-.382-.924\"></path><path d=\"m20.77 16.85.922-.383\"></path><path d=\"m20.77 19.14.922.38\"></path><circle cx=\"18\" cy=\"18\" r=\"3\"></circle>",
+        svg = "<path d=\"M10.58 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .709-1.52l7-6a2 2 0 0 1 2.58 0l7 6A2 2 0 0 1 21 10.00v.583\"></path><path d=\"M14 12h-4a1 1 0 0 0-1 1v8\"></path><path d=\"m14.30 19.53.92-.382\"></path><path d=\"m15.22 16.85-.924-.383\"></path><path d=\"m16.85 15.22-.383-.923\"></path><path d=\"m16.85 20.77-.383.92\"></path><path d=\"m19.14 15.22.383-.923\"></path><path d=\"m19.53 21.69-.382-.924\"></path><path d=\"m20.77 16.85.922-.383\"></path><path d=\"m20.77 19.14.922.38\"></path><circle cx=\"18\" cy=\"18\" r=\"3\"></circle>",
         categories = "buildings,home",
         tags = "home,living,building,residence,architecture,homepage,cog,cogwheel,gear,pinion,sprocket,settings,configuration,preferences,options,customization,controls,control panel,edit,tools,property,automation",
         contributors = "jguddas,karsa-mistmere,danielbayley,UsamaKhan,ajaxjiang96"
@@ -8326,9 +8397,22 @@ pub enum LucideGlyph {
         contributors = "jguddas,karsa-mistmere"
     ))]
     HousePlug,
+    #[cfg(any(
+        feature = "buildings",
+        feature = "home",
+        feature = "navigation",
+        feature = "medical"
+    ))]
+    #[strum(props(
+        svg = "<path d=\"M3 10a2 2 0 0 1 .709-1.52l7-6a2 2 0 0 1 2.58 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"></path><path d=\"M12 10v6\"></path><path d=\"M9 13h6\"></path>",
+        categories = "buildings,home,navigation,medical",
+        tags = "home,living,building,residence,architecture,homepage,plus,add,new,create,+,increase,increment,extra,insert,addition,added,center,centre,middle,house,medical,health,clinic,healthcare,cross,first aid,doctor,home care,home visit,telemedicine,remote care",
+        contributors = "jguddas,karsa-mistmere,akinshaywai"
+    ))]
+    HousePlusCenter,
     #[cfg(any(feature = "buildings", feature = "medical"))]
     #[strum(props(
-        svg = "<path d=\"M12.35 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .71-1.53l7-6a2 2 0 0 1 2.58 0l7 6A2 2 0 0 1 21 10v2.35\"></path><path d=\"M14.8 12.4A1 1 0 0 0 14 12h-4a1 1 0 0 0-1 1v8\"></path><path d=\"M15 18h6\"></path><path d=\"M18 15v6\"></path>",
+        svg = "<path d=\"M12.35 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .71-1.53l7-6a2 2 0 0 1 2.58 0l7 6A2 2 0 0 1 21 10v2.35\"></path><path d=\"M14.8 12.4a1 1 0 0 0-.8-.4h-4a1 1 0 0 0-1 1v8\"></path><path d=\"M15 18h6\"></path><path d=\"M18 15v6\"></path>",
         categories = "buildings,medical",
         tags = "home,living,building,residence,architecture,homepage,plus,add,new,create,+,increase,increment,extra,insert,addition,added,medical",
         contributors = "karsa-mistmere,jguddas"
@@ -8352,7 +8436,7 @@ pub enum LucideGlyph {
     House,
     #[cfg(any(feature = "buildings", feature = "home"))]
     #[strum(props(
-        svg = "<path d=\"m12.68 4.24.83-.715a1.45 1.45 0 011.88 0l5.09 4.36A1.45 1.45 0 0121 9v6.54a1.45 1.45 0 01-1 1.38\"></path><path d=\"M15.48 11.88A1.45 1.45 0 0116 13v6.54A1.45 1.45 0 0114.54 21H4.36a1.45 1.45 0 01-1.45-1.45V13a1.45 1.45 0 01.51-1.11l5.09-4.36a1.45 1.45 0 011.88 0z\"></path><path d=\"M7.41 20.54v-4a1 1 0 011-1h2a1 1 0 011 1v4\"></path>",
+        svg = "<path d=\"m12.68 4.24.83-.715a1.45 1.45 0 0 1 1.88 0l5.09 4.36A1.45 1.45 0 0 1 21 9v6.54a1.45 1.45 0 0 1-1 1.38\"></path><path d=\"M15.48 11.88A1.45 1.45 0 0 1 16 13v6.54A1.45 1.45 0 0 1 14.54 21H4.36a1.45 1.45 0 0 1-1.45-1.45V13a1.45 1.45 0 0 1 .515-1.11l5.09-4.36a1.45 1.45 0 0 1 1.88 0z\"></path><path d=\"M7.41 20.54v-4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v4\"></path>",
         categories = "buildings,home",
         tags = "homes,housing,estate,living,buildings,development,residences,residential,village,neighbourhood,accommodation,community,dwellings,architecture",
         contributors = "danielbayley,jguddas"
@@ -8376,7 +8460,7 @@ pub enum LucideGlyph {
     IceCreamCone,
     #[cfg(feature = "sports")]
     #[strum(props(
-        svg = "<path d=\"M12 3 6.45 4.58A2 2 0 005 6.51V16a2 2 0 002 2h10a2 2 0 002-2 3 3 0 00-1.8-2.8L12 11l-3 1\"></path><path d=\"M12 2v9\"></path><path d=\"M12 7 9 8\"></path><path d=\"M16 18v4\"></path><path d=\"M3 22h14c2.1 0 3.9-1.1 5-2.7\"></path><path d=\"M8 18v4\"></path>",
+        svg = "<path d=\"M12 3 6.45 4.58A2 2 0 0 0 5 6.51V16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2 3 3 0 0 0-1.8-2.8L12 11l-3 1\"></path><path d=\"M12 2v9\"></path><path d=\"M12 7 9 8\"></path><path d=\"M16 18v4\"></path><path d=\"M3 22h14c2.1 0 3.9-1.1 5-2.7\"></path><path d=\"M8 18v4\"></path>",
         categories = "sports",
         tags = "skates,ice rink,figure skating,speed skating,boots,shoes,footwear,winter",
         contributors = "danielbayley,karsa-mistmere"
@@ -8384,7 +8468,7 @@ pub enum LucideGlyph {
     IceSkate,
     #[cfg(any(feature = "security", feature = "account"))]
     #[strum(props(
-        svg = "<path d=\"M13.5 8h-3\"></path><path d=\"m15 2-1 2h3a2 2 0 012 2v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6a2 2 0 012-2h3\"></path><path d=\"M16 22a4 4 0 00-8 0\"></path><path d=\"m9 2 3 6\"></path><circle cx=\"12\" cy=\"15\" r=\"3\"></circle>",
+        svg = "<path d=\"M13.5 8h-3\"></path><path d=\"m15 2-1 2h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h3\"></path><path d=\"M16 22a4 4 0 0 0-8 0\"></path><path d=\"m9 2 3 6\"></path><circle cx=\"12\" cy=\"15\" r=\"3\"></circle>",
         categories = "security,account",
         tags = "card,badge,identity,authentication,secure,id-card,id-card-lanyard,employee,gate-pass,job,career,employment,hiring,experience",
         contributors = "python2911,UsamaKhan,jguddas"
@@ -8392,7 +8476,7 @@ pub enum LucideGlyph {
     IdCardLanyard,
     #[cfg(any(feature = "security", feature = "account"))]
     #[strum(props(
-        svg = "<path d=\"M13 19a4 4 0 00-8 0\"></path><path d=\"M16 10h2\"></path><path d=\"M16 14h2\"></path><circle cx=\"9\" cy=\"12\" r=\"3\"></circle><rect height=\"14\" rx=\"2\" width=\"20\" x=\"2\" y=\"5\"></rect>",
+        svg = "<path d=\"M13 19a4 4 0 0 0-8 0\"></path><path d=\"M16 10h2\"></path><path d=\"M16 14h2\"></path><circle cx=\"9\" cy=\"12\" r=\"3\"></circle><rect height=\"14\" rx=\"2\" width=\"20\" x=\"2\" y=\"5\"></rect>",
         categories = "security,account",
         tags = "card,badge,identity,authentication,secure",
         contributors = "jguddas,karsa-mistmere"
@@ -8411,6 +8495,20 @@ pub enum LucideGlyph {
         contributors = "colebemis,karsa-mistmere,ericfennis,jguddas"
     ))]
     ImageDown,
+    #[cfg(any(
+        feature = "photography",
+        feature = "text",
+        feature = "multimedia",
+        feature = "files",
+        feature = "notifications"
+    ))]
+    #[strum(props(
+        svg = "<path d=\"M16.99 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4\"></path><path d=\"M17.28 11.49a2 2 0 0 0-2.2.42L6 21\"></path><path d=\"M20.99 13v4\"></path><path d=\"M20.99 21H21\"></path><circle cx=\"9\" cy=\"9\" r=\"2\"></circle>",
+        categories = "photography,text,multimedia,files,notifications",
+        tags = "picture,photo,alert,warning,danger,caution,notice,error,risk,concern,hazard,exclamation mark,exclamation point,!,critical,urgent,severity,punctuation,symbol,low resolution,corrupted,broken,invalid,sensitive",
+        contributors = "colebemis,karsa-mistmere,ericfennis,jguddas,37chengshan"
+    ))]
+    ImageExclamationPoint,
     #[cfg(any(feature = "photography", feature = "multimedia", feature = "files"))]
     #[strum(props(
         svg = "<path d=\"M21 9v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7\"></path><line x1=\"16\" x2=\"22\" y1=\"5\" y2=\"5\"></line><circle cx=\"9\" cy=\"9\" r=\"2\"></circle><path d=\"m21 15-3.08-3.08a2 2 0 0 0-2.82 0L6 21\"></path>",
@@ -8421,7 +8519,7 @@ pub enum LucideGlyph {
     ImageMinus,
     #[cfg(any(feature = "photography", feature = "multimedia", feature = "files"))]
     #[strum(props(
-        svg = "<line x1=\"2\" x2=\"22\" y1=\"2\" y2=\"22\"></line><path d=\"M10.41 10.41a2 2 0 1 1-2.83-2.83\"></path><line x1=\"13.5\" x2=\"6\" y1=\"13.5\" y2=\"21\"></line><line x1=\"18\" x2=\"21\" y1=\"12\" y2=\"15\"></line><path d=\"M3.59 3.59A1.99 1.99 0 0 0 3 5v14a2 2 0 0 0 2 2h14c.55 0 1.05-.22 1.41-.59\"></path><path d=\"M21 15V5a2 2 0 0 0-2-2H9\"></path>",
+        svg = "<line x1=\"2\" x2=\"22\" y1=\"2\" y2=\"22\"></line><path d=\"M10.41 10.41a2 2 0 1 1-2.83-2.83\"></path><line x1=\"13.5\" x2=\"6\" y1=\"13.5\" y2=\"21\"></line><line x1=\"18\" x2=\"21\" y1=\"12\" y2=\"15\"></line><path d=\"M3.59 3.59A2 2 0 0 0 3 5v14a2 2 0 0 0 2 2h14c.55 0 1.05-.22 1.41-.59\"></path><path d=\"M21 15V5a2 2 0 0 0-2-2H9\"></path>",
         categories = "photography,multimedia,files",
         tags = "picture,photo,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line",
         contributors = "ericfennis,karsa-mistmere"
@@ -8513,7 +8611,7 @@ pub enum LucideGlyph {
     Import,
     #[cfg(feature = "mail")]
     #[strum(props(
-        svg = "<polyline points=\"22 12 16 12 14 15 10 15 8 12 2 12\"></polyline><path d=\"M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z\"></path>",
+        svg = "<polyline points=\"22 12 16 12 14 15 10 15 8 12 2 12\"></polyline><path d=\"M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11\"></path>",
         categories = "mail",
         tags = "email",
         contributors = "colebemis,csandman,ericfennis"
@@ -8577,7 +8675,7 @@ pub enum LucideGlyph {
     IterationCw,
     #[cfg(feature = "medical")]
     #[strum(props(
-        svg = "<path d=\"M12 18v2a2 2 0 002 2h6\"></path><path d=\"M6 11c.72.5 1.44 1 3 1 3 0 3-2 6-2 1.56 0 2.28.5 3 1\"></path><path d=\"M9.29 3c.453 0 .887-.18 1.20-.5s.754-.5 1.20-.5h.586c.453 0 .887.18 1.20.5s.754.5 1.20.5H16a2 2 0 012 2v11a2 2 0 01-2 2H8a2 2 0 01-2-2V5a2 2 0 012-2z\"></path>",
+        svg = "<path d=\"M12 18v2a2 2 0 0 0 2 2h6\"></path><path d=\"M6 11c.72.5 1.44 1 3 1 3 0 3-2 6-2 1.56 0 2.28.5 3 1\"></path><path d=\"M9.29 3c.453 0 .887-.18 1.20-.5s.754-.5 1.20-.5h.586c.453 0 .887.18 1.20.5s.754.5 1.20.5H16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z\"></path>",
         categories = "medical",
         tags = "intravenous,therapy,infusion,medicine,medication,treatment,healthcare,hydration,vitamin,supplement,blood,donation,chemotherapy,clinic,feeding tube,administration,health,regeneration",
         contributors = "karsa-mistmere"
@@ -8585,7 +8683,7 @@ pub enum LucideGlyph {
     IvBag,
     #[cfg(any(feature = "shopping", feature = "sports"))]
     #[strum(props(
-        svg = "<path d=\"M11 2a3 3 0 00-3 3c0 2.6 4 4.4 4 7 0-2.6 4-4.4 4-7a3 3 0 00-3-3\"></path><path d=\"M12 12v10\"></path><path d=\"M18 10v10a2 2 0 01-2 2H8a2 2 0 01-2-2V10\"></path><path d=\"M18 17h-2\"></path><path d=\"M18 20h3a1 1 0 001-1V9a7 7 0 00-7-7H9a7 7 0 00-7 7v10a1 1 0 001 1h3\"></path><path d=\"M6 17h2\"></path>",
+        svg = "<path d=\"M11 2a3 3 0 0 0-3 3c0 2.6 4 4.4 4 7 0-2.6 4-4.4 4-7a3 3 0 0 0-3-3\"></path><path d=\"M12 12v10\"></path><path d=\"M18 10v10a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V10\"></path><path d=\"M18 17h-2\"></path><path d=\"M18 20h3a1 1 0 0 0 1-1V9a7 7 0 0 0-7-7H9a7 7 0 0 0-7 7v10a1 1 0 0 0 1 1h3\"></path><path d=\"M6 17h2\"></path>",
         categories = "shopping,sports",
         tags = "outerwear,fashion,apparel,styled,warm,outfit,wear,coat,blazer,tuxedo,tailor,uniform,attire,clothing,clothes,shopping,cold,warmth,winter,outdoors",
         contributors = "Flaig82,danielbayley,karsa-mistmere"
@@ -8601,7 +8699,7 @@ pub enum LucideGlyph {
     JapaneseYen,
     #[cfg(any(feature = "gaming", feature = "devices"))]
     #[strum(props(
-        svg = "<path d=\"M21 17a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-2Z\"></path><path d=\"M6 15v-2\"></path><path d=\"M12 15V9\"></path><circle cx=\"12\" cy=\"6\" r=\"3\"></circle>",
+        svg = "<path d=\"M21 17a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2z\"></path><path d=\"M6 15v-2\"></path><path d=\"M12 15V9\"></path><circle cx=\"12\" cy=\"6\" r=\"3\"></circle>",
         categories = "gaming,devices",
         tags = "game,console,control stick",
         contributors = "mittalyashu,karsa-mistmere,ericfennis"
@@ -8665,7 +8763,7 @@ pub enum LucideGlyph {
     KeyboardMusic,
     #[cfg(any(feature = "text", feature = "devices", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"M 20 4 A2 2 0 0 1 22 6\"></path><path d=\"M 22 6 L 22 16.41\"></path><path d=\"M 7 16 L 16 16\"></path><path d=\"M 9.69 4 L 20 4\"></path><path d=\"M14 8h.01\"></path><path d=\"M18 8h.01\"></path><path d=\"m2 2 20 20\"></path><path d=\"M20 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2\"></path><path d=\"M6 8h.01\"></path><path d=\"M8 12h.01\"></path>",
+        svg = "<path d=\"M20 4a2 2 0 0 1 2 2\"></path><path d=\"M22 6v10.41\"></path><path d=\"M7 16h9\"></path><path d=\"M9.69 4H20\"></path><path d=\"M14 8h.01\"></path><path d=\"M18 8h.01\"></path><path d=\"m2 2 20 20\"></path><path d=\"M20 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2\"></path><path d=\"M6 8h.01\"></path><path d=\"M8 12h.01\"></path>",
         categories = "text,devices,development",
         tags = "layout,spell,settings,mouse,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,unkeys",
         contributors = "Diottodev,karsa-mistmere"
@@ -8687,7 +8785,7 @@ pub enum LucideGlyph {
         feature = "text"
     ))]
     #[strum(props(
-        svg = "<path d=\"M11.38 10 5 20\"></path><path d=\"M19 18a2 2 0 01-2 2c-4.87-.003-5.05-16-10-16a2 2 0 00-2 2\"></path>",
+        svg = "<path d=\"M11.38 10 5 20\"></path><path d=\"M19 18a2 2 0 0 1-2 2c-4.87-.003-5.05-16-10-16a2 2 0 0 0-2 2\"></path>",
         categories = "letters-digits,development,math,science,text",
         tags = "alphabet,character,text,font,typography,greek,symbol,math,function,programming,serverless,anonymous,functional,cloud,wavelength,calculus,linear algebra",
         contributors = "karsa-mistmere,kaleidosium,UbaidUllah9962"
@@ -8799,7 +8897,7 @@ pub enum LucideGlyph {
     Laser,
     #[cfg(any(feature = "design", feature = "cursors"))]
     #[strum(props(
-        svg = "<path d=\"M7 22a5 5 0 0 1-2-4\"></path><path d=\"M7 16.93c.96.43 1.96.74 2.99.91\"></path><path d=\"M3.34 14A6.8 6.8 0 0 1 2 10c0-4.42 4.48-8 10-8s10 3.58 10 8a7.19 7.19 0 0 1-.33 2\"></path><path d=\"M5 18a2 2 0 1 0 0-4 2 2 0 0 0 0 4z\"></path><path d=\"M14.33 22h-.09a.35.35 0 0 1-.24-.32v-10a.34.34 0 0 1 .33-.34c.08 0 .15.03.21.08l7.34 6a.33.33 0 0 1-.21.59h-4.49l-2.57 3.85a.35.35 0 0 1-.28.14z\"></path>",
+        svg = "<path d=\"M7 22a5 5 0 0 1-2-4\"></path><path d=\"M7 16.93c.96.43 1.96.74 2.99.91\"></path><path d=\"M3.34 14A6.8 6.8 0 0 1 2 10c0-4.42 4.48-8 10-8s10 3.58 10 8a7.2 7.2 0 0 1-.33 2\"></path><path d=\"M5 18a2 2 0 1 0 0-4 2 2 0 0 0 0 4\"></path><path d=\"M14.33 22h-.09a.35.35 0 0 1-.24-.32v-10a.34.34 0 0 1 .33-.34c.08 0 .15.03.21.08l7.34 6a.33.33 0 0 1-.21.59h-4.49l-2.57 3.85a.35.35 0 0 1-.28.14\"></path>",
         categories = "design,cursors",
         tags = "select,cursor",
         contributors = "mishkaio,ericfennis,csandman"
@@ -8815,7 +8913,7 @@ pub enum LucideGlyph {
     Lasso,
     #[cfg(any(feature = "design", feature = "layout"))]
     #[strum(props(
-        svg = "<path d=\"M12 10v10\"></path><path d=\"M22 10a1 1 0 01-.59.92l-5.07 2.30\"></path><path d=\"M22.01 10.00a1 1 0 00-.597-.916l-8.59-3.91a2 2 0 00-1.66.00L2.6 9.08a1 1 0 00-.02 1.83l5.09 2.31\"></path><path d=\"m9 17 3 3 3-3\"></path>",
+        svg = "<path d=\"M12 10v10\"></path><path d=\"M22 10a1 1 0 0 1-.59.92l-5.07 2.30\"></path><path d=\"M22.01 10.00a1 1 0 0 0-.597-.916l-8.59-3.91a2 2 0 0 0-1.66.00L2.6 9.08a1 1 0 0 0-.02 1.83l5.09 2.31\"></path><path d=\"m9 17 3 3 3-3\"></path>",
         categories = "design,layout",
         tags = "direction,movement,vertical,downward,downwards,south,descend,page down,move back,backward,lower,demote,step back,behind,reorder,arrange,layer,layers,stack,stacking,z-index,depth,graphics,design",
         contributors = "colebemis,danielbayley,jguddas,karsa-mistmere"
@@ -8823,7 +8921,7 @@ pub enum LucideGlyph {
     LayerArrowDown,
     #[cfg(any(feature = "design", feature = "layout"))]
     #[strum(props(
-        svg = "<path d=\"M12 14V4\"></path><path d=\"M7.67 10.77 2.58 13.09a1 1 0 000 1.82l8.6 3.91a2 2 0 001.65 0l8.58-3.9a1 1 0 00.59-.92 1 1 0 00-.59-.922l-5.07-2.30\"></path><path d=\"m9 7 3-3 3 3\"></path>",
+        svg = "<path d=\"M12 14V4\"></path><path d=\"M7.67 10.77 2.58 13.09a1 1 0 0 0 0 1.82l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9a1 1 0 0 0 .59-.92 1 1 0 0 0-.59-.922l-5.07-2.30\"></path><path d=\"m9 7 3-3 3 3\"></path>",
         categories = "design,layout",
         tags = "direction,movement,vertical,upward,upwards,north,ascend,page up,move forward,forward,raise,lift,promote,advance,step forward,reorder,arrange,stack,stacking,z-index,depth,graphics,design",
         contributors = "colebemis,danielbayley,jguddas,karsa-mistmere"
@@ -8839,7 +8937,7 @@ pub enum LucideGlyph {
     Layers2,
     #[cfg(any(feature = "design", feature = "layout"))]
     #[strum(props(
-        svg = "<path d=\"M12 7v15\"></path><path d=\"M2 12a1 1 0 00.58.91l5.09 2.31\"></path><path d=\"M22 12a1 1 0 01-.59.92l-5.07 2.30\"></path><path d=\"M8 10.37 2.6 7.91a1 1 0 010-1.83l8.57-3.9a2 2 0 011.66.00l8.59 3.91a1 1 0 010 1.83l-5.39 2.45\"></path><path d=\"m9 19 3 3 3-3\"></path>",
+        svg = "<path d=\"M12 7v15\"></path><path d=\"M2 12a1 1 0 0 0 .58.91l5.09 2.31\"></path><path d=\"M22 12a1 1 0 0 1-.59.92l-5.07 2.30\"></path><path d=\"M8 10.37 2.6 7.91a1 1 0 0 1 0-1.83l8.57-3.9a2 2 0 0 1 1.66.00l8.59 3.91a1 1 0 0 1 0 1.83l-5.39 2.45\"></path><path d=\"m9 19 3 3 3-3\"></path>",
         categories = "design,layout",
         tags = "stack,pile,pages,sheets,paperwork,copies,copy,direction,movement,vertical,downward,downwards,south,descend,page down,send to back,send backward,back,background,bottom,bottommost,lower,demote,behind,reorder,arrange,stacking,z-index,depth,graphics,design",
         contributors = "colebemis,danielbayley,jguddas,karsa-mistmere"
@@ -8847,7 +8945,7 @@ pub enum LucideGlyph {
     LayersArrowDown,
     #[cfg(any(feature = "design", feature = "layout"))]
     #[strum(props(
-        svg = "<path d=\"M12 12V2\"></path><path d=\"M2 17.00a1 1 0 00.58.91l8.6 3.91a2 2 0 001.65 0l8.58-3.9a1 1 0 00.59-.92\"></path><path d=\"M7.67 8.77 2.58 11.09a1 1 0 000 1.82l8.6 3.91a2 2 0 001.65 0l8.58-3.9a1 1 0 00.59-.92 1 1 0 00-.59-.922l-5.07-2.30\"></path><path d=\"m9 5 3-3 3 3\"></path>",
+        svg = "<path d=\"M12 12V2\"></path><path d=\"M2 17.00a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9a1 1 0 0 0 .59-.92\"></path><path d=\"M7.67 8.77 2.58 11.09a1 1 0 0 0 0 1.82l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9a1 1 0 0 0 .59-.92 1 1 0 0 0-.59-.922l-5.07-2.30\"></path><path d=\"m9 5 3-3 3 3\"></path>",
         categories = "design,layout",
         tags = "stack,pile,pages,sheets,paperwork,copies,copy,direction,movement,vertical,upward,upwards,north,ascend,page up,bring to front,bring forward,front,foreground,top,topmost,raise,lift,promote,reorder,arrange,stacking,z-index,depth,graphics,design",
         contributors = "colebemis,danielbayley,jguddas,karsa-mistmere"
@@ -8967,7 +9065,7 @@ pub enum LucideGlyph {
     LayoutTemplate,
     #[cfg(any(feature = "nature", feature = "sustainability"))]
     #[strum(props(
-        svg = "<path d=\"M11 20a10 10 0 0010-10 25.9 25.9 0 00-1.04-7.28 1 1 0 00-1.75-.325C15.83 5.5 13 5.5 9.8 6.1A7 7 0 0011 20\"></path><path d=\"M2 21a5 5 0 012.91-4.54C7.61 15.21 8.35 15.24 11 13\"></path>",
+        svg = "<path d=\"M11 20a10 10 0 0 0 10-10 25.9 25.9 0 0 0-1.04-7.28 1 1 0 0 0-1.75-.325C15.83 5.5 13 5.5 9.8 6.1A7 7 0 0 0 11 20\"></path><path d=\"M2 21a5 5 0 0 1 2.91-4.54C7.61 15.21 8.35 15.24 11 13\"></path>",
         categories = "nature,sustainability",
         tags = "sustainability,nature,energy,plant,autumn",
         contributors = "karsa-mistmere,ericfennis"
@@ -8983,7 +9081,7 @@ pub enum LucideGlyph {
     LeafyGreen,
     #[cfg(any(feature = "communication", feature = "education"))]
     #[strum(props(
-        svg = "<path d=\"M15 13h4a2 2 0 001.90-1.38l1.05-4.33A1 1 0 0021 6H3a1 1 0 00-.958 1.28L3.1 11.62A2 2 0 005.00 13h4\"></path><path d=\"M15 22V11a1 1 0 00-1-1h-4a1 1 0 00-1 1v11\"></path><path d=\"M18 22H6\"></path><path d=\"M18 6V3a1 1 0 00-1-1h-3\"></path>",
+        svg = "<path d=\"M15 13h4a2 2 0 0 0 1.90-1.38l1.05-4.33A1 1 0 0 0 21 6H3a1 1 0 0 0-.958 1.28L3.1 11.62A2 2 0 0 0 5.00 13h4\"></path><path d=\"M15 22V11a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v11\"></path><path d=\"M18 22H6\"></path><path d=\"M18 6V3a1 1 0 0 0-1-1h-3\"></path>",
         categories = "communication,education",
         tags = "pulpit,podium,stand",
         contributors = "gurtt,karsa-mistmere"
@@ -9007,7 +9105,7 @@ pub enum LucideGlyph {
     LensConvex,
     #[cfg(any(feature = "photography", feature = "science", feature = "tools"))]
     #[strum(props(
-        svg = "<path d=\"M15.72 7.29h.01\"></path><path d=\"M6 12a6 6 0 016-6\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
+        svg = "<path d=\"M15.72 7.29h.01\"></path><path d=\"M6 12a6 6 0 0 1 6-6\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
         categories = "photography,science,tools",
         tags = "optics,reflection,camera,photography,focus,effect,shader,post-process,visual,contact lens,glass,magnify,translucent,transparent,orb,bubble,zoom",
         contributors = "rrod497"
@@ -9015,7 +9113,7 @@ pub enum LucideGlyph {
     Lens,
     #[cfg(any(feature = "letters_digits", feature = "text"))]
     #[strum(props(
-        svg = "<path d=\"M17.11 14H6.88\"></path><path d=\"m4 20 7.55-15.71a.5.5 0 01.9 0L20 20\"></path>",
+        svg = "<path d=\"M17.11 14H6.88\"></path><path d=\"m4 20 7.55-15.71a.5.5 0 0 1 .9 0L20 20\"></path>",
         categories = "letters-digits,text",
         tags = "alphabet,character,text,font,typography,uppercase,grade,rating,accessibility,blood type,audio,ampere,electricity,appearance",
         contributors = "karsa-mistmere"
@@ -9023,7 +9121,7 @@ pub enum LucideGlyph {
     LetterA,
     #[cfg(any(feature = "letters_digits", feature = "text"))]
     #[strum(props(
-        svg = "<path d=\"M6 12h9a4 4 0 010 8H7a1 1 0 01-1-1V5a1 1 0 011-1h7a4 4 0 010 8\"></path>",
+        svg = "<path d=\"M6 12h9a4 4 0 0 1 0 8H7a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h7a4 4 0 0 1 0 8\"></path>",
         categories = "letters-digits,text",
         tags = "strong,emphasis,format,alphabet,character,text,font,typography,uppercase,bold,blood type,byte,computing,b-side,bus,transit",
         contributors = "colebemis,csandman,ericfennis,jguddas,karsa-mistmere"
@@ -9031,7 +9129,7 @@ pub enum LucideGlyph {
     LetterB,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M19 6.70a8 8 0 100 10.58\"></path>",
+        svg = "<path d=\"M19 6.70a8 8 0 1 0 0 10.58\"></path>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,celsius,temperature,carbon,chemistry,grade,rating",
         contributors = "karsa-mistmere"
@@ -9039,7 +9137,7 @@ pub enum LucideGlyph {
     LetterC,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M11 4a8 8 0 010 16H6.40A.406.40 0 016 19.59V4.40A.406.40 0 016.40 4z\"></path>",
+        svg = "<path d=\"M11 4a8 8 0 0 1 0 16H6.40A.406.40 0 0 1 6 19.59V4.40A.406.40 0 0 1 6.40 4z\"></path>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,drive,gear,diameter,measurement,vitamin,grade,rating",
         contributors = "karsa-mistmere"
@@ -9047,7 +9145,7 @@ pub enum LucideGlyph {
     LetterD,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M18 4H7a1 1 0 00-1 1v14a1 1 0 001 1h11\"></path><path d=\"M6 12h8\"></path>",
+        svg = "<path d=\"M18 4H7a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h11\"></path><path d=\"M6 12h8\"></path>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,explicit,content rating,east,empty,energy,grade,rating",
         contributors = "karsa-mistmere"
@@ -9055,7 +9153,7 @@ pub enum LucideGlyph {
     LetterE,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M6 12h8\"></path><path d=\"M6 20V5a1 1 0 011-1h11\"></path>",
+        svg = "<path d=\"M6 12h8\"></path><path d=\"M6 20V5a1 1 0 0 1 1-1h11\"></path>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,fahrenheit,temperature,female,fail,grade,rating,force,aperture,f-stop,camera",
         contributors = "karsa-mistmere"
@@ -9063,7 +9161,7 @@ pub enum LucideGlyph {
     LetterF,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M19 6.70a8 8 0 10-.526 11.12c.355-.333.52-.811.52-1.29V13a1 1 0 00-1-1h-4\"></path>",
+        svg = "<path d=\"M19 6.70a8 8 0 1 0-.526 11.12c.355-.333.52-.811.52-1.29V13a1 1 0 0 0-1-1h-4\"></path>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,gravity,g-force,gram,measurement",
         contributors = "karsa-mistmere"
@@ -9071,7 +9169,7 @@ pub enum LucideGlyph {
     LetterG,
     #[cfg(any(feature = "letters_digits", feature = "text"))]
     #[strum(props(
-        svg = "<path d=\"M18 20V4\"></path><path d=\"M6 12H18\"></path><path d=\"M6 20V4\"></path>",
+        svg = "<path d=\"M18 20V4\"></path><path d=\"M6 12h12\"></path><path d=\"M6 20V4\"></path>",
         categories = "letters-digits,text",
         tags = "html,markup,markdown,alphabet,character,text,font,typography,uppercase,heading,hospital,hydrogen,chemistry,hour,time,height,measurement",
         contributors = "ericfennis,karsa-mistmere"
@@ -9087,7 +9185,7 @@ pub enum LucideGlyph {
     LetterI,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M17 4v11a5 5 0 01-10 0\"></path>",
+        svg = "<path d=\"M17 4v11a5 5 0 0 1-10 0\"></path>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,joule,energy,java,javascript,code",
         contributors = "karsa-mistmere"
@@ -9103,7 +9201,7 @@ pub enum LucideGlyph {
     LetterK,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M6 4v15a1 1 0 001 1h11\"></path>",
+        svg = "<path d=\"M6 4v15a1 1 0 0 0 1 1h11\"></path>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,learner,driver,litre,left,length,measurement",
         contributors = "karsa-mistmere"
@@ -9111,7 +9209,7 @@ pub enum LucideGlyph {
     LetterL,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M4 20V4.25a.25.25 0 01.45-.144l6.72 9.46a1 1 0 001.63 0l6.73-9.46a.25.25 0 01.45.145V20\"></path>",
+        svg = "<path d=\"M4 20V4.25a.25.25 0 0 1 .454-.144l6.72 9.46a1 1 0 0 0 1.63 0l6.73-9.46a.25.25 0 0 1 .454.14V20\"></path>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,million,mega,metre,measurement,male,medium,size",
         contributors = "karsa-mistmere"
@@ -9119,7 +9217,7 @@ pub enum LucideGlyph {
     LetterM,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M6 20V4.25a.25.25 0 01.45-.143l11.09 15.78a.25.25 0 00.45-.144V4\"></path>",
+        svg = "<path d=\"M6 20V4.25a.25.25 0 0 1 .455-.143l11.09 15.78a.25.25 0 0 0 .455-.144V4\"></path>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,north,neutral,gear,new,nitrogen,chemistry,newton,force,sample size,statistics",
         contributors = "karsa-mistmere"
@@ -9135,7 +9233,7 @@ pub enum LucideGlyph {
     LetterO,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M6 12h8a4 4 0 000-8H7a1 1 0 00-1 1v15\"></path>",
+        svg = "<path d=\"M6 12h8a4 4 0 0 0 0-8H7a1 1 0 0 0-1 1v15\"></path>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,parking,phosphorus,chemistry,p-value,statistics,piano,soft,music,page,probability,math",
         contributors = "karsa-mistmere"
@@ -9143,7 +9241,7 @@ pub enum LucideGlyph {
     LetterP,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<circle cx=\"12\" cy=\"12\" r=\"8\"></circle><path d=\"M20 20L15 15\"></path>",
+        svg = "<circle cx=\"12\" cy=\"12\" r=\"8\"></circle><path d=\"m20 20-5-5\"></path>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,question,help,queue,charge,electricity,quality,rating",
         contributors = "karsa-mistmere"
@@ -9151,7 +9249,7 @@ pub enum LucideGlyph {
     LetterQ,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"m10 12 8 8\"></path><path d=\"M6 12h8a4 4 0 000-8H7a1 1 0 00-1 1v15\"></path>",
+        svg = "<path d=\"m10 12 8 8\"></path><path d=\"M6 12h8a4 4 0 0 0 0-8H7a1 1 0 0 0-1 1v15\"></path>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,registered trademark,trademark,right,reverse,gear,resistance,electricity,radius,geometry,rating,review",
         contributors = "karsa-mistmere"
@@ -9159,7 +9257,7 @@ pub enum LucideGlyph {
     LetterR,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M17 4h-7a4 4 0 000 8h4a4 4 0 010 8H6\"></path>",
+        svg = "<path d=\"M17 4h-7a4 4 0 0 0 0 8h4a4 4 0 0 1 0 8H6\"></path>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,south,small,size,second,time,sulfur,chemistry,save,siemens,electricity",
         contributors = "ericfennis,johnletey,csandman,karsa-mistmere"
@@ -9167,7 +9265,7 @@ pub enum LucideGlyph {
     LetterS,
     #[cfg(feature = "text")]
     #[strum(props(
-        svg = "<path d=\"M15 14H9\"></path><path d=\"M21 3v18\"></path><path d=\"M3 3v18\"></path><path d=\"m8 16 3.45-7.64a.6.6 0 011.09.001L16 16\"></path>",
+        svg = "<path d=\"M15 14H9\"></path><path d=\"M21 3v18\"></path><path d=\"M3 3v18\"></path><path d=\"m8 16 3.45-7.64a.6.6 0 0 1 1.09.001L16 16\"></path>",
         categories = "text",
         tags = "alphabet,character,text,font,typography,tracking,kerning,design,lettering,letters,characters,formatting",
         contributors = "madebyoz"
@@ -9183,7 +9281,7 @@ pub enum LucideGlyph {
     LetterT,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M6 4v10a6 6 0 0012 0V4\"></path>",
+        svg = "<path d=\"M6 4v10a6 6 0 0 0 12 0V4\"></path>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,rack unit,server,equipment,uranium,chemistry",
         contributors = "karsa-mistmere"
@@ -9191,7 +9289,7 @@ pub enum LucideGlyph {
     LetterU,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"m6 4 5.76 15.83a.25.25 0 00.47 0L18 4\"></path>",
+        svg = "<path d=\"m6 4 5.76 15.83a.25.25 0 0 0 .47 0L18 4\"></path>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,voltage,volt,electricity,volume,victory,success,vegan,vegetarian,video",
         contributors = "karsa-mistmere"
@@ -9199,7 +9297,7 @@ pub enum LucideGlyph {
     LetterV,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"m21 4-4.79 15.82a.25.25 0 01-.471.02l-3.50-8.68a.25.25 0 00-.464 0l-3.50 8.68a.25.25 0 01-.47-.021L3 4\"></path>",
+        svg = "<path d=\"m21 4-4.79 15.82a.25.25 0 0 1-.471.02l-3.50-8.68a.25.25 0 0 0-.464 0l-3.50 8.68a.25.25 0 0 1-.47-.021L3 4\"></path>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,watt,power,west,width,measurement,tungsten,chemistry,win",
         contributors = "karsa-mistmere"
@@ -9223,7 +9321,7 @@ pub enum LucideGlyph {
     LetterY,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M6 4h11.5a.5.5 0 01.38.817L6.11 19.18a.5.5 0 00.38.817H18\"></path>",
+        svg = "<path d=\"M6 4h11.5a.5.5 0 0 1 .387.81L6.11 19.18a.5.5 0 0 0 .387.81H18\"></path>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,z-axis,axis,sleep,rest,impedance,electricity,atomic number,chemistry",
         contributors = "karsa-mistmere"
@@ -9231,7 +9329,7 @@ pub enum LucideGlyph {
     LetterZ,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M15 8H9\"></path><path d=\"M21 15.35a4 4 0 100 5.29\"></path><path d=\"M3 18h4a2 2 0 010 4H3.5a.5.5 0 01-.5-.5v-7a.5.5 0 01.5-.5H6a2 2 0 010 4\"></path><path d=\"m8 10 3.45-7.64a.6.6 0 011.09 0L16 10\"></path>",
+        svg = "<path d=\"M15 8H9\"></path><path d=\"M21 15.35a4 4 0 1 0 0 5.29\"></path><path d=\"M3 18h4a2 2 0 0 1 0 4H3.5a.5.5 0 0 1-.5-.5v-7a.5.5 0 0 1 .5-.5H6a2 2 0 0 1 0 4\"></path><path d=\"m8 10 3.45-7.64a.6.6 0 0 1 1.09 0L16 10\"></path>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,abc,alphabetical,characters,language,literacy,spelling",
         contributors = "karsa-mistmere"
@@ -9287,7 +9385,7 @@ pub enum LucideGlyph {
     Lightbulb,
     #[cfg(any(feature = "buildings", feature = "navigation", feature = "travel"))]
     #[strum(props(
-        svg = "<path d=\"M12 3V2\"></path><path d=\"M16.06 16.86 7 22l2-11V6a3 3 0 016 0v5l2 11\"></path><path d=\"m19.79 4.5.86-.5\"></path><path d=\"m19.79 13.5.86.5\"></path><path d=\"M21 9h1\"></path><path d=\"M3 9H2\"></path><path d=\"m4.20 13.5-.866.5\"></path><path d=\"M4.20 4.5 3.34 4\"></path><path d=\"M5.5 22h13\"></path><path d=\"m7.93 16.87 7.37-4.17\"></path><path d=\"M8 11h8\"></path><path d=\"M8 7h8\"></path>",
+        svg = "<path d=\"M12 3V2\"></path><path d=\"M16.06 16.86 7 22l2-11V6a3 3 0 0 1 6 0v5l2 11\"></path><path d=\"m19.79 4.5.86-.5\"></path><path d=\"m19.79 13.5.86.5\"></path><path d=\"M21 9h1\"></path><path d=\"M3 9H2\"></path><path d=\"m4.20 13.5-.866.5\"></path><path d=\"M4.20 4.5 3.34 4\"></path><path d=\"M5.5 22h13\"></path><path d=\"m7.93 16.87 7.37-4.17\"></path><path d=\"M8 11h8\"></path><path d=\"M8 7h8\"></path>",
         categories = "buildings,navigation,travel",
         tags = "lighthouse,beacon,coast,navigation,tower,sea,ocean,maritime,guide,safety,light,shine,port,marine,faro,signal,nautical,harbor,shore,light beam,wayfinding,guidance,onboarding,help,landmark",
         contributors = "xougui,karsa-mistmere"
@@ -9311,7 +9409,7 @@ pub enum LucideGlyph {
     LineDotLeftHorizontal,
     #[cfg(any(feature = "development", feature = "navigation"))]
     #[strum(props(
-        svg = "<path d=\"M 3 12 L 15 12\"></path><circle cx=\"18\" cy=\"12\" r=\"3\"></circle>",
+        svg = "<path d=\"M3 12h12\"></path><circle cx=\"18\" cy=\"12\" r=\"3\"></circle>",
         categories = "development,navigation",
         tags = "direction,movement,horizontal,rightward,rightwards,east,code,version control,waypoint,stop,station,last,end",
         contributors = "colebemis,ericfennis,johnletey,nathan-de-pachtere"
@@ -9327,7 +9425,7 @@ pub enum LucideGlyph {
     LineDotTopVertical,
     #[cfg(feature = "text")]
     #[strum(props(
-        svg = "<path d=\"M15 14H9\"></path><path d=\"M21 21H3\"></path><path d=\"M21 3H3\"></path><path d=\"m8 16 3.45-7.64a.6.6 0 011.09.001L16 16\"></path>",
+        svg = "<path d=\"M15 14H9\"></path><path d=\"M21 21H3\"></path><path d=\"M21 3H3\"></path><path d=\"m8 16 3.45-7.64a.6.6 0 0 1 1.09.001L16 16\"></path>",
         categories = "text",
         tags = "alphabet,character,text,font,typography,leading,letters,characters,spacing,paragraph,formatting,editor,readability,typesetting",
         contributors = "madebyoz"
@@ -9351,7 +9449,7 @@ pub enum LucideGlyph {
     LineStyle,
     #[cfg(feature = "text")]
     #[strum(props(
-        svg = "<path d=\"m11 6 1.5-1.5a5 5 0 018.41 3.51A5 5 0 0119.5 11.5L18 13\"></path><path d=\"m13 18-1.5 1.5a5 5 0 01-8.41-3.51A5 5 0 014.5 12.5L6 11\"></path><path d=\"M17 20v2\"></path><path d=\"M2 7h2\"></path><path d=\"M20 17h2\"></path><path d=\"M7 2v2\"></path>",
+        svg = "<path d=\"m11 6 1.5-1.5a5 5 0 0 1 8.41 3.51A5 5 0 0 1 19.5 11.5L18 13\"></path><path d=\"m13 18-1.5 1.5a5 5 0 0 1-8.41-3.51A5 5 0 0 1 4.5 12.5L6 11\"></path><path d=\"M17 20v2\"></path><path d=\"M2 7h2\"></path><path d=\"M20 17h2\"></path><path d=\"M7 2v2\"></path>",
         categories = "text",
         tags = "chain,url,www,http,https,website,hyperlink,web address,unlink,unchain",
         contributors = "ericfennis,csandman,karsa-mistmere"
@@ -9383,7 +9481,7 @@ pub enum LucideGlyph {
     LinkHorizontal,
     #[cfg(feature = "text")]
     #[strum(props(
-        svg = "<path d=\"M10 13a5 5 0 007.54.54l2-2a5 5 0 00-7.07-7.07l-.72.71\"></path><path d=\"M14 11a5 5 0 00-7.54-.54l-2 2a5 5 0 007.07 7.07l.71-.71\"></path>",
+        svg = "<path d=\"M10 13a5 5 0 0 0 7.54.54l2-2a5 5 0 0 0-7.07-7.07l-.72.71\"></path><path d=\"M14 11a5 5 0 0 0-7.54-.54l-2 2a5 5 0 0 0 7.07 7.07l.71-.71\"></path>",
         categories = "text",
         tags = "chain,url,www,http,https,website,hyperlink,web address",
         contributors = "colebemis,csandman,ericfennis"
@@ -9391,7 +9489,7 @@ pub enum LucideGlyph {
     LinkInterlocked,
     #[cfg(feature = "text")]
     #[strum(props(
-        svg = "<path d=\"M11.32 5.67 12.5 4.5a5 5 0 018.41 3.51A5 5 0 0119.5 11.5l-1.17 1.17\"></path><path d=\"m13 18-1.5 1.5a5 5 0 01-8.41-3.51A5 5 0 014.5 12.5L6 11\"></path><path d=\"M14.82 9.17 15 9\"></path><path d=\"m2 2 20 20\"></path><path d=\"m9 15 3-3\"></path>",
+        svg = "<path d=\"M11.32 5.67 12.5 4.5a5 5 0 0 1 8.41 3.51A5 5 0 0 1 19.5 11.5l-1.17 1.17\"></path><path d=\"m13 18-1.5 1.5a5 5 0 0 1-8.41-3.51A5 5 0 0 1 4.5 12.5L6 11\"></path><path d=\"M14.82 9.17 15 9\"></path><path d=\"m2 2 20 20\"></path><path d=\"m9 15 3-3\"></path>",
         categories = "text",
         tags = "chain,url,www,http,https,website,hyperlink,web address,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,unlink,unchain",
         contributors = "hzhang2048,halcyon-past,karsa-mistmere"
@@ -9399,7 +9497,7 @@ pub enum LucideGlyph {
     LinkOff,
     #[cfg(feature = "text")]
     #[strum(props(
-        svg = "<path d=\"m11 6 1.5-1.5a5 5 0 018.41 3.51A5 5 0 0119.5 11.5L18 13\"></path><path d=\"m13 18-1.5 1.5a5 5 0 01-8.41-3.51A5 5 0 014.5 12.5L6 11\"></path><path d=\"m9 15 6-6\"></path>",
+        svg = "<path d=\"m11 6 1.5-1.5a5 5 0 0 1 8.41 3.51A5 5 0 0 1 19.5 11.5L18 13\"></path><path d=\"m13 18-1.5 1.5a5 5 0 0 1-8.41-3.51A5 5 0 0 1 4.5 12.5L6 11\"></path><path d=\"m9 15 6-6\"></path>",
         categories = "text",
         tags = "chain,url,www,http,https,website,hyperlink,web address",
         contributors = "hzhang2048,halcyon-past,karsa-mistmere"
@@ -9615,7 +9713,7 @@ pub enum LucideGlyph {
     LoaderCircle,
     #[cfg(feature = "cursors")]
     #[strum(props(
-        svg = "<path d=\"M17 3.34A5 5 0 1112 12a5 5 0 10-5 8.66\"></path><path d=\"M22 12a5 5 0 01-10 0 5 5 0 00-10 0\"></path><path d=\"M7 3.34A5 5 0 1112 12a5 5 0 105 8.66\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
+        svg = "<path d=\"M17 3.34A5 5 0 1 1 12 12a5 5 0 1 0-5 8.66\"></path><path d=\"M22 12a5 5 0 0 1-10 0 5 5 0 0 0-10 0\"></path><path d=\"M7 3.34A5 5 0 1 1 12 12a5 5 0 1 0 5 8.66\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
         categories = "cursors",
         tags = "loading,wait,busy,progress,spinner,spinning,throbber,beach ball,frozen,freeze",
         contributors = "danielbayley,jguddas"
@@ -9756,7 +9854,7 @@ pub enum LucideGlyph {
         feature = "communication"
     ))]
     #[strum(props(
-        svg = "<path d=\"M17 15.5v1.7l1 .625\"></path><path d=\"m22 7-2.24 1.43\"></path><path d=\"M22 9.51V6a2 2 0 00-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2h4.51\"></path><path d=\"M9.62 11.84 2 7\"></path><circle cx=\"17\" cy=\"17\" r=\"5\"></circle>",
+        svg = "<path d=\"M17 15.5v1.7l1 .625\"></path><path d=\"m22 7-2.24 1.43\"></path><path d=\"M22 9.51V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4.51\"></path><path d=\"M9.62 11.84 2 7\"></path><circle cx=\"17\" cy=\"17\" r=\"5\"></circle>",
         categories = "mail,time,notifications,communication",
         tags = "email,message,letter,unread,clock,time,hour,minute,second,timestamp,timer,duration,interval,frequency,schedule,deadline,pending,delayed,watch,history,scheduled,send later,delivery,reminder,outgoing",
         contributors = "colebemis,karsa-mistmere,ericfennis"
@@ -9788,7 +9886,7 @@ pub enum LucideGlyph {
     MailMinus,
     #[cfg(feature = "mail")]
     #[strum(props(
-        svg = "<path d=\"M21.2 8.4c.5.38.8.97.8 1.6v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V10a2 2 0 0 1 .8-1.6l8-6a2 2 0 0 1 2.4 0l8 6Z\"></path><path d=\"m22 10-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 10\"></path>",
+        svg = "<path d=\"M21.2 8.4c.5.38.8.97.8 1.6v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V10a2 2 0 0 1 .8-1.6l8-6a2 2 0 0 1 2.4 0z\"></path><path d=\"m22 10-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 10\"></path>",
         categories = "mail",
         tags = "email,message,letter,unread,read",
         contributors = "karsa-mistmere,jguddas"
@@ -9796,7 +9894,7 @@ pub enum LucideGlyph {
     MailOpen,
     #[cfg(feature = "mail")]
     #[strum(props(
-        svg = "<path d=\"M15.36 17.63a2 2 0 00-.506.85l-.837 2.87a.5.5 0 00.62.62l2.87-.837a2 2 0 00.85-.506l3.01-3.00a1 1 0 10-3.00-3.00z\"></path><path d=\"M22 10.38V6a2 2 0 00-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2h6.25\"></path><path d=\"m22 7-8.99 5.72a2 2 0 01-2.00 0L2 7\"></path>",
+        svg = "<path d=\"M15.36 17.63a2 2 0 0 0-.506.85l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506l3.01-3.00a1 1 0 1 0-3.00-3.00z\"></path><path d=\"M22 10.38V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6.25\"></path><path d=\"m22 7-8.99 5.72a2 2 0 0 1-2.00 0L2 7\"></path>",
         categories = "mail",
         tags = "email,message,letter,unread,edit,modify,update,revise,amend,create,change,write,writer,writing,pencil,compose,draft,author,annotate,comment,note,draw,sketch,doodle,rename,customize,reply",
         contributors = "colebemis,karsa-mistmere,ericfennis,jguddas,jennieboops"
@@ -9812,7 +9910,7 @@ pub enum LucideGlyph {
     MailPlus,
     #[cfg(feature = "mail")]
     #[strum(props(
-        svg = "<path d=\"M22 10.35V6a2 2 0 00-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2h12.3\"></path><path d=\"m22 7-8.97 5.7a2 2 0 01-2.06 0L2 7\"></path><path d=\"M20 18.5c.5-1 2-1 2-2.5a2 2 0 00-2-2 2.5 2.5 0 00-2 1\"></path><path d=\"M20 22h.01\"></path>",
+        svg = "<path d=\"M22 10.35V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12.3\"></path><path d=\"m22 7-8.97 5.7a2 2 0 0 1-2.06 0L2 7\"></path><path d=\"M20 18.5c.5-1 2-1 2-2.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1\"></path><path d=\"M20 22h.01\"></path>",
         categories = "mail",
         tags = "email,message,letter,unread,help,assistance,support,guide,tutorial,manual,faq,hint,query,unknown,unidentified,unspecified,uncertain,unsure,doubt,undetermined,missing,to be determined,mystery,question,question mark,?,quiz,inquiry,enquiry,ask,punctuation,symbol,delivery,undelivered",
         contributors = "karsa-mistmere"
@@ -9820,7 +9918,7 @@ pub enum LucideGlyph {
     MailQuestionMark,
     #[cfg(feature = "mail")]
     #[strum(props(
-        svg = "<path d=\"M22 12.5V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h7.5\"></path><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"></path><path d=\"M18 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z\"></path><circle cx=\"18\" cy=\"18\" r=\"3\"></circle><path d=\"m22 22-1.5-1.5\"></path>",
+        svg = "<path d=\"M22 12.5V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h7.5\"></path><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"></path><path d=\"M18 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6\"></path><circle cx=\"18\" cy=\"18\" r=\"3\"></circle><path d=\"m22 22-1.5-1.5\"></path>",
         categories = "mail",
         tags = "email,message,letter,unread,search,magnifier,scan,scanning,browsing,finding,find,lookup,query,locate,explore,discover,browse,inspect,examine,investigate,magnifying glass,lens,zoom,inspection,visual search,loupe",
         contributors = "karsa-mistmere"
@@ -9828,7 +9926,7 @@ pub enum LucideGlyph {
     MailSearch,
     #[cfg(any(feature = "mail", feature = "communication"))]
     #[strum(props(
-        svg = "<path d=\"M21.31 14.03a.5.5 0 01.64.647l-2.75 7a.5.5 0 01-.928.01l-1.01-2.42a1 1 0 00-.54-.54l-2.42-1.00a.5.5 0 01.00-.927z\"></path><path d=\"M22 10V6a2 2 0 00-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2h6.93\"></path><path d=\"m22 7-8.97 5.7a2 2 0 01-2.06 0L2 7\"></path>",
+        svg = "<path d=\"M21.31 14.03a.5.5 0 0 1 .649.64l-2.75 7a.5.5 0 0 1-.928.01l-1.01-2.42a1 1 0 0 0-.54-.54l-2.42-1.00a.5.5 0 0 1 .008-.927z\"></path><path d=\"M22 10V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6.93\"></path><path d=\"m22 7-8.97 5.7a2 2 0 0 1-2.06 0L2 7\"></path>",
         categories = "mail,communication",
         tags = "email,message,letter,unread,send,resend,retry,invite,invitation,outgoing,outbox,submit,delivery,dispatch",
         contributors = "colebemis,karsa-mistmere,ericfennis,jguddas"
@@ -9852,7 +9950,7 @@ pub enum LucideGlyph {
     Mail,
     #[cfg(feature = "mail")]
     #[strum(props(
-        svg = "<path d=\"M22 17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9.5C2 7 4 5 6.5 5H18c2.2 0 4 1.8 4 4v8Z\"></path><polyline points=\"15,9 18,9 18,11\"></polyline><path d=\"M6.5 5C9 5 11 7 11 9.5V17a2 2 0 0 1-2 2\"></path><line x1=\"6\" x2=\"7\" y1=\"10\" y2=\"10\"></line>",
+        svg = "<path d=\"M22 17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9.5C2 7 4 5 6.5 5H18c2.2 0 4 1.8 4 4z\"></path><polyline points=\"15,9 18,9 18,11\"></polyline><path d=\"M6.5 5C9 5 11 7 11 9.5V17a2 2 0 0 1-2 2\"></path><line x1=\"6\" x2=\"7\" y1=\"10\" y2=\"10\"></line>",
         categories = "mail",
         tags = "emails,messages,letters,mailing list,newsletter",
         contributors = "danielbayley,karsa-mistmere,ericfennis"
@@ -9868,7 +9966,7 @@ pub enum LucideGlyph {
     Mails,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"m17 6 3-3\"></path><path d=\"M7 22a4 4 0 01-2.62-7.02A2 2 0 005 13.38V10a8 8 0 1116 0A12 12 0 019 22z\"></path>",
+        svg = "<path d=\"m17 6 3-3\"></path><path d=\"M7 22a4 4 0 0 1-2.62-7.02A2 2 0 0 0 5 13.38V10a8 8 0 1 1 16 0A12 12 0 0 1 9 22z\"></path>",
         categories = "food-beverage",
         tags = "fruit,food,tropical,summer,exotic,healthy,ripe,yellow,juice,smoothie,snack,produce",
         contributors = "Prsenapati09,rrod497"
@@ -9892,7 +9990,7 @@ pub enum LucideGlyph {
     MapPinCheckInside,
     #[cfg(any(feature = "navigation", feature = "travel"))]
     #[strum(props(
-        svg = "<path d=\"M19.43 12.93c.357-.967.57-1.95.57-2.93a8 8 0 0 0-16 0c0 4.99 5.53 10.19 7.39 11.79a1 1 0 0 0 1.20 0 32.19 32.19 0 0 0 .813-.728\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle><path d=\"m16 18 2 2 4-4\"></path>",
+        svg = "<path d=\"M19.43 12.93c.357-.967.57-1.95.57-2.93a8 8 0 0 0-16 0c0 4.99 5.53 10.19 7.39 11.79a1 1 0 0 0 1.20 0 32 32 0 0 0 .813-.728\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle><path d=\"m16 18 2 2 4-4\"></path>",
         categories = "navigation,travel",
         tags = "location,waypoint,marker,drop,checkmark,done,completed,finished,successful,confirmed,verified,validated,approved,accepted,correct,valid,ticked,task,todo,selected,okay,ok,enabled,added",
         contributors = "karsa-mistmere,colebemis,csandman,ericfennis"
@@ -9948,7 +10046,7 @@ pub enum LucideGlyph {
     MapPinPlusInside,
     #[cfg(any(feature = "navigation", feature = "travel"))]
     #[strum(props(
-        svg = "<path d=\"M19.91 11.10A7.29 7.29 0 0 0 20 10a8 8 0 0 0-16 0c0 4.99 5.53 10.19 7.39 11.79a1 1 0 0 0 1.20 0 32 32 0 0 0 .824-.738\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle><path d=\"M16 18h6\"></path><path d=\"M19 15v6\"></path>",
+        svg = "<path d=\"M19.91 11.10A7 7 0 0 0 20 10a8 8 0 0 0-16 0c0 4.99 5.53 10.19 7.39 11.79a1 1 0 0 0 1.20 0 32 32 0 0 0 .824-.738\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle><path d=\"M16 18h6\"></path><path d=\"M19 15v6\"></path>",
         categories = "navigation,travel",
         tags = "location,waypoint,marker,drop,plus,add,new,create,+,increase,increment,extra,insert,addition,added",
         contributors = "karsa-mistmere,colebemis,csandman,ericfennis"
@@ -9956,7 +10054,7 @@ pub enum LucideGlyph {
     MapPinPlus,
     #[cfg(any(feature = "navigation", feature = "travel"))]
     #[strum(props(
-        svg = "<path d=\"M 12.24 21.96 a 1 1 0 0 1 -0.84 -0.17 C 9.53 20.19 4 14.99 4 10 a 8 8 0 0 1 16 0 C 20 10.42 19.96 10.84 19.88 11.26\"></path><path d=\"m22 22-1.88-1.88\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle><circle cx=\"18\" cy=\"18\" r=\"3\"></circle>",
+        svg = "<path d=\"M12.24 21.96a1 1 0 0 1-.849-.17C9.53 20.19 4 14.99 4 10a8 8 0 0 1 16 0q-.001.63-.112 1.26\"></path><path d=\"m22 22-1.88-1.88\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle><circle cx=\"18\" cy=\"18\" r=\"3\"></circle>",
         categories = "navigation,travel",
         tags = "location,waypoint,marker,drop,search,magnifier,scan,scanning,browsing,finding,find,lookup,query,locate,explore,discover,browse,inspect,examine,investigate,magnifying glass,lens,zoom,inspection,visual search,loupe,navigation,travel",
         contributors = "colebemis,karsa-mistmere,ericfennis,csandman,TonySullivan"
@@ -9972,7 +10070,7 @@ pub enum LucideGlyph {
     MapPinXInside,
     #[cfg(any(feature = "navigation", feature = "travel"))]
     #[strum(props(
-        svg = "<path d=\"M19.75 11.90A7.78 7.78 0 0 0 20 10a8 8 0 0 0-16 0c0 4.99 5.53 10.19 7.39 11.79a1 1 0 0 0 1.20 0 19 19 0 0 0 .09-.077\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle><path d=\"m21.5 15.5-5 5\"></path><path d=\"m21.5 20.5-5-5\"></path>",
+        svg = "<path d=\"M19.75 11.90A7.8 7.8 0 0 0 20 10a8 8 0 0 0-16 0c0 4.99 5.53 10.19 7.39 11.79a1 1 0 0 0 1.20 0l.09-.077\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle><path d=\"m21.5 15.5-5 5\"></path><path d=\"m21.5 20.5-5-5\"></path>",
         categories = "navigation,travel",
         tags = "location,waypoint,marker,drop,x,remove,delete,cancel,clear,close,discard,dismiss,erase,abort,reject,canceled,cancelled,cancellation,cross,times,ex,×,deny,decline,refuse,disabled,failed,unavailable,error",
         contributors = "karsa-mistmere,colebemis,csandman,ericfennis"
@@ -9988,7 +10086,7 @@ pub enum LucideGlyph {
     MapPin,
     #[cfg(any(feature = "navigation", feature = "travel"))]
     #[strum(props(
-        svg = "<path d=\"M18 8c0 3.61-3.86 7.42-5.39 8.79a1 1 0 01-1.21 0C9.87 15.42 6 11.61 6 8a6 6 0 0112 0\"></path><path d=\"M4.47 15h-.197a1 1 0 00-.969.75l-1.09 4.35a1.5 1.5 0 001.44 1.89L20.34 22a1.5 1.5 0 001.44-1.89l-1.09-4.35a1 1 0 00-.969-.753h-.197\"></path><circle cx=\"12\" cy=\"8\" r=\"2\"></circle>",
+        svg = "<path d=\"M18 8c0 3.61-3.86 7.42-5.39 8.79a1 1 0 0 1-1.21 0C9.87 15.42 6 11.61 6 8a6 6 0 0 1 12 0\"></path><path d=\"M4.47 15h-.197a1 1 0 0 0-.969.75l-1.09 4.35a1.5 1.5 0 0 0 1.44 1.89L20.34 22a1.5 1.5 0 0 0 1.44-1.89l-1.09-4.35a1 1 0 0 0-.969-.753h-.197\"></path><circle cx=\"12\" cy=\"8\" r=\"2\"></circle>",
         categories = "navigation,travel",
         tags = "location,waypoint,marker,drop",
         contributors = "danielbayley,karsa-mistmere,jguddas"
@@ -10180,7 +10278,7 @@ pub enum LucideGlyph {
     MessageCircleCode,
     #[cfg(any(feature = "social", feature = "communication"))]
     #[strum(props(
-        svg = "<path d=\"M10.1 2.18a10 10 0 013.8 0\"></path><path d=\"M13.9 21.81a10 10 0 01-3.8 0\"></path><path d=\"M17.60 3.72a10 10 0 012.69 2.7\"></path><path d=\"M2.18 13.9a10 10 0 010-3.8\"></path><path d=\"M20.28 17.61a10 10 0 01-2.7 2.69\"></path><path d=\"M21.81 10.1a10 10 0 010 3.8\"></path><path d=\"M3.72 6.39a10 10 0 012.7-2.69\"></path><path d=\"m6.16 21.11-2.90.85a1 1 0 01-1.23-1.16l.965-2.98\"></path><path d=\"m16 9-5.5 5.5L8 12\"></path>",
+        svg = "<path d=\"M10.1 2.18a10 10 0 0 1 3.8 0\"></path><path d=\"M13.9 21.81a10 10 0 0 1-3.8 0\"></path><path d=\"M17.60 3.72a10 10 0 0 1 2.69 2.7\"></path><path d=\"M2.18 13.9a10 10 0 0 1 0-3.8\"></path><path d=\"M20.28 17.61a10 10 0 0 1-2.7 2.69\"></path><path d=\"M21.81 10.1a10 10 0 0 1 0 3.8\"></path><path d=\"M3.72 6.39a10 10 0 0 1 2.7-2.69\"></path><path d=\"m6.16 21.11-2.90.85a1 1 0 0 1-1.23-1.16l.965-2.98\"></path><path d=\"m16 9-5.5 5.5L8 12\"></path>",
         categories = "social,communication",
         tags = "comment,chat,conversation,dialog,feedback,speech bubble,dashed,dotted,broken line,draft,checkmark,done,completed,finished,successful,confirmed,verified,validated,approved,accepted,correct,valid,ticked,task,todo,selected,okay,ok,enabled,pending,provisional,verification,confirmation,status,approval,moderate,resolved",
         contributors = "colebemis,csandman,ericfennis,jguddas,karsa-mistmere,aliyasirnac"
@@ -10240,7 +10338,7 @@ pub enum LucideGlyph {
     MessageCirclePlus,
     #[cfg(any(feature = "social", feature = "communication"))]
     #[strum(props(
-        svg = "<path d=\"M2.99 16.34a2 2 0 0 1 .094 1.16l-1.06 3.29a1 1 0 0 0 1.23 1.16l3.41-.998a2 2 0 0 1 1.09.092 10 10 0 1 0-4.77-4.71\"></path><path d=\"M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5\"></path><path d=\"M12 17h.01\"></path>",
+        svg = "<path d=\"M2.99 16.34a2 2 0 0 1 .094 1.16l-1.06 3.29a1 1 0 0 0 1.23 1.16l3.41-.998a2 2 0 0 1 1.09.092 10 10 0 1 0-4.77-4.71\"></path><path d=\"M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5\"></path><path d=\"M12 17h.01\"></path>",
         categories = "social,communication",
         tags = "comment,chat,conversation,dialog,feedback,speech bubble,help,assistance,support,guide,tutorial,manual,faq,hint,query,unknown,unidentified,unspecified,uncertain,unsure,doubt,undetermined,missing,to be determined,mystery,question,question mark,?,quiz,inquiry,enquiry,ask,punctuation,symbol",
         contributors = "danielbayley,jguddas,karsa-mistmere"
@@ -10248,7 +10346,7 @@ pub enum LucideGlyph {
     MessageCircleQuestionMark,
     #[cfg(any(feature = "social", feature = "communication"))]
     #[strum(props(
-        svg = "<path d=\"M2.99 16.34a2 2 0 01.09 1.16l-1.06 3.29a1 1 0 001.23 1.16l3.41-.998a2 2 0 011.09.092 10 10 0 10-4.77-4.71\"></path><path d=\"M8 12h6a2 2 0 012 2v1\"></path><path d=\"m11 15-3-3 3-3\"></path>",
+        svg = "<path d=\"M2.99 16.34a2 2 0 0 1 .094 1.16l-1.06 3.29a1 1 0 0 0 1.23 1.16l3.41-.998a2 2 0 0 1 1.09.092 10 10 0 1 0-4.77-4.71\"></path><path d=\"M8 12h6a2 2 0 0 1 2 2v1\"></path><path d=\"m11 15-3-3 3-3\"></path>",
         categories = "social,communication",
         tags = "comment,chat,conversation,dialog,feedback,speech bubble,reply,response",
         contributors = "danielbayley,jguddas,karsa-mistmere"
@@ -10256,7 +10354,7 @@ pub enum LucideGlyph {
     MessageCircleReply,
     #[cfg(any(feature = "social", feature = "communication"))]
     #[strum(props(
-        svg = "<path d=\"M3.08 17.50a2 2 0 00-.094-1.16 10 10 0 114.77 4.71 2 2 0 00-1.09-.092l-3.41.998a1 1 0 01-1.23-1.16z\"></path><path d=\"M8 12h9\"></path><path d=\"M8 16h5\"></path><path d=\"M8 8h7\"></path>",
+        svg = "<path d=\"M3.08 17.50a2 2 0 0 0-.094-1.16 10 10 0 1 1 4.77 4.71 2 2 0 0 0-1.09-.092l-3.41.998a1 1 0 0 1-1.23-1.16z\"></path><path d=\"M8 12h9\"></path><path d=\"M8 16h5\"></path><path d=\"M8 8h7\"></path>",
         categories = "social,communication",
         tags = "comment,chat,conversation,dialog,feedback,speech bubble,text,typography,typesetting,formatting,writing,lines,paragraph,speech,bubble,sms,texting,messaging,dm,discussion,thread,transcript,written,support,chatbot",
         contributors = "colebemis,csandman,ericfennis,jguddas,karsa-mistmere"
@@ -10389,7 +10487,7 @@ pub enum LucideGlyph {
     MessageSquareQuote,
     #[cfg(any(feature = "social", feature = "communication"))]
     #[strum(props(
-        svg = "<path d=\"M22 17a2 2 0 01-2 2H6.82a2 2 0 00-1.41.586l-2.20 2.20A.7.7 0 012 21.28V5a2 2 0 012-2h16a2 2 0 012 2z\"></path><path d=\"M16 14v-1a2 2 0 00-2-2H8\"></path><path d=\"m11 8-3 3 3 3\"></path>",
+        svg = "<path d=\"M22 17a2 2 0 0 1-2 2H6.82a2 2 0 0 0-1.41.586l-2.20 2.20A.7.7 0 0 1 2 21.28V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z\"></path><path d=\"M16 14v-1a2 2 0 0 0-2-2H8\"></path><path d=\"m11 8-3 3 3 3\"></path>",
         categories = "social,communication",
         tags = "comment,chat,conversation,dialog,feedback,speech bubble,reply,response",
         contributors = "danielbayley,karsa-mistmere"
@@ -10429,7 +10527,7 @@ pub enum LucideGlyph {
     MessageSquare,
     #[cfg(any(feature = "social", feature = "communication"))]
     #[strum(props(
-        svg = "<path d=\"M19.95 10.05a7 7 0 011.41 7.87 1 1 0 00-.058.78l.675 2.08a1 1 0 01-1.23 1.16l-2.15-.631a1 1 0 00-.745.06 7 7 0 01-7.79-1.44\"></path><path d=\"M2.69 12.70a1 1 0 00-.058-.785 7 7 0 113.51 3.47 1 1 0 00-.744-.061l-2.15.63a1 1 0 01-1.23-1.16z\"></path>",
+        svg = "<path d=\"M19.95 10.05a7 7 0 0 1 1.41 7.87 1 1 0 0 0-.058.78l.675 2.08a1 1 0 0 1-1.23 1.16l-2.15-.631a1 1 0 0 0-.745.06 7 7 0 0 1-7.79-1.44\"></path><path d=\"M2.69 12.70a1 1 0 0 0-.058-.785 7 7 0 1 1 3.51 3.47 1 1 0 0 0-.744-.061l-2.15.63a1 1 0 0 1-1.23-1.16z\"></path>",
         categories = "social,communication",
         tags = "comment,chat,conversation,dialog,feedback,speech bubbles,copy,multiple,discussion,interview,debate,group,group chat,threads,unread,bubble,messaging",
         contributors = "colebemis,csandman,ericfennis,jguddas,karsa-mistmere,Mirazstudio-offical"
@@ -10474,7 +10572,7 @@ pub enum LucideGlyph {
         feature = "connectivity"
     ))]
     #[strum(props(
-        svg = "<path d=\"M12 17v4\"></path><path d=\"M18 11a6 6 0 00-3-5.19\"></path><path d=\"M2 11a10 10 0 015-8.66\"></path><path d=\"M22 11a10 10 0 00-5-8.66\"></path><path d=\"M6 11a6 6 0 013-5.19\"></path><path d=\"M9 21h6\"></path><rect height=\"8\" rx=\"2\" width=\"4\" x=\"10\" y=\"9\"></rect>",
+        svg = "<path d=\"M12 17v4\"></path><path d=\"M18 11a6 6 0 0 0-3-5.19\"></path><path d=\"M2 11a10 10 0 0 1 5-8.66\"></path><path d=\"M22 11a10 10 0 0 0-5-8.66\"></path><path d=\"M6 11a6 6 0 0 1 3-5.19\"></path><path d=\"M9 21h6\"></path><rect height=\"8\" rx=\"2\" width=\"4\" x=\"10\" y=\"9\"></rect>",
         categories = "devices,communication,multimedia,connectivity",
         tags = "record,sound,listen,radio,podcast,microphone,audio,broadcast,signal,wireless,airwaves,talk,voice,speech,stream,live,voice chat,push to talk,transmission",
         contributors = "karsa-mistmere,jguddas"
@@ -10482,7 +10580,7 @@ pub enum LucideGlyph {
     MicSignal,
     #[cfg(any(feature = "devices", feature = "multimedia"))]
     #[strum(props(
-        svg = "<path d=\"m11 7.60-5.99 8.19a1 1 0 0 0 .1 1.29l.817.81a1 1 0 0 0 1.31.087L15.09 12\"></path><path d=\"M16.5 21.17C15.5 20.5 14.37 20 13 20c-2.05 0-3.92 2.35-6 2-2.07-.356-2.77-3.36-1.5-4.5\"></path><circle cx=\"16\" cy=\"7\" r=\"5\"></circle>",
+        svg = "<path d=\"m11 7.60-5.99 8.19a1 1 0 0 0 .1 1.29l.817.81a1 1 0 0 0 1.31.087L15.09 12\"></path><path d=\"M16.5 21.17C15.5 20.5 14.37 20 13 20c-2.05 0-3.92 2.35-6 2s-2.77-3.36-1.5-4.5\"></path><circle cx=\"16\" cy=\"7\" r=\"5\"></circle>",
         categories = "devices,multimedia",
         tags = "record,sound,listen,radio,podcast,microphone,lyrics,voice,music,karaoke,singing",
         contributors = "jguddas"
@@ -10522,7 +10620,7 @@ pub enum LucideGlyph {
     Microwave,
     #[cfg(any(feature = "multimedia", feature = "connectivity", feature = "devices"))]
     #[strum(props(
-        svg = "<path d=\"M12 18h.01\"></path><path d=\"M15 2.45V5a1 1 0 01-1 1h-4a1 1 0 01-1-1V2.45\"></path><path d=\"M16 16h.01\"></path><path d=\"M18 12h.01\"></path><path d=\"M6 12h.01\"></path><path d=\"M8 16h.01\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
+        svg = "<path d=\"M12 18h.01\"></path><path d=\"M15 2.45V5a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1V2.45\"></path><path d=\"M16 16h.01\"></path><path d=\"M18 12h.01\"></path><path d=\"M6 12h.01\"></path><path d=\"M8 16h.01\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
         categories = "multimedia,connectivity,devices",
         tags = "musical instrument digital interface,port,connector,socket,jack,din,5-pin,audio,music,synthesizer,keyboard,controller,interface,input,output,io",
         contributors = "simoncoudeville,karsa-mistmere"
@@ -10594,7 +10692,7 @@ pub enum LucideGlyph {
     MirrorRound,
     #[cfg(any(feature = "connectivity", feature = "devices"))]
     #[strum(props(
-        svg = "<path d=\"M12 17v4\"></path><path d=\"M18 10h-2.31a1 1 0 00-.932.64l-.787 2.03a.5.5 0 01-.932 0l-2.06-5.34a.5.5 0 00-.932 0l-.787 2.03a1 1 0 01-.932.63H6\"></path><path d=\"M8 21h8\"></path><rect height=\"14\" rx=\"2\" width=\"20\" x=\"2\" y=\"3\"></rect>",
+        svg = "<path d=\"M12 17v4\"></path><path d=\"M18 10h-2.31a1 1 0 0 0-.932.64l-.787 2.03a.5.5 0 0 1-.932 0l-2.06-5.34a.5.5 0 0 0-.932 0l-.787 2.03a1 1 0 0 1-.932.63H6\"></path><path d=\"M8 21h8\"></path><rect height=\"14\" rx=\"2\" width=\"20\" x=\"2\" y=\"3\"></rect>",
         categories = "connectivity,devices",
         tags = "tv,computer,desktop,screen,display,external display,screen sharing,virtual machine,vm,pulse,action,motion,movement,exercise,fitness,healthcare,heart rate monitor,vital signs,vitals,emergency room,er,intensive care,hospital,defibrillator,earthquake,seismic,magnitude,richter scale,aftershock,tremor,shockwave,audio,waveform,synthesizer,synthesiser,music,heartbeat,health,performance,diagnostics,metrics,telemetry,network,observability,uptime,server,infrastructure,resource usage,system status,real-time,monitoring,dashboard",
         contributors = "colebemis,ericfennis,danielbayley,jguddas,karsa-mistmere"
@@ -10658,7 +10756,7 @@ pub enum LucideGlyph {
     MonitorPause,
     #[cfg(any(feature = "devices", feature = "development", feature = "gaming"))]
     #[strum(props(
-        svg = "<path d=\"M10 15H4a2 2 0 01-2-2V7a2 2 0 012-2h6\"></path><path d=\"M10 19H5\"></path><path d=\"M14 11h8\"></path><path d=\"M14 7h8\"></path><path d=\"M18 17h.01\"></path><path d=\"M9 19v-4\"></path><rect height=\"18\" rx=\"1\" width=\"8\" x=\"14\" y=\"3\"></rect>",
+        svg = "<path d=\"M10 15H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6\"></path><path d=\"M10 19H5\"></path><path d=\"M14 11h8\"></path><path d=\"M14 7h8\"></path><path d=\"M18 17h.01\"></path><path d=\"M9 19v-4\"></path><rect height=\"18\" rx=\"1\" width=\"8\" x=\"14\" y=\"3\"></rect>",
         categories = "devices,development,gaming",
         tags = "tv,computer,desktop,screen,display,external display,screen sharing,virtual machine,vm,personal computer,chassis,workstation,tower,hardware,setup,gaming",
         contributors = "colebemis,ericfennis,danielbayley,jguddas,karsa-mistmere"
@@ -10674,7 +10772,7 @@ pub enum LucideGlyph {
     MonitorPlay,
     #[cfg(feature = "devices")]
     #[strum(props(
-        svg = "<path d=\"M10 14v4\"></path><path d=\"M18 5a2 2 0 00-2-2H4a2 2 0 00-2 2v7a2 2 0 002 2h7\"></path><path d=\"M7 18h4\"></path><rect height=\"12\" rx=\"2\" width=\"7\" x=\"15\" y=\"9\"></rect>",
+        svg = "<path d=\"M10 14v4\"></path><path d=\"M18 5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h7\"></path><path d=\"M7 18h4\"></path><rect height=\"12\" rx=\"2\" width=\"7\" x=\"15\" y=\"9\"></rect>",
         categories = "devices",
         tags = "tv,computer,desktop,screen,display,external display,screen sharing,virtual machine,vm,phone,cellphone,device,mobile,touchscreen,portable,responsive,screens,sync,cast",
         contributors = "badraxas,karsa-mistmere,jguddas,ericfennis"
@@ -10738,7 +10836,7 @@ pub enum LucideGlyph {
     Moon,
     #[cfg(any(feature = "home", feature = "tools"))]
     #[strum(props(
-        svg = "<path d=\"M10 22a3 3 0 01-3-3\"></path><path d=\"M10 22c2.76 0 5-1.79 5-4-4.42 0-4.08-5-8.5-5a4.50 4.50 0 000 9z\"></path><path d=\"M10 3H8\"></path><path d=\"M12.5 11.5 22 2\"></path><path d=\"M20 13v4\"></path><path d=\"M22 15h-4\"></path><path d=\"M4 5v4\"></path><path d=\"M6 7H2\"></path><path d=\"m6.98 13.02 2.66-2.66a1.21 1.21 0 011.71 0l2.29 2.28a1.21 1.21 0 010 1.71l-2.08 2.08\"></path><path d=\"M9 2v2\"></path>",
+        svg = "<path d=\"M10 22a3 3 0 0 1-3-3\"></path><path d=\"M10 22c2.76 0 5-1.79 5-4-4.42 0-4.08-5-8.5-5a4.50 4.50 0 0 0 0 9z\"></path><path d=\"M10 3H8\"></path><path d=\"M12.5 11.5 22 2\"></path><path d=\"M20 13v4\"></path><path d=\"M22 15h-4\"></path><path d=\"M4 5v4\"></path><path d=\"M6 7H2\"></path><path d=\"m6.98 13.02 2.66-2.66a1.21 1.21 0 0 1 1.71 0l2.29 2.28a1.21 1.21 0 0 1 0 1.71l-2.08 2.08\"></path><path d=\"M9 2v2\"></path>",
         categories = "home,tools",
         tags = "cleaning,sweeping,scrubbing,housekeeping,hygiene,sanitation,chores,swab,tidy,floor,janitor,maintenance,wash,wipe,spotless,pristine,disinfect,sparkle,magic,ai,stars,glitter,shimmer,twinkle,shine,shiny,enchantment,polish,sanitize,artificial intelligence,smart,assistant,automation,generate,enhancement",
         contributors = "karsa-mistmere"
@@ -10746,7 +10844,7 @@ pub enum LucideGlyph {
     MopSparkles,
     #[cfg(any(feature = "home", feature = "tools"))]
     #[strum(props(
-        svg = "<path d=\"M10 22c2.76 0 5-1.79 5-4-4.42 0-4.08-5-8.5-5a1 1 0 100 9za3 3 0 01-3-3\"></path><path d=\"M12.5 11.5 22 2\"></path><path d=\"m6.98 13.02 2.66-2.66a1.21 1.21 0 011.71 0l2.29 2.28a1.21 1.21 0 010 1.71l-2.08 2.08\"></path>",
+        svg = "<path d=\"M10 22c2.76 0 5-1.79 5-4-4.42 0-4.08-5-8.5-5a1 1 0 1 0 0 9za3 3 0 0 1-3-3\"></path><path d=\"M12.5 11.5 22 2\"></path><path d=\"m6.98 13.02 2.66-2.66a1.21 1.21 0 0 1 1.71 0l2.29 2.28a1.21 1.21 0 0 1 0 1.71l-2.08 2.08\"></path>",
         categories = "home,tools",
         tags = "cleaning,sweeping,scrubbing,housekeeping,hygiene,sanitation,chores,swab,tidy,floor,janitor,maintenance,wash,wipe,spotless,pristine,disinfect",
         contributors = "karsa-mistmere"
@@ -10762,7 +10860,7 @@ pub enum LucideGlyph {
     Moped,
     #[cfg(any(feature = "buildings", feature = "navigation", feature = "travel"))]
     #[strum(props(
-        svg = "<path d=\"M12.26 2a2 2 0 003.46 2\"></path><path d=\"M14 5 L14 8\"></path><path d=\"M16 22v-3a2 2 0 00-4 0v3\"></path><path d=\"M21 13c-.662-1.49-1.66-2.75-2.9-3.63C16.82 8.47 15.42 8 14 8s-2.82.47-4.1 1.37C8.66 10.24 7.66 11.50 7 13z\"></path><path d=\"M3 9h4\"></path><path d=\"M7 22V6a5 5 0 00-2-4 5 5 0 00-2 4v14a2 2 0 002 2h14a2 2 0 002-2v-7\"></path>",
+        svg = "<path d=\"M12.26 2a2 2 0 0 0 3.46 2\"></path><path d=\"M14 5v3\"></path><path d=\"M16 22v-3a2 2 0 0 0-4 0v3\"></path><path d=\"M21 13c-.662-1.49-1.66-2.75-2.9-3.63C16.82 8.47 15.42 8 14 8s-2.82.47-4.1 1.37C8.66 10.24 7.66 11.50 7 13z\"></path><path d=\"M3 9h4\"></path><path d=\"M7 22V6a5 5 0 0 0-2-4 5 5 0 0 0-2 4v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7\"></path>",
         categories = "buildings,navigation,travel",
         tags = "mosque,masjid,islam,muslim,ramadan,eid,prayer,worship,building,minaret,dome,architecture,faith,religion,holy,sacred,landmark,community,spiritual,tourism,map,heritage",
         contributors = "rrod497,iskepr"
@@ -10786,7 +10884,7 @@ pub enum LucideGlyph {
     MoundShovel,
     #[cfg(feature = "nature")]
     #[strum(props(
-        svg = "<path d=\"m8 3 4 8 5-5 5 15H2L8 3z\"></path><path d=\"M4.14 15.08c2.62-1.57 5.24-1.43 7.86.42 2.74 1.94 5.49 2 8.23.19\"></path>",
+        svg = "<path d=\"m8 3 4 8 5-5 5 15H2z\"></path><path d=\"M4.14 15.08q3.93-2.35 7.86.42c2.74 1.94 5.49 2 8.23.19\"></path>",
         categories = "nature",
         tags = "alpine,climb,snow",
         contributors = "kerkeslager,ericfennis"
@@ -10794,7 +10892,7 @@ pub enum LucideGlyph {
     MountainSnow,
     #[cfg(feature = "nature")]
     #[strum(props(
-        svg = "<path d=\"m8 3 4 8 5-5 5 15H2L8 3z\"></path>",
+        svg = "<path d=\"m8 3 4 8 5-5 5 15H2z\"></path>",
         categories = "nature",
         tags = "climb,hike,rock",
         contributors = "kerkeslager,ericfennis,danielbayley,karsa-mistmere"
@@ -10818,7 +10916,7 @@ pub enum LucideGlyph {
     MouseOff,
     #[cfg(feature = "cursors")]
     #[strum(props(
-        svg = "<path d=\"m15.55 8.45 5.13 2.08a.5.5 0 0 1-.063.94l-6.12 1.58a2 2 0 0 0-1.43 1.43l-1.57 6.12a.5.5 0 0 1-.947.06L8.45 15.55\"></path><path d=\"M22 2 2 22\"></path><path d=\"m6.81 11.52-2.77-6.84a.495.49 0 0 1 .651-.651l6.84 2.77\"></path>",
+        svg = "<path d=\"M12.1 6.25 4.38 3.07a1 1 0 0 0-1.3 1.31l3.17 7.71\"></path><path d=\"M22 2 2 22\"></path><path d=\"m7.9 16.1 2.17 5.28a1 1 0 0 0 1.87-.04l2.03-5.58a3 3 0 0 1 1.8-1.8l5.71-2.08a1 1 0 0 0-.1-1.8L16.1 7.9\"></path>",
         categories = "cursors",
         tags = "click,select,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,pointer,mouse,cursor,arrow,navigation,selection,no-click,interaction",
         contributors = "ericfennis,csandman,domingasp,jguddas"
@@ -10826,7 +10924,7 @@ pub enum LucideGlyph {
     MousePointer2Off,
     #[cfg(feature = "cursors")]
     #[strum(props(
-        svg = "<path d=\"M4.03 4.68a.495.49 0 0 1 .651-.651l16 6.5a.5.5 0 0 1-.063.94l-6.12 1.58a2 2 0 0 0-1.43 1.43l-1.57 6.12a.5.5 0 0 1-.947.06z\"></path>",
+        svg = "<path d=\"M13.97 15.76a3 3 0 0 1 1.8-1.8l5.71-2.08a1 1 0 0 0-.1-1.8l-17-7a1 1 0 0 0-1.3 1.3l7 17a1 1 0 0 0 1.86-.04z\"></path>",
         categories = "cursors",
         tags = "click,select",
         contributors = "ericfennis,csandman"
@@ -10850,7 +10948,7 @@ pub enum LucideGlyph {
     MousePointerClick,
     #[cfg(feature = "cursors")]
     #[strum(props(
-        svg = "<path d=\"M12.58 12.58 19 19\"></path><path d=\"M3.68 3.03a.497.49 0 0 0-.651.65l6.5 15.99a.501.50 0 0 0 .947-.062l1.56-6.08a2 2 0 0 1 1.44-1.47l6.12-1.57a.5.5 0 0 0 .063-.947z\"></path>",
+        svg = "<path d=\"M12.79 14.52a3 3 0 0 1 1.73-1.73l4.98-1.92a1 1 0 0 0-.13-1.8l-15-6a1 1 0 0 0-1.3 1.3l6 15a1 1 0 0 0 1.86-.01z\"></path><path d=\"M13.47 13.47 21 21\"></path>",
         categories = "cursors",
         tags = "click,select",
         contributors = "ashygee,ericfennis"
@@ -10878,7 +10976,7 @@ pub enum LucideGlyph {
         feature = "communication"
     ))]
     #[strum(props(
-        svg = "<path d=\"M13.07 7.41a2.6 2.6 0 012.98.099c1.82 1.36 3.05 2.07 5.47 3.64a1 1 0 01.30 1.36 11.6 11.6 0 01-1.61 2.05\"></path><path d=\"M2 12a50.5 50.5 0 0010.99.99\"></path><path d=\"m2 2 20 20\"></path><path d=\"M21 11a1 1 0 011 1 51 51 0 01-3.73.61\"></path><path d=\"M7.69 7.69c-1.7 1.24-2.92 1.96-5.23 3.46a1 1 0 00-.307 1.36 11.6 11.6 0 0014.76 4.38\"></path>",
+        svg = "<path d=\"M13.07 7.41a2.6 2.6 0 0 1 2.98.099c1.82 1.36 3.05 2.07 5.47 3.64a1 1 0 0 1 .308 1.36 11.6 11.6 0 0 1-1.61 2.05\"></path><path d=\"M2 12a50.5 50.5 0 0 0 10.99.99\"></path><path d=\"m2 2 20 20\"></path><path d=\"M21 11a1 1 0 0 1 1 1 51 51 0 0 1-3.73.61\"></path><path d=\"M7.69 7.69c-1.7 1.24-2.92 1.96-5.23 3.46a1 1 0 0 0-.307 1.36 11.6 11.6 0 0 0 14.76 4.38\"></path>",
         categories = "medical,accessibility,communication",
         tags = "speech,voice,talk,speaking,taste,tasting,flavor,palate,tongue,gustatory,oral,dental,expression,communication,accessibility,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,mute,silence,speechless,taste loss,flavor loss,ageusia,tasteless",
         contributors = "juliansolimando,karsa-mistmere"
@@ -10890,7 +10988,7 @@ pub enum LucideGlyph {
         feature = "communication"
     ))]
     #[strum(props(
-        svg = "<path d=\"M2 12a50.5 50.5 0 0020 0 1 1 0 00-1-1\"></path><path d=\"M2.45 11.15a1 1 0 00-.307 1.36 11.59 11.59 0 0019.7 0 1 1 0 00-.308-1.36c-2.42-1.56-3.65-2.28-5.47-3.64a2.6 2.6 0 00-3.37.208 1 1 0 01-1.38 0 2.62 2.62 0 00-3.37-.208c-1.83 1.36-3.05 2.07-5.48 3.64\"></path>",
+        svg = "<path d=\"M2 12a50.5 50.5 0 0 0 20 0 1 1 0 0 0-1-1\"></path><path d=\"M2.45 11.15a1 1 0 0 0-.307 1.36 11.59 11.59 0 0 0 19.7 0 1 1 0 0 0-.308-1.36c-2.42-1.56-3.65-2.28-5.47-3.64a2.6 2.6 0 0 0-3.37.208 1 1 0 0 1-1.38 0 2.62 2.62 0 0 0-3.37-.208c-1.83 1.36-3.05 2.07-5.48 3.64\"></path>",
         categories = "medical,accessibility,communication",
         tags = "speech,voice,talk,speaking,taste,tasting,flavor,palate,tongue,gustatory,oral,dental,expression,communication,accessibility",
         contributors = "juliansolimando,karsa-mistmere"
@@ -10922,7 +11020,7 @@ pub enum LucideGlyph {
     MoveDiagonal,
     #[cfg(any(feature = "arrows", feature = "cursors"))]
     #[strum(props(
-        svg = "<path d=\"M11 19H5V13\"></path><path d=\"M19 5L5 19\"></path>",
+        svg = "<path d=\"M11 19H5v-6\"></path><path d=\"M19 5 5 19\"></path>",
         categories = "arrows,cursors",
         tags = "arrows,direction,movement,diagonal,southwest,south-west,south west",
         contributors = "siarie,ericfennis,karsa-mistmere,jonas-hoebenreich"
@@ -10930,7 +11028,7 @@ pub enum LucideGlyph {
     MoveDownLeft,
     #[cfg(any(feature = "arrows", feature = "cursors"))]
     #[strum(props(
-        svg = "<path d=\"M19 13V19H13\"></path><path d=\"M5 5L19 19\"></path>",
+        svg = "<path d=\"M19 13v6h-6\"></path><path d=\"m5 5 14 14\"></path>",
         categories = "arrows,cursors",
         tags = "arrows,direction,movement,diagonal,southeast,south-east,south east",
         contributors = "jonas-hoebenreich"
@@ -10938,7 +11036,7 @@ pub enum LucideGlyph {
     MoveDownRight,
     #[cfg(feature = "arrows")]
     #[strum(props(
-        svg = "<path d=\"M8 18L12 22L16 18\"></path><path d=\"M12 2V22\"></path>",
+        svg = "<path d=\"m8 18 4 4 4-4\"></path><path d=\"M12 2v20\"></path>",
         categories = "arrows",
         tags = "arrows,direction,movement,vertical,downward,downwards,south,descend,page down",
         contributors = "jonas-hoebenreich"
@@ -10954,7 +11052,7 @@ pub enum LucideGlyph {
     MoveHorizontal,
     #[cfg(feature = "arrows")]
     #[strum(props(
-        svg = "<path d=\"M6 8L2 12L6 16\"></path><path d=\"M2 12H22\"></path>",
+        svg = "<path d=\"m6 8-4 4 4 4\"></path><path d=\"M2 12h20\"></path>",
         categories = "arrows",
         tags = "arrows,direction,movement,horizontal,leftward,leftwards,west,back",
         contributors = "jonas-hoebenreich"
@@ -10962,7 +11060,7 @@ pub enum LucideGlyph {
     MoveLeft,
     #[cfg(feature = "arrows")]
     #[strum(props(
-        svg = "<path d=\"M18 8L22 12L18 16\"></path><path d=\"M2 12H22\"></path>",
+        svg = "<path d=\"m18 8 4 4-4 4\"></path><path d=\"M2 12h20\"></path>",
         categories = "arrows",
         tags = "arrows,direction,movement,horizontal,rightward,rightwards,east,trend flat",
         contributors = "jonas-hoebenreich"
@@ -10970,7 +11068,7 @@ pub enum LucideGlyph {
     MoveRight,
     #[cfg(any(feature = "arrows", feature = "cursors"))]
     #[strum(props(
-        svg = "<path d=\"M5 11V5H11\"></path><path d=\"M5 5L19 19\"></path>",
+        svg = "<path d=\"M5 11V5h6\"></path><path d=\"m5 5 14 14\"></path>",
         categories = "arrows,cursors",
         tags = "arrows,direction,movement,diagonal,northwest,north-west,north west",
         contributors = "jonas-hoebenreich"
@@ -10978,7 +11076,7 @@ pub enum LucideGlyph {
     MoveUpLeft,
     #[cfg(any(feature = "arrows", feature = "cursors"))]
     #[strum(props(
-        svg = "<path d=\"M13 5H19V11\"></path><path d=\"M19 5L5 19\"></path>",
+        svg = "<path d=\"M13 5h6v6\"></path><path d=\"M19 5 5 19\"></path>",
         categories = "arrows,cursors",
         tags = "arrows,direction,movement,diagonal,northeast,north-east,north east",
         contributors = "jonas-hoebenreich"
@@ -10986,7 +11084,7 @@ pub enum LucideGlyph {
     MoveUpRight,
     #[cfg(feature = "arrows")]
     #[strum(props(
-        svg = "<path d=\"M8 6L12 2L16 6\"></path><path d=\"M12 2V22\"></path>",
+        svg = "<path d=\"m8 6 4-4 4 4\"></path><path d=\"M12 2v20\"></path>",
         categories = "arrows",
         tags = "arrows,direction,movement,vertical,upward,upwards,north,ascend,page up",
         contributors = "jonas-hoebenreich"
@@ -11010,23 +11108,7 @@ pub enum LucideGlyph {
     Move,
     #[cfg(feature = "navigation")]
     #[strum(props(
-        svg = "<path d=\"M9.31 9.31 5 21l7-4 7 4-1.17-3.17\"></path><path d=\"M14.53 8.88 12 2l-1.17 3.17\"></path><line x1=\"2\" x2=\"22\" y1=\"2\" y2=\"22\"></line>",
-        categories = "navigation",
-        tags = "location,travel,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line",
-        contributors = "karsa-mistmere,ericfennis"
-    ))]
-    Navigation2Off,
-    #[cfg(feature = "navigation")]
-    #[strum(props(
-        svg = "<polygon points=\"12 2 19 21 12 17 5 21 12 2\"></polygon>",
-        categories = "navigation",
-        tags = "location,travel",
-        contributors = "colebemis"
-    ))]
-    Navigation2,
-    #[cfg(feature = "navigation")]
-    #[strum(props(
-        svg = "<path d=\"M8.43 8.43 3 11l8 2 2 8 2.57-5.43\"></path><path d=\"M17.39 11.73 22 2l-9.73 4.61\"></path><line x1=\"2\" x2=\"22\" y1=\"2\" y2=\"22\"></line>",
+        svg = "<path d=\"m11.9 6.25 7.72-3.18a1 1 0 0 1 1.3 1.31l-3.17 7.71\"></path><path d=\"m16.1 16.1-2.17 5.28a1 1 0 0 1-1.87-.04l-2.03-5.58a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8L7.9 7.9\"></path><path d=\"m2 2 20 20\"></path>",
         categories = "navigation",
         tags = "location,travel,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line",
         contributors = "karsa-mistmere,ericfennis"
@@ -11034,7 +11116,23 @@ pub enum LucideGlyph {
     NavigationOff,
     #[cfg(feature = "navigation")]
     #[strum(props(
-        svg = "<polygon points=\"3 11 22 2 13 21 11 13 3 11\"></polygon>",
+        svg = "<path d=\"m10.26 4.6.81-1.98a1 1 0 0 1 1.86 0l3.25 7.9\"></path><path d=\"m2 2 20 20\"></path><path d=\"M20 19.97a1 1 0 0 1-1.43.93l-5.28-2.5a3 3 0 0 0-2.58 0l-5.28 2.5a1 1 0 0 1-1.36-1.28L8.61 8.61\"></path>",
+        categories = "navigation",
+        tags = "location,travel,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line",
+        contributors = "karsa-mistmere,ericfennis"
+    ))]
+    NavigationVerticalOff,
+    #[cfg(feature = "navigation")]
+    #[strum(props(
+        svg = "<path d=\"M5.43 20.9a1 1 0 0 1-1.36-1.28l7-17a1 1 0 0 1 1.85 0l7 17a1 1 0 0 1-1.35 1.28l-5.28-2.5a3 3 0 0 0-2.58 0z\"></path>",
+        categories = "navigation",
+        tags = "location,travel",
+        contributors = "colebemis"
+    ))]
+    NavigationVertical,
+    #[cfg(feature = "navigation")]
+    #[strum(props(
+        svg = "<path d=\"M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z\"></path>",
         categories = "navigation",
         tags = "location,travel",
         contributors = "colebemis"
@@ -11074,7 +11172,7 @@ pub enum LucideGlyph {
     Nfc,
     #[cfg(feature = "finance")]
     #[strum(props(
-        svg = "<path d=\"M4 10h16\"></path><path d=\"M4 14h16\"></path><path d=\"M6 20V4.25a.25.25 0 01.45-.143l11.09 15.78a.25.25 0 00.45-.144V4\"></path>",
+        svg = "<path d=\"M4 10h16\"></path><path d=\"M4 14h16\"></path><path d=\"M6 20V4.25a.25.25 0 0 1 .455-.143l11.09 15.78a.25.25 0 0 0 .455-.144V4\"></path>",
         categories = "finance",
         tags = "currency,money,cash,banknote,funds,finance,payment,balance,transaction,bill,invoice,receipt,fee,subscription,price,cost,amount,revenue,income,expense,banking,exchange,financial,economy,pricing,prices,monetization,nigeria,nigerian,ngn",
         contributors = "karsa-mistmere,adebimpeomolaso"
@@ -11146,7 +11244,7 @@ pub enum LucideGlyph {
     NotepadText,
     #[cfg(any(feature = "letters_digits", feature = "text", feature = "math"))]
     #[strum(props(
-        svg = "<path d=\"m10 4 2.6-1.95a.25.25 0 01.4.2V10\"></path><path d=\"M16 14.53A4 4 0 0118 14a2 2 0 010 4 2 2 0 010 4 4 4 0 01-2-.535\"></path><path d=\"M8 22H4.5a.5.5 0 01-.5-.5c0-2.68 4-2.93 4-5.5a2 2 0 00-2-2 2.5 2.5 0 00-2 1\"></path>",
+        svg = "<path d=\"m10 4 2.6-1.95a.25.25 0 0 1 .4.2V10\"></path><path d=\"M16 14.53A4 4 0 0 1 18 14a2 2 0 0 1 0 4 2 2 0 0 1 0 4 4 4 0 0 1-2-.535\"></path><path d=\"M8 22H4.5a.5.5 0 0 1-.5-.5c0-2.68 4-2.93 4-5.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1\"></path>",
         categories = "letters-digits,text,math",
         tags = "digit,number,numeral,numeric,numerical,123,digits,counting,quantity,math,sequence,integer",
         contributors = "karsa-mistmere"
@@ -11154,7 +11252,7 @@ pub enum LucideGlyph {
     Numbers,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M11.86 11.86a.88.88 0 01-.488.25c-1.78.28-3.54-.17-4.88-.62 0 1.27-.229 3.57-.653 5.34a10 10 0 01-.417 1.36c-.21.52-.82.55-1.17.12a10 10 0 01.67-13.39\"></path><path d=\"M12.14 6.48a27.4 27.4 0 004.70-.638L20 9a7.23 7.23 0 011.70 7.05\"></path><path d=\"m2 2 20 20\"></path><path d=\"M20.70 20.70A1 1 0 0120 21h-1c-1.06 0-1.64.242-2.48.552A7.2 7.2 0 019.00 20l-3.15-3.15\"></path><path d=\"M8.35 2.7a10 10 0 019.97 1.56c.43.35.4.97-.12 1.17a10 10 0 01-1.36.417\"></path>",
+        svg = "<path d=\"M11.86 11.86a.88.88 0 0 1-.488.25c-1.78.28-3.54-.17-4.88-.62 0 1.27-.229 3.57-.653 5.34a10 10 0 0 1-.417 1.36c-.21.52-.82.55-1.17.12a10 10 0 0 1 .677-13.39\"></path><path d=\"M12.14 6.48a27.4 27.4 0 0 0 4.70-.638L20 9a7.23 7.23 0 0 1 1.70 7.05\"></path><path d=\"m2 2 20 20\"></path><path d=\"M20.70 20.70A1 1 0 0 1 20 21h-1c-1.06 0-1.64.242-2.48.552A7.2 7.2 0 0 1 9.00 20l-3.15-3.15\"></path><path d=\"M8.35 2.7a10 10 0 0 1 9.97 1.56c.43.35.4.97-.12 1.17a10 10 0 0 1-1.36.417\"></path>",
         categories = "food-beverage",
         tags = "hazelnut,acorn,food,diet,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,allergy,intolerance",
         contributors = "karsa-mistmere,ericfennis"
@@ -11162,7 +11260,7 @@ pub enum LucideGlyph {
     NutOff,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M16.84 5.84 20 9a7.23 7.23 0 011.55 7.51C21.24 17.35 21 17.93 21 19v1a1 1 0 01-1 1h-1c-1.06 0-1.64.242-2.48.552A7.2 7.2 0 019.00 20l-3.15-3.15\"></path><path d=\"M18.21 5.43c-1.71.69-5.07 1.07-6.71 1.07.46 1.38.91 2.74.61 4.88a.88.88 0 01-.73.74c-1.78.28-3.54-.17-4.88-.62 0 1.64-.38 5-1.07 6.71-.21.52-.82.55-1.17.12A10 10 0 0118.33 4.26c.43.35.4.97-.12 1.17\"></path><path d=\"M4.93 4.93 3 3a.7.7 0 010-1\"></path>",
+        svg = "<path d=\"M16.84 5.84 20 9a7.23 7.23 0 0 1 1.55 7.51C21.24 17.35 21 17.93 21 19v1a1 1 0 0 1-1 1h-1c-1.06 0-1.64.242-2.48.552A7.2 7.2 0 0 1 9.00 20l-3.15-3.15\"></path><path d=\"M18.21 5.43c-1.71.69-5.07 1.07-6.71 1.07.46 1.38.91 2.74.61 4.88a.88.88 0 0 1-.73.74c-1.78.28-3.54-.17-4.88-.62 0 1.64-.38 5-1.07 6.71-.21.52-.82.55-1.17.12A10 10 0 0 1 18.33 4.26c.43.35.4.97-.12 1.17\"></path><path d=\"M4.93 4.93 3 3a.7.7 0 0 1 0-1\"></path>",
         categories = "food-beverage",
         tags = "hazelnut,acorn,food,diet",
         contributors = "karsa-mistmere"
@@ -11263,7 +11361,7 @@ pub enum LucideGlyph {
     Package2,
     #[cfg(any(feature = "files", feature = "development", feature = "logistics"))]
     #[strum(props(
-        svg = "<path d=\"M12 15.34V12l8.71-5\"></path><path d=\"m17 22-3-3 3-3\"></path><path d=\"M21 15V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4\"></path><path d=\"M22 22v-1a2 2 0 00-2-2h-6\"></path><path d=\"M3.29 7 12 12\"></path><path d=\"m7.5 4.27 9 5.15\"></path>",
+        svg = "<path d=\"M12 15.34V12l8.71-5\"></path><path d=\"m17 22-3-3 3-3\"></path><path d=\"M21 15V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4\"></path><path d=\"M22 22v-1a2 2 0 0 0-2-2h-6\"></path><path d=\"M3.29 7 12 12\"></path><path d=\"m7.5 4.27 9 5.15\"></path>",
         categories = "files,development,logistics",
         tags = "box,container,storage,sealed,delivery,undelivered,unopened,packed,archive,zip,module,shipping,recipient,inventory,logistics,tracking,order,product,direction,movement,horizontal,leftward,leftwards,west,diagonal,northwest,north-west,north west,shipment,move,framed,returned,back,send back,refund,exchange,reverse,revert,undo,return,parcel,return shipping,reverse logistics,restocking,return merchandise authorization,rma",
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere,danielbayley,jguddas,sezze,thanakritju"
@@ -11287,7 +11385,7 @@ pub enum LucideGlyph {
     PackageMinus,
     #[cfg(any(feature = "files", feature = "development", feature = "logistics"))]
     #[strum(props(
-        svg = "<path d=\"M12 22v-9\"></path><path d=\"M15.17 2.21a1.67 1.67 0 0 1 1.63 0L21 4.57a1.93 1.93 0 0 1 0 3.36L8.82 14.79a1.65 1.65 0 0 1-1.64 0L3 12.43a1.93 1.93 0 0 1 0-3.36z\"></path><path d=\"M20 13v3.87a2.06 2.06 0 0 1-1.11 1.83l-6 3.08a1.93 1.93 0 0 1-1.78 0l-6-3.08A2.06 2.06 0 0 1 4 16.87V13\"></path><path d=\"M21 12.43a1.93 1.93 0 0 0 0-3.36L8.83 2.2a1.64 1.64 0 0 0-1.63 0L3 4.57a1.93 1.93 0 0 0 0 3.36l12.18 6.86a1.63 1.63 0 0 0 1.63 0z\"></path>",
+        svg = "<path d=\"M12 22v-9\"></path><path d=\"M15.17 2.21a1.67 1.67 0 0 1 1.63 0L21 4.57a1.93 1.93 0 0 1 0 3.36L8.82 14.79a1.66 1.66 0 0 1-1.64 0L3 12.43a1.93 1.93 0 0 1 0-3.36z\"></path><path d=\"M20 13v3.87a2.06 2.06 0 0 1-1.11 1.83l-6 3.08a1.93 1.93 0 0 1-1.78 0l-6-3.08A2.06 2.06 0 0 1 4 16.87V13\"></path><path d=\"M21 12.43a1.93 1.93 0 0 0 0-3.36L8.83 2.2a1.64 1.64 0 0 0-1.63 0L3 4.57a1.93 1.93 0 0 0 0 3.36l12.18 6.86a1.64 1.64 0 0 0 1.63 0z\"></path>",
         categories = "files,development,logistics",
         tags = "box,container,storage,unpack,unarchive,unzip,opened,delivered",
         contributors = "karsa-mistmere,ericfennis"
@@ -11311,7 +11409,7 @@ pub enum LucideGlyph {
     PackagePlus,
     #[cfg(any(feature = "files", feature = "development", feature = "logistics"))]
     #[strum(props(
-        svg = "<path d=\"M12 22V12l8.71-5\"></path><path d=\"M21 10.34V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2.33-1.33\"></path><path d=\"M3.29 7 12 12\"></path><path d=\"m7.5 4.27 9 5.15\"></path><path d=\"M19 18.5c.5-1 2-1 2-2.5a2 2 0 00-2-2 2.5 2.5 0 00-2 1\"></path><path d=\"M19 22h.01\"></path>",
+        svg = "<path d=\"M12 22V12l8.71-5\"></path><path d=\"M21 10.34V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2.33-1.33\"></path><path d=\"M3.29 7 12 12\"></path><path d=\"m7.5 4.27 9 5.15\"></path><path d=\"M19 18.5c.5-1 2-1 2-2.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1\"></path><path d=\"M19 22h.01\"></path>",
         categories = "files,development,logistics",
         tags = "box,container,storage,sealed,delivery,undelivered,unopened,packed,archive,zip,module,shipping,recipient,inventory,logistics,tracking,order,product,help,assistance,support,guide,tutorial,manual,faq,hint,query,unknown,unidentified,unspecified,uncertain,unsure,doubt,undetermined,missing,to be determined,mystery,question,question mark,?,quiz,inquiry,enquiry,ask,punctuation,symbol,unresolved,placeholder,pending,lost,dependency",
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere,danielbayley,jguddas,sezze"
@@ -11579,7 +11677,7 @@ pub enum LucideGlyph {
     PanelsTopLeft,
     #[cfg(any(feature = "food_beverage", feature = "shopping"))]
     #[strum(props(
-        svg = "<path d=\"M5.36 3.84C4 6 3 9.65 3 12.65V19a2 2 0 002 2h14a2 2 0 002-2v-5c0-2.33-1.81-4.66-2.62-7.00\"></path><path d=\"M7 3h11.37a2 2 0 011.78 1.10l.723 1.44A1 1 0 0119.99 7h-8.52a2 2 0 01-1.78-1.10L8.79 4.10a2 2 0 10-3.57 1.78l2.26 4.52A5 5 0 018 12.65V21\"></path>",
+        svg = "<path d=\"M5.36 3.84C4 6 3 9.65 3 12.65V19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5c0-2.33-1.81-4.66-2.62-7.00\"></path><path d=\"M7 3h11.37a2 2 0 0 1 1.78 1.10l.723 1.44A1 1 0 0 1 19.99 7h-8.52a2 2 0 0 1-1.78-1.10L8.79 4.10a2 2 0 1 0-3.57 1.78l2.26 4.52A5 5 0 0 1 8 12.65V21\"></path>",
         categories = "food-beverage,shopping",
         tags = "storage,package,lunch,takeout,eco-friendly,kraft,retail,doggy bag",
         contributors = "jamiemlaw,karsa-mistmere,jguddas,EthanHazel,congemcd,dkast"
@@ -11627,7 +11725,7 @@ pub enum LucideGlyph {
     ParkingMeter,
     #[cfg(feature = "emoji")]
     #[strum(props(
-        svg = "<path d=\"M10 2.01a3 3 0 01.83 3.21\"></path><path d=\"M14.53 8.84c0-.798.37-1.59 1.75-1.59 1.12 0 1.85-.515 1.85-1.68C18.15 2.94 20.6 2 22 2\"></path><path d=\"M15 2h.01\"></path><path d=\"M21 16h.01\"></path><path d=\"M22 11.76a3 3 0 00-4.24.247\"></path><path d=\"M22 7h.01\"></path><path d=\"M3.82 15.82 8.13 20.13\"></path><path d=\"m5.46 11.46 7.00 7\"></path><path d=\"M6 3h.01\"></path><path d=\"M6.59 8.46a1 1 0 011.58-.249l7.59 7.45a1 1 0 01-.341 1.64l-12.13 4.68A1 1 0 012 20.71L6.54 8.57z\"></path>",
+        svg = "<path d=\"M10 2.01a3 3 0 0 1 .836 3.21\"></path><path d=\"M14.53 8.84c0-.798.37-1.59 1.75-1.59 1.12 0 1.85-.515 1.85-1.68C18.15 2.94 20.6 2 22 2\"></path><path d=\"M15 2h.01\"></path><path d=\"M21 16h.01\"></path><path d=\"M22 11.76a3 3 0 0 0-4.24.247\"></path><path d=\"M22 7h.01\"></path><path d=\"M3.82 15.82 8.13 20.13\"></path><path d=\"m5.46 11.46 7.00 7\"></path><path d=\"M6 3h.01\"></path><path d=\"M6.59 8.46a1 1 0 0 1 1.58-.249l7.59 7.45a1 1 0 0 1-.341 1.64l-12.13 4.68A1 1 0 0 1 2 20.71L6.54 8.57z\"></path>",
         categories = "emoji",
         tags = "emoji,congratulations,celebration,party,tada,🎉,🎊,excitement,exciting,excites,confetti,welcome",
         contributors = "karsa-mistmere"
@@ -11643,7 +11741,7 @@ pub enum LucideGlyph {
     Pause,
     #[cfg(feature = "animals")]
     #[strum(props(
-        svg = "<circle cx=\"11\" cy=\"4\" r=\"2\"></circle><circle cx=\"18\" cy=\"8\" r=\"2\"></circle><circle cx=\"20\" cy=\"16\" r=\"2\"></circle><path d=\"M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.04Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z\"></path>",
+        svg = "<circle cx=\"11\" cy=\"4\" r=\"2\"></circle><circle cx=\"18\" cy=\"8\" r=\"2\"></circle><circle cx=\"20\" cy=\"16\" r=\"2\"></circle><path d=\"M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.04q-.64-2.06-2.7-2.70A3.5 3.5 0 0 1 5.5 10Z\"></path>",
         categories = "animals",
         tags = "pets,vets,veterinarian,domesticated,cat,dog,bear",
         contributors = "danielbayley"
@@ -11675,7 +11773,7 @@ pub enum LucideGlyph {
     PenOff,
     #[cfg(any(feature = "design", feature = "cursors"))]
     #[strum(props(
-        svg = "<path d=\"m18 13-.654-4.73a4 4 0 00-2.75-3.26l-9.16-2.9a2 2 0 00-2.01.493l-.82.81a2 2 0 00-.492 2.01l2.9 9.16a4 4 0 003.26 2.75L13 18\"></path><path d=\"M18.64 12.35a1.20 1.20 0 011.70 0l1.29 1.29a1.20 1.20 0 010 1.70l-6.29 6.29a1.20 1.20 0 01-1.70 0l-1.29-1.29a1.20 1.20 0 010-1.70z\"></path><path d=\"m3 3 6.58 6.58\"></path><circle cx=\"11\" cy=\"11\" r=\"2\"></circle>",
+        svg = "<path d=\"m18 13-.654-4.73a4 4 0 0 0-2.75-3.26l-9.16-2.9a2 2 0 0 0-2.01.493l-.82.81a2 2 0 0 0-.492 2.01l2.9 9.16a4 4 0 0 0 3.26 2.75L13 18\"></path><path d=\"M18.64 12.35a1.20 1.20 0 0 1 1.70 0l1.29 1.29a1.20 1.20 0 0 1 0 1.70l-6.29 6.29a1.20 1.20 0 0 1-1.70 0l-1.29-1.29a1.20 1.20 0 0 1 0-1.70z\"></path><path d=\"m3 3 6.58 6.58\"></path><circle cx=\"11\" cy=\"11\" r=\"2\"></circle>",
         categories = "design,cursors",
         tags = "vector,drawing,path",
         contributors = "ashygee,mittalyashu,ericfennis,jguddas"
@@ -11773,7 +11871,7 @@ pub enum LucideGlyph {
     Percent,
     #[cfg(feature = "shopping")]
     #[strum(props(
-        svg = "<path d=\"M 5 22 H 11.07\"></path><path d=\"M15 5 C 23 4 23.32 12.67 20 14.53\"></path><path d=\"M15.80 10.30 C 14.77 9.46 14 8.49 14 7\"></path><path d=\"M2 2h.01\"></path><path d=\"M2 7h.01\"></path><path d=\"M5 4.5h.01\"></path><path d=\"M8.12 22 A 8 8 0 0 1 4 15 3 3 0 0 1 4.87 12.87C 6.87 10.87 10 10 10 7\"></path><circle cx=\"18\" cy=\"18\" r=\"4\"></circle><rect height=\"5\" rx=\"1\" width=\"6\" x=\"9\" y=\"2\"></rect>",
+        svg = "<path d=\"M5 22h6.07\"></path><path d=\"M15 5c8-1 8.32 7.67 5 9.53\"></path><path d=\"M15.80 10.30C14.77 9.46 14 8.49 14 7\"></path><path d=\"M2 2h.01\"></path><path d=\"M2 7h.01\"></path><path d=\"M5 4.5h.01\"></path><path d=\"M8.12 22A8 8 0 0 1 4 15a3 3 0 0 1 .879-2.12C6.87 10.87 10 10 10 7\"></path><circle cx=\"18\" cy=\"18\" r=\"4\"></circle><rect height=\"5\" rx=\"1\" width=\"6\" x=\"9\" y=\"2\"></rect>",
         categories = "shopping",
         tags = "eau de parfum,eau de toilette,essence,aftershave,cologne,aroma,fragrance,smell,scent,bouquet,gift,duty free,spray,puff,atomizer,mist,beauty,skincare,cosmetics",
         contributors = "rrod497"
@@ -11781,12 +11879,140 @@ pub enum LucideGlyph {
     PerfumeBottle,
     #[cfg(any(feature = "accessibility", feature = "people"))]
     #[strum(props(
-        svg = "<circle cx=\"12\" cy=\"5\" r=\"1\"></circle><path d=\"m9 20 3-6 3 6\"></path><path d=\"m6 8 6 2 6-2\"></path><path d=\"M12 10v4\"></path>",
+        svg = "<path d=\"M12 8v6\"></path><path d=\"m16 21-.59-1.27A32.6 32.6 0 0 0 12 14a32.6 32.6 0 0 0-3.41 5.73L8 21\"></path><path d=\"M5 6s3.5 2 7 2 7-2 7-2\"></path><circle cx=\"12\" cy=\"4\" fill=\"currentColor\" r=\"1\"></circle>",
         categories = "accessibility,people",
-        tags = "people,human,accessibility,stick figure",
-        contributors = "mittalyashu,ericfennis"
+        tags = "people,human,body,stick figure,accessibility,inclusion,universal,stretching,posture,balance,anatomy,measurements",
+        contributors = "mittalyashu,ericfennis,karsa-mistmere"
     ))]
-    PersonStanding,
+    PersonArmsSpread,
+    #[cfg(any(feature = "transportation", feature = "people", feature = "sports"))]
+    #[strum(props(
+        svg = "<path d=\"M12 17.5v-2.67a2 2 0 0 0-.586-1.41l-2.00-2.00a.5.5 0 0 1 .053-.754l3.11-2.33a.5.5 0 0 1 .716.12l1.11 1.67a2 2 0 0 0 1.66.89H17\"></path><circle cx=\"16\" cy=\"5\" fill=\"currentColor\" r=\"1\"></circle><circle cx=\"18.5\" cy=\"17.5\" r=\"3.5\"></circle><circle cx=\"5.5\" cy=\"17.5\" r=\"3.5\"></circle>",
+        categories = "transportation,people,sports",
+        tags = "people,human,body,stick figure,bicycle,bike,cyclist,ride,pedal,race,road race,track,velodrome,bmx,mountain bike,time trial,triathlon,olympics,athlete,commute,transport,trip,exercise,fitness,bicycling,bicyclist,biking,rider",
+        contributors = "ahtohbi4,ericfennis,Andreto,csandman,jguddas,karsa-mistmere"
+    ))]
+    PersonCycling,
+    #[cfg(any(feature = "people", feature = "navigation", feature = "travel"))]
+    #[strum(props(
+        svg = "<path d=\"M12 7v5.07\"></path><path d=\"m14 18-.097-.679A13.6 13.6 0 0 0 12 12.07a13.6 13.6 0 0 0-1.90 5.24L10 18\"></path><path d=\"M6.43 14.67C3.75 15.39 2 16.61 2 18c0 2.21 4.47 4 10 4s10-1.79 10-4c0-1.38-1.75-2.60-4.43-3.32\"></path><path d=\"M8 11s1.93-4 4-4 4 4 4 4\"></path><circle cx=\"12\" cy=\"3\" fill=\"currentColor\" r=\"1\"></circle>",
+        categories = "people,navigation,travel",
+        tags = "people,human,body,stick figure,street view,street,panorama,panoramic,360,maps,location,navigation,viewpoint,virtual tour,street-level,360-degree,immersive,exploration",
+        contributors = "mittalyashu,ericfennis,karsa-mistmere"
+    ))]
+    PersonEllipse,
+    #[cfg(any(feature = "people", feature = "medical", feature = "shopping"))]
+    #[strum(props(
+        svg = "<path d=\"m11 21-.578-1.73A26.6 26.6 0 0 0 8 14a26.6 26.6 0 0 0-2.42 5.26L5 21\"></path><path d=\"M21 12h-4\"></path><path d=\"M21 16h-2\"></path><path d=\"M21 20h-4\"></path><path d=\"M21 4h-4\"></path><path d=\"M21 8h-2\"></path><path d=\"M3 13s2.41-5 5-5 5 5 5 5\"></path><path d=\"M8 8v6\"></path><circle cx=\"8\" cy=\"4\" fill=\"currentColor\" r=\"1\"></circle>",
+        categories = "people,medical,shopping",
+        tags = "people,human,body,stick figure,measurement,stature,tall,short,growth,ruler,scale,sizing,centimeters,cm,feet,inches,bmi,anthropometry,body measurements,body mass index",
+        contributors = "mittalyashu,ericfennis,karsa-mistmere"
+    ))]
+    PersonHeight,
+    #[cfg(any(feature = "people", feature = "sports"))]
+    #[strum(props(
+        svg = "<path d=\"M14 21v-3.59a2 2 0 0 0-.857-1.64l-1.88-1.31a2 2 0 0 1-.74-2.31L12 8\"></path><path d=\"M19 11h-2.17a1 1 0 0 1-.835-.45L14.90 8.9a2 2 0 0 0-1.67-.9H9.59a2 2 0 0 0-1.48.66L6 11\"></path><path d=\"M4 19h2.35a2 2 0 0 0 1.72-.988l.58-.988\"></path><circle cx=\"13\" cy=\"4\" fill=\"currentColor\" r=\"1\"></circle>",
+        categories = "people,sports",
+        tags = "people,human,body,stick figure,run,jogging,jog,sprint,marathon,athletics,track,relay,triathlon,olympics,race,pace,exercise,fitness,cardio,athlete,runner,cross-country,endurance,road running,treadmill",
+        contributors = "ericfennis,karsa-mistmere"
+    ))]
+    PersonRunning,
+    #[cfg(any(feature = "people", feature = "transportation", feature = "medical"))]
+    #[strum(props(
+        svg = "<path d=\"M13 18h-2.95a3 3 0 0 1-2.95-2.50L6 9\"></path><path d=\"M17 21v-6a1 1 0 0 0-1-1h-4.15a1 1 0 0 1-.986-.836L10 8\"></path><circle cx=\"10\" cy=\"4\" fill=\"currentColor\" r=\"1\"></circle>",
+        categories = "people,transportation,medical",
+        tags = "people,human,body,stick figure,seated,seat,chair,rest,sedentary,posture,ergonomics,passenger,waiting,sit,sitter,occupant",
+        contributors = "ericfennis,karsa-mistmere"
+    ))]
+    PersonSitting,
+    #[cfg(any(feature = "people", feature = "sports"))]
+    #[strum(props(
+        svg = "<path d=\"m11 10-4 5\"></path><path d=\"M2 15q2.5 2 5 0t5 0 5 0 5 0\"></path><path d=\"M2 20q2.5 2 5 0t5 0 5 0 5 0\"></path><path d=\"M6 4s.17 4.70 5 6c.978.26 2.09.617 2.74 1C16.31 12.50 17 15 17 15\"></path><circle cx=\"14.91\" cy=\"6.41\" fill=\"currentColor\" r=\"1\"></circle>",
+        categories = "people,sports",
+        tags = "people,human,body,stick figure,swim,swimmer,pool,water,aquatic,freestyle,backstroke,breaststroke,butterfly,medley,open water,triathlon,olympics,laps,exercise,fitness",
+        contributors = "ericfennis,karsa-mistmere"
+    ))]
+    PersonSwimming,
+    #[cfg(any(
+        feature = "people",
+        feature = "accessibility",
+        feature = "transportation"
+    ))]
+    #[strum(props(
+        svg = "<path d=\"m12 21-1.79-5.06a2 2 0 0 0-.693-.937l-1.56-1.16a1 1 0 0 1-.4-.893L8 8\"></path><path d=\"m21 21-6-9h-1.39a2 2 0 0 1-1.69-.94l-1.32-2.12A2 2 0 0 0 8.89 8H7.38a2 2 0 0 0-.743.14l-1.43.575a2 2 0 0 0-1.04.962L3 12\"></path><path d=\"m3 21 2.03-1.64a2 2 0 0 0 .696-1.12l.384-1.73\"></path><circle cx=\"9\" cy=\"4\" fill=\"currentColor\" r=\"1\"></circle>",
+        categories = "people,accessibility,transportation",
+        tags = "people,human,body,stick figure,white cane,blind,blindness,low vision,visual impairment,accessibility,orientation,mobility,independence,pedestrian,tactile,guidance,mobility aid,wayfinding,vision loss,visually impaired",
+        contributors = "ericfennis,karsa-mistmere"
+    ))]
+    PersonWalkingCane,
+    #[cfg(any(
+        feature = "people",
+        feature = "travel",
+        feature = "accessibility",
+        feature = "medical"
+    ))]
+    #[strum(props(
+        svg = "<path d=\"m15 21-1.77-4.11a2 2 0 0 0-.694-.85l-2.27-1.58a2 2 0 0 1-.74-2.31L11 8\"></path><path d=\"M19 21v-9\"></path><path d=\"m4 21 2.42-1.62a2 2 0 0 0 .788-1.03l.442-1.32\"></path><path d=\"m5 12 1.16-2.32a2 2 0 0 1 1.04-.962l1.43-.575A2 2 0 0 1 9.38 8h2.37a2 2 0 0 1 1.78 1.10l1.03 2.07a2 2 0 0 0 1.30 1.04L19 13\"></path><circle cx=\"12\" cy=\"4\" fill=\"currentColor\" r=\"1\"></circle>",
+        categories = "people,travel,accessibility,medical",
+        tags = "people,human,body,stick figure,cane,support,balance,assistance,assisted,rehabilitation,physiotherapy,accessibility,disability,mobility,mobility aid,walking aid,limited mobility",
+        contributors = "ericfennis,karsa-mistmere"
+    ))]
+    PersonWalkingStick,
+    #[cfg(any(
+        feature = "people",
+        feature = "transportation",
+        feature = "sports",
+        feature = "navigation"
+    ))]
+    #[strum(props(
+        svg = "<path d=\"m17 21-1.77-4.11a2 2 0 0 0-.694-.85l-2.27-1.58a2 2 0 0 1-.74-2.31L13 8\"></path><path d=\"m6 21 2.42-1.62a2 2 0 0 0 .788-1.03l.442-1.32\"></path><path d=\"m7 12 1.16-2.32a2 2 0 0 1 1.04-.962l1.43-.575A2 2 0 0 1 11.38 8h2.17a2 2 0 0 1 1.89 1.36l.282.84a2 2 0 0 0 1.00 1.15L18 12\"></path><circle cx=\"14\" cy=\"4\" fill=\"currentColor\" r=\"1\"></circle>",
+        categories = "people,transportation,sports,navigation",
+        tags = "people,human,body,stick figure,walk,pedestrian,steps,stroll,hike,hiking,footpath,fitness,exercise,ambulation,trekking,trail,outdoors",
+        contributors = "ericfennis,karsa-mistmere"
+    ))]
+    PersonWalking,
+    #[cfg(any(
+        feature = "people",
+        feature = "accessibility",
+        feature = "medical",
+        feature = "transportation"
+    ))]
+    #[strum(props(
+        svg = "<path d=\"M13.76 17.5a5 5 0 0 0-6.88-6\"></path><path d=\"M18 19v-5.78a1 1 0 0 0-1.19-.98L13 13\"></path><path d=\"M4.24 14.5a5 5 0 0 0 6.88 6\"></path><path d=\"m5 8 2.52-2.52a1 1 0 0 1 1.09-.215l4.80 2a.5.5 0 0 1 .215.75L11.14 11.5\"></path><circle cx=\"16\" cy=\"4\" fill=\"currentColor\" r=\"1\"></circle>",
+        categories = "people,accessibility,medical,transportation",
+        tags = "people,human,body,stick figure,accessibility,accessible,disability,disabled,dda,independence,active,adaptive,adaptive sports,propulsion",
+        contributors = "ericfennis,karsa-mistmere,jguddas"
+    ))]
+    PersonWheelchairMobility,
+    #[cfg(any(
+        feature = "people",
+        feature = "accessibility",
+        feature = "medical",
+        feature = "transportation"
+    ))]
+    #[strum(props(
+        svg = "<path d=\"M5 13a5 5 0 0 0 8 6\"></path><path d=\"M9 11h4\"></path><path d=\"M9 8v6a1 1 0 0 0 1 1h5.25a1 1 0 0 1 .958.71l1.07 3.57a1 1 0 0 0 .958.71H19\"></path><circle cx=\"9\" cy=\"4\" fill=\"currentColor\" r=\"1\"></circle>",
+        categories = "people,accessibility,medical,transportation",
+        tags = "people,human,body,stick figure,accessibility,accessible,disability,disabled,seating,parking,ramp,assistance",
+        contributors = "ericfennis,karsa-mistmere"
+    ))]
+    PersonWheelchair,
+    #[cfg(any(feature = "accessibility", feature = "people", feature = "medical"))]
+    #[strum(props(
+        svg = "<path d=\"M12 8v6\"></path><path d=\"m15 21-.578-1.73A26.6 26.6 0 0 0 12 14a26.6 26.6 0 0 0-2.42 5.26L9 21\"></path><path d=\"M7 13s2.41-5 5-5 5 5 5 5\"></path><circle cx=\"12\" cy=\"4\" fill=\"currentColor\" r=\"1\"></circle>",
+        categories = "accessibility,people,medical",
+        tags = "people,human,body,stick figure,upright,posture,stance,idle,activity,accessibility,passenger",
+        contributors = "mittalyashu,ericfennis,karsa-mistmere"
+    ))]
+    Person,
+    #[cfg(any(feature = "people", feature = "social"))]
+    #[strum(props(
+        svg = "<path d=\"m10 21-.578-1.73A26.6 26.6 0 0 0 7 14a26.6 26.6 0 0 0-2.42 5.26L4 21\"></path><path d=\"M17 8v6\"></path><path d=\"M2 13s2.41-5 5-5 5 5 5 5 2.41-5 5-5 5 5 5 5\"></path><path d=\"m20 21-.578-1.73A26.6 26.6 0 0 0 17 14a26.6 26.6 0 0 0-2.42 5.26L14 21\"></path><path d=\"M7 8v6\"></path><circle cx=\"17\" cy=\"4\" fill=\"currentColor\" r=\"1\"></circle><circle cx=\"7\" cy=\"4\" fill=\"currentColor\" r=\"1\"></circle>",
+        categories = "people,social",
+        tags = "people,human,body,stick figure,together,pair,couple,relationship,friendship,companionship,partnership,family,community,support,unity,connection,solidarity,togetherness,bond,cooperation",
+        contributors = "ericfennis,karsa-mistmere"
+    ))]
+    PersonsHoldingHands,
     #[cfg(any(feature = "letters_digits", feature = "math", feature = "science"))]
     #[strum(props(
         svg = "<path d=\"M12 2v20\"></path><circle cx=\"12\" cy=\"12\" r=\"7\"></circle>",
@@ -11797,7 +12023,7 @@ pub enum LucideGlyph {
     Phi,
     #[cfg(feature = "finance")]
     #[strum(props(
-        svg = "<path d=\"M4 12h16\"></path><path d=\"M4 8h16\"></path><path d=\"M6 20V5a1 1 0 011-1h5a6 6 0 010 12H6\"></path>",
+        svg = "<path d=\"M4 12h16\"></path><path d=\"M4 8h16\"></path><path d=\"M6 20V5a1 1 0 0 1 1-1h5a6 6 0 0 1 0 12H6\"></path>",
         categories = "finance",
         tags = "currency,money,cash,banknote,funds,finance,payment,balance,transaction,bill,invoice,receipt,fee,subscription,price,cost,amount,revenue,income,expense,banking,exchange,financial,economy,pricing,prices,monetization,peso,php",
         contributors = "jguddas,kasutu,karsa-mistmere"
@@ -11845,7 +12071,7 @@ pub enum LucideGlyph {
         feature = "communication"
     ))]
     #[strum(props(
-        svg = "<path d=\"M13.83 16.56a1 1 0 001.21-.303l.355-.465A2 2 0 0117 15h3a2 2 0 012 2v3a2 2 0 01-2 2A18 18 0 012 4a2 2 0 012-2h3a2 2 0 012 2v3a2 2 0 01-.8 1.6l-.468.35a1 1 0 00-.292 1.23 14 14 0 006.39 6.38\"></path><path d=\"M14.39 4.17h7.17\"></path><path d=\"M17.34 8.17h4.22\"></path>",
+        svg = "<path d=\"M13.83 16.56a1 1 0 0 0 1.21-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.35a1 1 0 0 0-.292 1.23 14 14 0 0 0 6.39 6.38\"></path><path d=\"M14.39 4.17h7.17\"></path><path d=\"M17.34 8.17h4.22\"></path>",
         categories = "connectivity,devices,communication",
         tags = "call,telephone,communication,mobile,device,contact,history,data,information",
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere,jamiemlaw,Levi-Bensley"
@@ -11909,7 +12135,7 @@ pub enum LucideGlyph {
     Pi,
     #[cfg(any(feature = "multimedia", feature = "devices"))]
     #[strum(props(
-        svg = "<path d=\"M10 13v4\"></path><path d=\"M14 13v4\"></path><path d=\"M18 13v4\"></path><path d=\"M2 13h20\"></path><path d=\"M22 11.5A3.5 3.5 0 0018.5 8a3.52 3.52 0 01-3.17-2A7 7 0 002 9v10a2 2 0 002 2h16a2 2 0 002-2z\"></path><path d=\"M6 13v4\"></path>",
+        svg = "<path d=\"M10 13v4\"></path><path d=\"M14 13v4\"></path><path d=\"M18 13v4\"></path><path d=\"M2 13h20\"></path><path d=\"M22 11.5A3.5 3.5 0 0 0 18.5 8a3.52 3.52 0 0 1-3.17-2A7 7 0 0 0 2 9v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2z\"></path><path d=\"M6 13v4\"></path>",
         categories = "multimedia,devices",
         tags = "music,audio,sound,noise,notes,chord,keys,octave,acoustic,instrument,play,pianist,performance,concert",
         contributors = "danielbayley,karsa-mistmere"
@@ -11981,7 +12207,7 @@ pub enum LucideGlyph {
     PillBottle,
     #[cfg(feature = "medical")]
     #[strum(props(
-        svg = "<path d=\"m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z\"></path><path d=\"m8.5 8.5 7 7\"></path>",
+        svg = "<path d=\"m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7\"></path><path d=\"m8.5 8.5 7 7\"></path>",
         categories = "medical",
         tags = "medicine,medication,drug,prescription,tablet,pharmacy,sick,illness",
         contributors = "karsa-mistmere,it-is-not"
@@ -12021,7 +12247,7 @@ pub enum LucideGlyph {
     Pizza,
     #[cfg(any(feature = "transportation", feature = "travel"))]
     #[strum(props(
-        svg = "<path d=\"M2 22h20\"></path><path d=\"M3.77 10.77 2 9l2-4.5 1.1.55c.55.28.9.84.9 1.45s.35 1.17.9 1.45L8 8.5l3-6 1.05.53a2 2 0 0 1 1.09 1.52l.72 5.4a2 2 0 0 0 1.09 1.52l4.4 2.2c.42.22.78.55 1.01.96l.6 1.03c.49.88-.06 1.98-1.06 2.1l-1.18.15c-.47.06-.95-.02-1.37-.24L4.29 11.15a2 2 0 0 1-.52-.38Z\"></path>",
+        svg = "<path d=\"M2 22h20\"></path><path d=\"M3.77 10.77 2 9l2-4.5 1.1.55c.55.28.9.84.9 1.45s.35 1.17.9 1.45L8 8.5l3-6 1.05.53a2 2 0 0 1 1.09 1.52l.72 5.4a2 2 0 0 0 1.09 1.52l4.4 2.2c.42.22.78.55 1.01.96l.6 1.03c.49.88-.06 1.98-1.06 2.1l-1.18.15c-.47.06-.95-.02-1.37-.24L4.29 11.15a2 2 0 0 1-.52-.38\"></path>",
         categories = "transportation,travel",
         tags = "plane,trip,airplane,arrival,landing",
         contributors = "karsa-mistmere,it-is-not"
@@ -12037,7 +12263,7 @@ pub enum LucideGlyph {
     PlaneOff,
     #[cfg(any(feature = "transportation", feature = "travel"))]
     #[strum(props(
-        svg = "<path d=\"M2 22h20\"></path><path d=\"M6.36 17.4 4 17l-2-4 1.1-.55a2 2 0 0 1 1.8 0l.17.1a2 2 0 0 0 1.8 0L8 12 5 6l.9-.45a2 2 0 0 1 2.09.2l4.02 3a2 2 0 0 0 2.1.2l4.19-2.06a2.41 2.41 0 0 1 1.73-.17L21 7a1.4 1.4 0 0 1 .87 1.99l-.38.76c-.23.46-.6.84-1.07 1.08L7.58 17.2a2 2 0 0 1-1.22.18Z\"></path>",
+        svg = "<path d=\"M2 22h20\"></path><path d=\"M6.36 17.4 4 17l-2-4 1.1-.55a2 2 0 0 1 1.8 0l.17.1a2 2 0 0 0 1.8 0L8 12 5 6l.9-.45a2 2 0 0 1 2.09.2l4.02 3a2 2 0 0 0 2.1.2l4.19-2.06a2.4 2.4 0 0 1 1.73-.17L21 7a1.4 1.4 0 0 1 .87 1.99l-.38.76c-.23.46-.6.84-1.07 1.08L7.58 17.2a2 2 0 0 1-1.22.18Z\"></path>",
         categories = "transportation,travel",
         tags = "plane,trip,airplane,departure,takeoff",
         contributors = "karsa-mistmere,it-is-not"
@@ -12045,7 +12271,7 @@ pub enum LucideGlyph {
     PlaneTakeoff,
     #[cfg(any(feature = "transportation", feature = "travel", feature = "navigation"))]
     #[strum(props(
-        svg = "<path d=\"M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z\"></path>",
+        svg = "<path d=\"M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2\"></path>",
         categories = "transportation,travel,navigation",
         tags = "plane,trip,airplane",
         contributors = "ahtohbi4,csandman,ericfennis"
@@ -12053,7 +12279,7 @@ pub enum LucideGlyph {
     Plane,
     #[cfg(any(feature = "home", feature = "nature"))]
     #[strum(props(
-        svg = "<path d=\"M14 8.53V6a4 4 0 014-4h1.5a.5.5 0 01.5.5V4a4 4 0 01-4 4 4 4 0 00-4 4 5 5 0 01-8-4 5 5 0 018 4c0 2 1 3 1 5\"></path><path d=\"m18 17-1.08 3.58A2 2 0 0115 22H9.00a2 2 0 01-1.91-1.41L6 17\"></path><path d=\"M5 17h14\"></path>",
+        svg = "<path d=\"M14 8.53V6a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V4a4 4 0 0 1-4 4 4 4 0 0 0-4 4 5 5 0 0 1-8-4 5 5 0 0 1 8 4c0 2 1 3 1 5\"></path><path d=\"m18 17-1.08 3.58A2 2 0 0 1 15 22H9.00a2 2 0 0 1-1.91-1.41L6 17\"></path><path d=\"M5 17h14\"></path>",
         categories = "home,nature",
         tags = "plant,leaf,nature,pot,houseplant,gardening,planter,decor,indoor",
         contributors = "karsa-mistmere"
@@ -12077,7 +12303,7 @@ pub enum LucideGlyph {
     Play,
     #[cfg(feature = "gaming")]
     #[strum(props(
-        svg = "<path d=\"M12.83 8.44a1 1 0 00-1.58-.098l-2.07 3.09a1 1 0 000 1.11l2 3a1 1 0 001.66 0l2-3a1 1 0 000-1.11z\"></path><rect height=\"20\" rx=\"2\" width=\"14\" x=\"5\" y=\"2\"></rect>",
+        svg = "<path d=\"M12.83 8.44a1 1 0 0 0-1.58-.098l-2.07 3.09a1 1 0 0 0 0 1.11l2 3a1 1 0 0 0 1.66 0l2-3a1 1 0 0 0 0-1.11z\"></path><rect height=\"20\" rx=\"2\" width=\"14\" x=\"5\" y=\"2\"></rect>",
         categories = "gaming",
         tags = "deck,draw,deal,shuffle,chance,random,selection,tabletop,flashcard,study,learning,prompt,icebreaker,conversation,collectible,trading,poker,casino,game,gambling,suit",
         contributors = "Barakudum,jamiemlaw,karsa-mistmere"
@@ -12085,7 +12311,7 @@ pub enum LucideGlyph {
     PlayingCard,
     #[cfg(any(feature = "gaming", feature = "social"))]
     #[strum(props(
-        svg = "<path d=\"M12.65 7.65a2 2 0 012.62-1.04l5.51 2.37a2 2 0 011.04 2.62l-3.95 9.18a2 2 0 01-2.62 1.04l-5.51-2.37a2 2 0 01-1.04-2.62z\"></path><path d=\"M18 7.77V4a2 2 0 00-2-2h-6a2 2 0 00-2 2v10a2 2 0 001.13 1.80\"></path><path d=\"m8 4.38-4.36.809a2 2 0 00-1.60 2.33l1.82 9.83a2 2 0 002.33 1.60l2.54-.47\"></path>",
+        svg = "<path d=\"M12.65 7.65a2 2 0 0 1 2.62-1.04l5.51 2.37a2 2 0 0 1 1.04 2.62l-3.95 9.18a2 2 0 0 1-2.62 1.04l-5.51-2.37a2 2 0 0 1-1.04-2.62z\"></path><path d=\"M18 7.77V4a2 2 0 0 0-2-2h-6a2 2 0 0 0-2 2v10a2 2 0 0 0 1.13 1.80\"></path><path d=\"m8 4.38-4.36.809a2 2 0 0 0-1.60 2.33l1.82 9.83a2 2 0 0 0 2.33 1.60l2.54-.47\"></path>",
         categories = "gaming,social",
         tags = "deck,stack,shuffle,deal,draw,hand,tabletop,planning poker,scrum,agile,estimation,estimate,flashcards,study,learning,collectible,collection,trading,poker,casino,game,gambling,suit,fan,spread,dealt,prompt,icebreaker,conversation",
         contributors = "Barakudum,karsa-mistmere"
@@ -12093,7 +12319,7 @@ pub enum LucideGlyph {
     PlayingCardsFan,
     #[cfg(feature = "gaming")]
     #[strum(props(
-        svg = "<path d=\"M14.83 8.44a1 1 0 00-1.58-.098l-2.07 3.09a1 1 0 000 1.11l2 3a1 1 0 001.66 0l2-3a1 1 0 000-1.11z\"></path><path d=\"m7.18 20.82-5-11a2 2 0 01.99-2.64L7 5.44\"></path><rect height=\"20\" rx=\"2\" width=\"14\" x=\"7\" y=\"2\"></rect>",
+        svg = "<path d=\"M14.83 8.44a1 1 0 0 0-1.58-.098l-2.07 3.09a1 1 0 0 0 0 1.11l2 3a1 1 0 0 0 1.66 0l2-3a1 1 0 0 0 0-1.11z\"></path><path d=\"m7.18 20.82-5-11a2 2 0 0 1 .993-2.64L7 5.44\"></path><rect height=\"20\" rx=\"2\" width=\"14\" x=\"7\" y=\"2\"></rect>",
         categories = "gaming",
         tags = "deck,stack,shuffle,deal,draw,hand,tabletop,planning poker,scrum,agile,estimation,estimate,flashcards,study,learning,collectible,collection,trading,poker,casino,game,gambling,suit",
         contributors = "Barakudum,jamiemlaw,karsa-mistmere"
@@ -12101,7 +12327,7 @@ pub enum LucideGlyph {
     PlayingCards,
     #[cfg(any(feature = "devices", feature = "connectivity"))]
     #[strum(props(
-        svg = "<path d=\"M9 2v6\"></path><path d=\"M15 2v6\"></path><path d=\"M12 17v5\"></path><path d=\"M5 8h14\"></path><path d=\"M6 11V8h12v3a6 6 0 1 1-12 0Z\"></path>",
+        svg = "<path d=\"M9 2v6\"></path><path d=\"M15 2v6\"></path><path d=\"M12 17v5\"></path><path d=\"M5 8h14\"></path><path d=\"M6 11V8h12v3a6 6 0 1 1-12 0\"></path>",
         categories = "devices,connectivity",
         tags = "electricity,energy,electronics,socket,outlet,power,voltage,current,charger",
         contributors = "ericfennis,karsa-mistmere"
@@ -12157,7 +12383,7 @@ pub enum LucideGlyph {
     PointerOff,
     #[cfg(feature = "cursors")]
     #[strum(props(
-        svg = "<path d=\"M22 14a8 8 0 0 1-8 8\"></path><path d=\"M18 11v-1a2 2 0 0 0-2-2a2 2 0 0 0-2 2\"></path><path d=\"M14 10V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1\"></path><path d=\"M10 9.5V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v10\"></path><path d=\"M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15\"></path>",
+        svg = "<path d=\"M22 14a8 8 0 0 1-8 8\"></path><path d=\"M18 11v-1a2 2 0 0 0-2-2 2 2 0 0 0-2 2\"></path><path d=\"M14 10V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v1\"></path><path d=\"M10 9.5V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v10\"></path><path d=\"M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15\"></path>",
         categories = "cursors",
         tags = "mouse",
         contributors = "ericfennis"
@@ -12181,7 +12407,7 @@ pub enum LucideGlyph {
     Popsicle,
     #[cfg(feature = "finance")]
     #[strum(props(
-        svg = "<path d=\"M17 18a2 2 0 01-2 2H5a3 3 0 003-3V8a4 4 0 018 0\"></path><path d=\"M6 12h7\"></path>",
+        svg = "<path d=\"M17 18a2 2 0 0 1-2 2H5a3 3 0 0 0 3-3V8a4 4 0 0 1 8 0\"></path><path d=\"M6 12h7\"></path>",
         categories = "finance",
         tags = "currency,money,cash,banknote,funds,finance,payment,balance,transaction,bill,invoice,receipt,fee,subscription,price,cost,amount,revenue,income,expense,banking,exchange,financial,economy,pricing,prices,monetization",
         contributors = "ericfennis,mittalyashu"
@@ -12218,7 +12444,7 @@ pub enum LucideGlyph {
     Presentation,
     #[cfg(any(feature = "devices", feature = "tools"))]
     #[strum(props(
-        svg = "<path d=\"M10 11v1\"></path><path d=\"M12 8h8\"></path><path d=\"M15 20v-3a1 1 0 00-1-1H9a1 1 0 00-1 1v3\"></path><path d=\"M4 20h16\"></path><path d=\"M4 22V4a2 2 0 012-2h12a2 2 0 012 2v18\"></path><path d=\"M4 8h4\"></path><path d=\"M8.63 10.09A2 2 0 018 8.63V7a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 01-.293.70l-1 1a1 1 0 01-1.41 0z\"></path>",
+        svg = "<path d=\"M10 11v1\"></path><path d=\"M12 8h8\"></path><path d=\"M15 20v-3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3\"></path><path d=\"M4 20h16\"></path><path d=\"M4 22V4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v18\"></path><path d=\"M4 8h4\"></path><path d=\"M8.63 10.09A2 2 0 0 1 8 8.63V7a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-.293.70l-1 1a1 1 0 0 1-1.41 0z\"></path>",
         categories = "devices,tools",
         tags = "model,hardware,technology,device,factory,manufacturing,art,extruder,stl,obj,step,additive,fabrication,rapid prototype,layer,filament,nozzle,maker,machine",
         contributors = "Azuzula,karsa-mistmere,jguddas"
@@ -12295,7 +12521,7 @@ pub enum LucideGlyph {
     QrCode,
     #[cfg(any(feature = "text", feature = "notifications"))]
     #[strum(props(
-        svg = "<path d=\"M12 15c0-2.48 5-2.99 5-6.5a5 4.5 0 00-10 0\"></path><path d=\"M12 20h.01\"></path>",
+        svg = "<path d=\"M12 15c0-2.48 5-2.99 5-6.5a5 4.5 0 0 0-10 0\"></path><path d=\"M12 20h.01\"></path>",
         categories = "text,notifications",
         tags = "help,assistance,support,guide,tutorial,manual,faq,hint,query,unknown,unidentified,unspecified,uncertain,unsure,doubt,undetermined,missing,to be determined,mystery,question,question mark,?,quiz,inquiry,enquiry,ask,punctuation,symbol",
         contributors = "karsa-mistmere,jamiemlaw"
@@ -12323,7 +12549,7 @@ pub enum LucideGlyph {
         feature = "communication"
     ))]
     #[strum(props(
-        svg = "<path d=\"M19.07 4.93A10 10 0 0 0 6.99 3.34\"></path><path d=\"M4 6h.01\"></path><path d=\"M2.29 9.62A10 10 0 1 0 21.31 8.35\"></path><path d=\"M16.24 7.76A6 6 0 1 0 8.23 16.67\"></path><path d=\"M12 18h.01\"></path><path d=\"M17.99 11.66A6 6 0 0 1 15.77 16.67\"></path><circle cx=\"12\" cy=\"12\" r=\"2\"></circle><path d=\"m13.41 10.59 5.66-5.66\"></path>",
+        svg = "<path d=\"M19.07 4.93A10 10 0 0 0 6.99 3.34\"></path><path d=\"M4 6h.01\"></path><path d=\"M2.29 9.62a10 10 0 1 0 19.02-1.27\"></path><path d=\"M16.24 7.76a6 6 0 1 0-8.01 8.91\"></path><path d=\"M12 18h.01\"></path><path d=\"M17.99 11.66a6 6 0 0 1-2.22 5.01\"></path><circle cx=\"12\" cy=\"12\" r=\"2\"></circle><path d=\"m13.41 10.59 5.66-5.66\"></path>",
         categories = "navigation,security,communication",
         tags = "scan,sonar,detect,find,locate",
         contributors = "danielbayley,karsa-mistmere"
@@ -12331,7 +12557,7 @@ pub enum LucideGlyph {
     Radar,
     #[cfg(feature = "science")]
     #[strum(props(
-        svg = "<path d=\"M12 12h.01\"></path><path d=\"M14 15.46a4 4 0 0 1-4 0L7.52 19.74 A 1 1 0 0 0 7.99 21.16 10 10 0 0 0 16.00 21.16 1 1 0 0 0 16.47 19.74z\"></path><path d=\"M16 12a4 4 0 0 0-2-3.46l2.47-4.28a1 1 0 0 1 1.46-.305 10 10 0 0 1 4.00 6.94A1 1 0 0 1 21 12z\"></path><path d=\"M8 12a4 4 0 0 1 2-3.46L7.52 4.25a1 1 0 0 0-1.46-.305 10 10 0 0 0-4.00 6.94A1 1 0 0 0 3 12z\"></path>",
+        svg = "<path d=\"M12 12h.01\"></path><path d=\"M14 15.46a4 4 0 0 1-4 0l-2.47 4.28a1 1 0 0 0 .465 1.41 10 10 0 0 0 8.01 0 1 1 0 0 0 .465-1.41z\"></path><path d=\"M16 12a4 4 0 0 0-2-3.46l2.47-4.28a1 1 0 0 1 1.46-.305 10 10 0 0 1 4.00 6.94A1 1 0 0 1 21 12z\"></path><path d=\"M8 12a4 4 0 0 1 2-3.46L7.52 4.25a1 1 0 0 0-1.46-.305 10 10 0 0 0-4.00 6.94A1 1 0 0 0 3 12z\"></path>",
         categories = "science",
         tags = "radioactive,nuclear,fallout,waste,atomic,physics,particle,element,molecule",
         contributors = "karsa-mistmere,danielbayley,ericfennis"
@@ -12520,7 +12746,7 @@ pub enum LucideGlyph {
     RectangleGoggles,
     #[cfg(any(feature = "arrows", feature = "multimedia"))]
     #[strum(props(
-        svg = "<path d=\"M15.03 11.44a.65.65 0 010 1.12l-4.06 2.35a.65.65 0 01-.968-.56V9.64a.65.65 0 01.96-.56z\"></path><rect height=\"14\" rx=\"2\" width=\"20\" x=\"2\" y=\"5\"></rect>",
+        svg = "<path d=\"M15.03 11.44a.65.65 0 0 1 0 1.12l-4.06 2.35a.65.65 0 0 1-.968-.56V9.64a.65.65 0 0 1 .967-.56z\"></path><rect height=\"14\" rx=\"2\" width=\"20\" x=\"2\" y=\"5\"></rect>",
         categories = "arrows,multimedia",
         tags = "music,video,start,movie",
         contributors = "scottgriffinm"
@@ -12533,7 +12759,7 @@ pub enum LucideGlyph {
         feature = "text"
     ))]
     #[strum(props(
-        svg = "<path d=\"M 12 9 L 12 15\"></path><path d=\"M 9 12 L 15 12\"></path><rect height=\"14\" rx=\"2\" width=\"20\" x=\"2\" y=\"5\"></rect>",
+        svg = "<path d=\"M12 9v6\"></path><path d=\"M9 12h6\"></path><rect height=\"14\" rx=\"2\" width=\"20\" x=\"2\" y=\"5\"></rect>",
         categories = "math,tools,development,text",
         tags = "rectangle,aspect ratio,16:9,horizontal,shape,widget,card,panel,banner,block,frame,artboard,slide,landscape,plus,add,new,create,+,increase,increment,extra,insert,addition,added,positive,button",
         contributors = "ammar08429"
@@ -12547,6 +12773,14 @@ pub enum LucideGlyph {
         contributors = "colebemis,Reund0,danielbayley,karsa-mistmere,ericfennis"
     ))]
     RectangleHorizontal,
+    #[cfg(any(feature = "connectivity", feature = "devices"))]
+    #[strum(props(
+        svg = "<rect height=\"20\" rx=\"2\" ry=\"2\" width=\"14\" x=\"5\" y=\"2\"></rect><path d=\"M12 15V9\"></path><path d=\"m15 12-3 3-3-3\"></path>",
+        categories = "connectivity,devices",
+        tags = "import,export,save,pull,install,installation,rectangle,aspect ratio,9:16,vertical,shape,direction,movement,downward,downwards,south,descend,page down,smartphone,cellphone,mobile,iphone,app,file,application",
+        contributors = "tallneil"
+    ))]
+    RectangleVerticalArrowDown,
     #[cfg(any(feature = "shapes", feature = "design"))]
     #[strum(props(
         svg = "<rect height=\"20\" rx=\"2\" width=\"14\" x=\"5\" y=\"2\"></rect>",
@@ -12557,7 +12791,7 @@ pub enum LucideGlyph {
     RectangleVertical,
     #[cfg(feature = "sustainability")]
     #[strum(props(
-        svg = "<path d=\"M7 19H4.81a1.83 1.83 0 0 1-1.57-.881 1.78 1.78 0 0 1-.004-1.78L7.19 9.5\"></path><path d=\"M11 19h8.20a1.83 1.83 0 0 0 1.55-.89 1.78 1.78 0 0 0 0-1.77l-1.22-2.12\"></path><path d=\"m14 16-3 3 3 3\"></path><path d=\"M8.29 13.59 7.19 9.5 3.1 10.59\"></path><path d=\"m9.34 5.81 1.09-1.89A1.83 1.83 0 0 1 11.98 3a1.78 1.78 0 0 1 1.54.888l3.94 6.84\"></path><path d=\"m13.37 9.63 4.09 1.09 1.09-4.09\"></path>",
+        svg = "<path d=\"M7 19H4.81a1.83 1.83 0 0 1-1.57-.881 1.79 1.79 0 0 1-.004-1.78L7.19 9.5\"></path><path d=\"M11 19h8.20a1.83 1.83 0 0 0 1.55-.89 1.78 1.78 0 0 0 0-1.77l-1.22-2.12\"></path><path d=\"m14 16-3 3 3 3\"></path><path d=\"M8.29 13.59 7.19 9.5 3.1 10.59\"></path><path d=\"m9.34 5.81 1.09-1.89A1.83 1.83 0 0 1 11.98 3a1.78 1.78 0 0 1 1.54.888l3.94 6.84\"></path><path d=\"m13.37 9.63 4.09 1.09 1.09-4.09\"></path>",
         categories = "sustainability",
         tags = "sustainability,salvage,arrows",
         contributors = "karsa-mistmere"
@@ -12565,7 +12799,7 @@ pub enum LucideGlyph {
     Recycle,
     #[cfg(any(feature = "text", feature = "arrows"))]
     #[strum(props(
-        svg = "<path d=\"m15 14 5-5-5-5\"></path><path d=\"M20 9H9.5A5.5 5.5 0 0 0 4 14.5A5.5 5.5 0 0 0 9.5 20H13\"></path>",
+        svg = "<path d=\"m15 14 5-5-5-5\"></path><path d=\"M20 9H9.5A5.5 5.5 0 0 0 4 14.5 5.5 5.5 0 0 0 9.5 20H13\"></path>",
         categories = "text,arrows",
         tags = "undo,rerun,history",
         contributors = "lscheibel,danielbayley,karsa-mistmere"
@@ -12605,7 +12839,7 @@ pub enum LucideGlyph {
     RefreshCcw,
     #[cfg(feature = "arrows")]
     #[strum(props(
-        svg = "<path d=\"M21 8L18.74 5.74A9.75 9.75 0 0 0 12 3C11 3 10.03 3.16 9.13 3.47\"></path><path d=\"M8 16H3v5\"></path><path d=\"M3 12C3 9.51 4 7.26 5.64 5.64\"></path><path d=\"m3 16 2.26 2.26A9.75 9.75 0 0 0 12 21c2.49 0 4.74-1 6.36-2.64\"></path><path d=\"M21 12c0 1-.16 1.97-.47 2.87\"></path><path d=\"M21 3v5h-5\"></path><path d=\"M22 22 2 2\"></path>",
+        svg = "<path d=\"m21 8-2.26-2.26A9.75 9.75 0 0 0 12 3c-1 0-1.97.16-2.87.47\"></path><path d=\"M8 16H3v5\"></path><path d=\"M3 12c0-2.49 1-4.74 2.64-6.36\"></path><path d=\"m3 16 2.26 2.26A9.75 9.75 0 0 0 12 21c2.49 0 4.74-1 6.36-2.64\"></path><path d=\"M21 12c0 1-.16 1.97-.47 2.87\"></path><path d=\"M21 3v5h-5\"></path><path d=\"M22 22 2 2\"></path>",
         categories = "arrows",
         tags = "synchronize,synchronise,refresh,reload,update,reconnect,retry,renew,rerun,repeat,cycle,rotate,arrows,circular,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,no,stop,error,disconnect,ignore",
         contributors = "danielbayley,jguddas,karsa-mistmere"
@@ -12621,7 +12855,7 @@ pub enum LucideGlyph {
     RefreshCw,
     #[cfg(any(feature = "food_beverage", feature = "home"))]
     #[strum(props(
-        svg = "<path d=\"M5 6a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6Z\"></path><path d=\"M5 10h14\"></path><path d=\"M15 7v6\"></path>",
+        svg = "<path d=\"M5 6a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z\"></path><path d=\"M5 10h14\"></path><path d=\"M15 7v6\"></path>",
         categories = "food-beverage,home",
         tags = "fridge,freezer,cooler,icebox,chiller,cold storage",
         contributors = "karsa-mistmere"
@@ -12629,7 +12863,7 @@ pub enum LucideGlyph {
     Refrigerator,
     #[cfg(any(feature = "text", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"M17 3v10\"></path><path d=\"m12.67 5.5 8.66 5\"></path><path d=\"m12.67 10.5 8.66-5\"></path><path d=\"M9 17a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-2z\"></path>",
+        svg = "<path d=\"M17 3v10\"></path><path d=\"m12.67 5.5 8.66 5\"></path><path d=\"m12.67 10.5 8.66-5\"></path><path d=\"M9 17a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2z\"></path>",
         categories = "text,development",
         tags = "search,text,code",
         contributors = "mittalyashu,ericfennis"
@@ -12741,7 +12975,7 @@ pub enum LucideGlyph {
     RobotArm,
     #[cfg(any(feature = "devices", feature = "home"))]
     #[strum(props(
-        svg = "<path d=\"M11 17h2\"></path><path d=\"M12 12h.01\"></path><path d=\"M17 12a5 5 0 00-10 0\"></path><path d=\"M19 2v2.8\"></path><path d=\"M2 5h2.8\"></path><path d=\"M22 5h-2.8\"></path><path d=\"M5 2v2.8\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
+        svg = "<path d=\"M11 17h2\"></path><path d=\"M12 12h.01\"></path><path d=\"M17 12a5 5 0 0 0-10 0\"></path><path d=\"M19 2v2.8\"></path><path d=\"M2 5h2.8\"></path><path d=\"M22 5h-2.8\"></path><path d=\"M5 2v2.8\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
         categories = "devices,home",
         tags = "appliance,cleaning,household,housekeeping,tool,maintenance,sweeping,hygiene,chores,automation,smart home,device,floor,dust,debris,navigation,sensor",
         contributors = "benhaube,karsa-mistmere"
@@ -12781,7 +13015,7 @@ pub enum LucideGlyph {
     Rose,
     #[cfg(feature = "design")]
     #[strum(props(
-        svg = "<path d=\"m15.19 13.70 3.81 1.86-1.86 3.81\"></path><path d=\"M16.47 7.52 A 5 10 0 1 0 13 21.79\"></path><path d=\"M21.79 11 A 10 5 0 1 0 19 15.57\"></path>",
+        svg = "<path d=\"m15.19 13.70 3.81 1.86-1.86 3.81\"></path><path d=\"M16.47 7.52A5 10 0 1 0 13 21.79\"></path><path d=\"M21.79 11A10 5 0 1 0 19 15.57\"></path>",
         categories = "design",
         tags = "gizmo,transform,orientation,orbit,axis",
         contributors = "lscheibel"
@@ -12821,7 +13055,7 @@ pub enum LucideGlyph {
     RotateCcw,
     #[cfg(any(feature = "arrows", feature = "time"))]
     #[strum(props(
-        svg = "<path d=\"M12 7v5l4 2\"></path><path d=\"M16 8h5V3\"></path><path d=\"m21 8-2.3-2.3A9.7 9.7 0 0012 3a9 9 0 109 9\"></path>",
+        svg = "<path d=\"M12 7v5l4 2\"></path><path d=\"M16 8h5V3\"></path><path d=\"m21 8-2.3-2.3A9.7 9.7 0 0 0 12 3a9 9 0 1 0 9 9\"></path>",
         categories = "arrows,time",
         tags = "arrow,right,clockwise,refresh,reload,rerun,redo,clock,time,hour,minute,second,timestamp,timer,duration,interval,frequency,schedule,deadline,pending,delayed,watch,history,modify,edit,sync,renew,revision,settings,adjust,upgrade,timeline,version,time machine,backup,synchronize,circular,cycle,update",
         contributors = "ericfennis,danielbayley,jguddas,karsa-mistmere,gkkconan"
@@ -12853,7 +13087,7 @@ pub enum LucideGlyph {
     RotateCw,
     #[cfg(any(feature = "navigation", feature = "logistics", feature = "arrows"))]
     #[strum(props(
-        svg = "<path d=\"m18 22 3-3-3-3\"></path><path d=\"M9 5h8.5a1 1 0 010 7h-11a1 1 0 000 7H21\"></path><circle cx=\"6\" cy=\"5\" r=\"3\"></circle>",
+        svg = "<path d=\"m18 22 3-3-3-3\"></path><path d=\"M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H21\"></path><circle cx=\"6\" cy=\"5\" r=\"3\"></circle>",
         categories = "navigation,logistics,arrows",
         tags = "path,journey,planner,points,stops,stations,direction,right,flow,reroute,detour,navigate,forward,auto,map,waypoint,gps,turn,location,directional,movement,horizontal,rightward,rightwards,east,one-way,arrow",
         contributors = "danielbayley,samuelalake"
@@ -12869,7 +13103,7 @@ pub enum LucideGlyph {
     RouteOff,
     #[cfg(any(feature = "navigation", feature = "logistics"))]
     #[strum(props(
-        svg = "<path d=\"M9 5h8.5a1 1 0 010 7h-11a1 1 0 000 7H15\"></path><circle cx=\"18\" cy=\"19\" r=\"3\"></circle><circle cx=\"6\" cy=\"5\" r=\"3\"></circle>",
+        svg = "<path d=\"M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15\"></path><circle cx=\"18\" cy=\"19\" r=\"3\"></circle><circle cx=\"6\" cy=\"5\" r=\"3\"></circle>",
         categories = "navigation,logistics",
         tags = "path,journey,planner,points,stops,stations,direction,right,flow,reroute,detour,navigate,forward,auto,map,waypoint,gps,turn,location,directional",
         contributors = "danielbayley"
@@ -12885,7 +13119,7 @@ pub enum LucideGlyph {
     Router,
     #[cfg(any(feature = "layout", feature = "design", feature = "text"))]
     #[strum(props(
-        svg = "<path d=\"M12 22v-6\"></path><path d=\"M18.46 21H19a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h.535\"></path><path d=\"M21 12H3\"></path><path d=\"M9 19h6\"></path>",
+        svg = "<path d=\"M12 22v-6\"></path><path d=\"M18.46 21H19a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h.535\"></path><path d=\"M21 12H3\"></path><path d=\"M9 19h6\"></path>",
         categories = "layout,design,text",
         tags = "lines,list,queue,preview,panel,paragraphs,parallel,series,split,vertical,horizontal,half,center,middle,even,drawer,plus,add,new,create,+,increase,increment,extra,insert,addition,added,position,placement,bottom,bottommost,bottom edge,lower edge,lower,below,block,y,y-axis",
         contributors = "JMOAWeber"
@@ -12893,7 +13127,7 @@ pub enum LucideGlyph {
     Rows2PlusBottom,
     #[cfg(any(feature = "layout", feature = "design", feature = "text"))]
     #[strum(props(
-        svg = "<path d=\"M12 2v6\"></path><path d=\"M18.46 3H19a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h.535\"></path><path d=\"M21 12H3\"></path><path d=\"M9 5h6\"></path>",
+        svg = "<path d=\"M12 2v6\"></path><path d=\"M18.46 3H19a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h.535\"></path><path d=\"M21 12H3\"></path><path d=\"M9 5h6\"></path>",
         categories = "layout,design,text",
         tags = "lines,list,queue,preview,panel,paragraphs,parallel,series,split,vertical,horizontal,half,center,middle,even,drawer,plus,add,new,create,+,increase,increment,extra,insert,addition,added,position,placement,top,topmost,top edge,upper edge,upper,above,block,y,y-axis",
         contributors = "JMOAWeber"
@@ -12933,7 +13167,7 @@ pub enum LucideGlyph {
     Rss,
     #[cfg(any(feature = "sports", feature = "gaming"))]
     #[strum(props(
-        svg = "<path d=\"M15.34 2.13A15 15 0 002.13 15.34c-.357 2.94.00 4.91.805 5.71.798.8 2.77 1.16 5.71.805A15 15 0 0021.86 8.66c.357-2.94-.004-4.92-.805-5.71-.798-.8-2.77-1.16-5.71-.805\"></path><path d=\"m10 10 4 4\"></path><path d=\"m13 7 4 4\"></path><path d=\"M17 7 7 17\"></path><path d=\"m7 13 4 4\"></path>",
+        svg = "<path d=\"M15.34 2.13A15 15 0 0 0 2.13 15.34c-.357 2.94.00 4.91.805 5.71.798.8 2.77 1.16 5.71.805A15 15 0 0 0 21.86 8.66c.357-2.94-.004-4.92-.805-5.71-.798-.8-2.77-1.16-5.71-.805\"></path><path d=\"m10 10 4 4\"></path><path d=\"m13 7 4 4\"></path><path d=\"M17 7 7 17\"></path><path d=\"m7 13 4 4\"></path>",
         categories = "sports,gaming",
         tags = "rugby,american football,goal,sport,american,gridiron,pigskin,quarterback,touchdown,kick,team,score,super bowl,nfl,pitch,bounce",
         contributors = "dev-mralph,danielbayley,karsa-mistmere"
@@ -12969,7 +13203,7 @@ pub enum LucideGlyph {
     Ruler,
     #[cfg(feature = "finance")]
     #[strum(props(
-        svg = "<path d=\"M4 16h6\"></path><path d=\"M7 20V5a1 1 0 011-1h6a4 4 0 010 8H4\"></path>",
+        svg = "<path d=\"M4 16h6\"></path><path d=\"M7 20V5a1 1 0 0 1 1-1h6a4 4 0 0 1 0 8H4\"></path>",
         categories = "finance",
         tags = "currency,money,cash,banknote,funds,finance,payment,balance,transaction,bill,invoice,receipt,fee,subscription,price,cost,amount,revenue,income,expense,banking,exchange,financial,economy,pricing,prices,monetization",
         contributors = "ericfennis,mittalyashu"
@@ -12985,7 +13219,7 @@ pub enum LucideGlyph {
     Sailboat,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M19.49 12a2.5 2.5 0 00.39-2.21A2 2 0 0020.32 6.5 2 2 0 0019 3a2 2 0 00-1.5.68 2 2 0 00-3.28.424 2.5 2.5 0 00-3.18 2.06A3 3 0 0012 12l4-4\"></path><path d=\"M4 12a1 1 0 00-.99 1.13A9 9 0 0012 21a9 9 0 008.99-7.86A1 1 0 0020 12z\"></path><path d=\"M7 21h10\"></path><path d=\"M9.85 6.90A3.5 3.5 0 005.05 12\"></path>",
+        svg = "<path d=\"M19.49 12a2.5 2.5 0 0 0 .399-2.21A2 2 0 0 0 20.32 6.5 2 2 0 0 0 19 3a2 2 0 0 0-1.5.68 2 2 0 0 0-3.28.424 2.5 2.5 0 0 0-3.18 2.06A3 3 0 0 0 12 12l4-4\"></path><path d=\"M4 12a1 1 0 0 0-.99 1.13A9 9 0 0 0 12 21a9 9 0 0 0 8.99-7.86A1 1 0 0 0 20 12z\"></path><path d=\"M7 21h10\"></path><path d=\"M9.85 6.90A3.5 3.5 0 0 0 5.05 12\"></path>",
         categories = "food-beverage",
         tags = "food,vegetarian,dish,restaurant,course,meal,side,vegetables,health",
         contributors = "kemie"
@@ -13001,7 +13235,7 @@ pub enum LucideGlyph {
     Sandwich,
     #[cfg(any(feature = "connectivity", feature = "devices", feature = "multimedia"))]
     #[strum(props(
-        svg = "<path d=\"M18 12a6 6 0 00-6-6\"></path><path d=\"M2.82 10.45a8 8 0 0010.71 10.71c.558-.276.62-1.01.183-1.45l-9.44-9.44c-.44-.44-1.17-.375-1.45.183\"></path><path d=\"M22 12A10 10 0 0012 2\"></path><path d=\"m9 15 4-4\"></path>",
+        svg = "<path d=\"M18 12a6 6 0 0 0-6-6\"></path><path d=\"M2.82 10.45a8 8 0 0 0 10.71 10.71c.558-.276.62-1.01.183-1.45l-9.44-9.44c-.44-.44-1.17-.375-1.45.183\"></path><path d=\"M22 12A10 10 0 0 0 12 2\"></path><path d=\"m9 15 4-4\"></path>",
         categories = "connectivity,devices,multimedia",
         tags = "antenna,receiver,dish aerial,saucer,communication,broadcast,signal",
         contributors = "karsa-mistmere,ericfennis"
@@ -13017,7 +13251,7 @@ pub enum LucideGlyph {
     Satellite,
     #[cfg(feature = "finance")]
     #[strum(props(
-        svg = "<path d=\"M10 2.97v13.19a2 2 0 01-1.23 1.84L4 19.99\"></path><path d=\"M14 4v9.52a1 1 0 001.37.928L19 13\"></path><path d=\"m19 18-5 2\"></path><path d=\"M19 8 4 14\"></path>",
+        svg = "<path d=\"M10 2.97v13.19a2 2 0 0 1-1.23 1.84L4 19.99\"></path><path d=\"M14 4v9.52a1 1 0 0 0 1.37.928L19 13\"></path><path d=\"m19 18-5 2\"></path><path d=\"M19 8 4 14\"></path>",
         categories = "finance",
         tags = "currency,money,cash,banknote,funds,finance,payment,balance,transaction,bill,invoice,receipt,fee,subscription,price,cost,amount,revenue,income,expense,banking,exchange,financial,economy,pricing,prices,monetization",
         contributors = "null78,jguddas"
@@ -13049,7 +13283,7 @@ pub enum LucideGlyph {
     SaveOff,
     #[cfg(feature = "files")]
     #[strum(props(
-        svg = "<path d=\"M13.33 13H8a1 1 0 00-1 1v7\"></path><path d=\"M14.36 17.63a2 2 0 00-.506.85l-.837 2.87a.5.5 0 00.62.62l2.87-.837a2 2 0 00.85-.506l4.01-4.00a1 1 0 10-3.00-3.00z\"></path><path d=\"M7 3v4a1 1 0 001 1h7\"></path><path d=\"M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h10.2a2 2 0 011.4.6l3.8 3.8a2 2 0 01.6 1.4v.3\"></path>",
+        svg = "<path d=\"M13.33 13H8a1 1 0 0 0-1 1v7\"></path><path d=\"M14.36 17.63a2 2 0 0 0-.506.85l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506l4.01-4.00a1 1 0 1 0-3.00-3.00z\"></path><path d=\"M7 3v4a1 1 0 0 0 1 1h7\"></path><path d=\"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h10.2a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4v.3\"></path>",
         categories = "files",
         tags = "floppy disk,edit,modify,update,revise,amend,create,change,write,writer,writing,pencil,compose,draft,author,annotate,comment,note,draw,sketch,doodle,rename,customize,directory",
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere,vaporvee"
@@ -13105,7 +13339,7 @@ pub enum LucideGlyph {
     ScanBarcode,
     #[cfg(any(feature = "design", feature = "devices", feature = "shopping"))]
     #[strum(props(
-        svg = "<path d=\"M12 12v5.5\"></path><path d=\"M17 3h2a2 2 0 012 2v2\"></path><path d=\"M21 17v2a2 2 0 01-2 2h-2\"></path><path d=\"M3 7V5a2 2 0 012-2h2\"></path><path d=\"M7 21H5a2 2 0 01-2-2v-2\"></path><path d=\"M7.26 9.25 12 12l4.73-2.74\"></path><path d=\"M7.99 8.51A2 2 0 007 10.24v3.51a2 2 0 00.99 1.73l3 1.74a2 2 0 002.00 0l3-1.74A2 2 0 0017 13.76v-3.51a2 2 0 00-.995-1.73l-3-1.74a2 2 0 00-1.89-.064z\"></path>",
+        svg = "<path d=\"M12 12v5.5\"></path><path d=\"M17 3h2a2 2 0 0 1 2 2v2\"></path><path d=\"M21 17v2a2 2 0 0 1-2 2h-2\"></path><path d=\"M3 7V5a2 2 0 0 1 2-2h2\"></path><path d=\"M7 21H5a2 2 0 0 1-2-2v-2\"></path><path d=\"M7.26 9.25 12 12l4.73-2.74\"></path><path d=\"M7.99 8.51A2 2 0 0 0 7 10.24v3.51a2 2 0 0 0 .996 1.73l3 1.74a2 2 0 0 0 2.00 0l3-1.74A2 2 0 0 0 17 13.76v-3.51a2 2 0 0 0-.995-1.73l-3-1.74a2 2 0 0 0-1.89-.064z\"></path>",
         categories = "design,devices,shopping",
         tags = "qr-code,barcode,checkout,augmented reality,ar,target,surveillance,camera,lens,focus,frame,select,box,boundary,bounds,area,square,dashed,3d,object detection,object recognition,tracking,spatial computing,capture,cube,bounding box,shape,lidar,depth,scanning,mapping,placement",
         contributors = "wojtekmaj,ericfennis,karsa-mistmere"
@@ -13231,7 +13465,7 @@ pub enum LucideGlyph {
     Scooter,
     #[cfg(any(feature = "development", feature = "education"))]
     #[strum(props(
-        svg = "<path d=\"M19 5a2 2 0 012 2v11a2 2 0 01-2 2h-5.58a1 1 0 00-.707.29l-1.41 1.41a1 1 0 01-.707.29H8.41a1 1 0 01-.707-.293l-1.41-1.41A1 1 0 005.58 20H5a2 2 0 01-2-2V5.28c0-.394.11-.785.36-1.09a6 6 0 019.16-.133C12.99 4.6 13.63 5 14.35 5z\"></path><path d=\"M21 12h-7.58a1 1 0 00-.707.29l-1.41 1.41a1 1 0 01-.707.29H8.41a1 1 0 01-.707-.293l-1.41-1.41A1 1 0 005.58 12H3\"></path>",
+        svg = "<path d=\"M19 5a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-5.58a1 1 0 0 0-.707.29l-1.41 1.41a1 1 0 0 1-.707.29H8.41a1 1 0 0 1-.707-.293l-1.41-1.41A1 1 0 0 0 5.58 20H5a2 2 0 0 1-2-2V5.28c0-.394.11-.785.36-1.09a6 6 0 0 1 9.16-.133C12.99 4.6 13.63 5 14.35 5z\"></path><path d=\"M21 12h-7.58a1 1 0 0 0-.707.29l-1.41 1.41a1 1 0 0 1-.707.29H8.41a1 1 0 0 1-.707-.293l-1.41-1.41A1 1 0 0 0 5.58 12H3\"></path>",
         categories = "development,education",
         tags = "code,blocks,scratch,turbowarp,mistwarp,visual programming,block-based,drag-and-drop,editor,education,learning,programming,kids,integration",
         contributors = "mc20000-01,karsa-mistmere"
@@ -13263,7 +13497,7 @@ pub enum LucideGlyph {
     ScreenShare,
     #[cfg(feature = "tools")]
     #[strum(props(
-        svg = "<path d=\"M10 9v10\"></path><path d=\"M14 13v2\"></path><path d=\"M16.5 10.5 5.70 21.29A2.4 2.4 0 014.00 22H2.5a.5.5 0 01-.5-.5v-1.50a2.4 2.4 0 01.70-1.70L13.5 7.5\"></path><path d=\"M20.81 11.57a6 6 0 00.96-5.16.6.6 0 00-.981-.219l-.455.45a1.2 1.2 0 01-1.70 0l-1.29-1.29a1.2 1.2 0 010-1.70l.454-.453a.595.59 0 00-.219-.98 6 6 0 00-5.16.967 2 2 0 00-.222 3.01l5.59 5.59a2 2 0 003.02-.222\"></path><path d=\"M6 13v8\"></path>",
+        svg = "<path d=\"M10 9v10\"></path><path d=\"M14 13v2\"></path><path d=\"M16.5 10.5 5.70 21.29A2.4 2.4 0 0 1 4.00 22H2.5a.5.5 0 0 1-.5-.5v-1.50a2.4 2.4 0 0 1 .706-1.70L13.5 7.5\"></path><path d=\"M20.81 11.57a6 6 0 0 0 .969-5.16.6.6 0 0 0-.981-.219l-.455.45a1.2 1.2 0 0 1-1.70 0l-1.29-1.29a1.2 1.2 0 0 1 0-1.70l.454-.453a.595.59 0 0 0-.219-.98 6 6 0 0 0-5.16.967 2 2 0 0 0-.222 3.01l5.59 5.59a2 2 0 0 0 3.02-.222\"></path><path d=\"M6 13v8\"></path>",
         categories = "tools",
         tags = "fastener,hardware,bolt,screwdriver,repair,assembly,diy,flathead",
         contributors = "rrod497,edik17,karsa-mistmere"
@@ -13325,6 +13559,14 @@ pub enum LucideGlyph {
         contributors = "danielbayley"
     ))]
     SearchSlash,
+    #[cfg(any(feature = "text", feature = "ai"))]
+    #[strum(props(
+        svg = "<path d=\"M14 3h2\"></path><path d=\"M15 2v2\"></path><path d=\"M18.41 14A8 8 0 1 1 10 3.06\"></path><path d=\"M19 6v4\"></path><path d=\"m21 21-4.34-4.34\"></path><path d=\"M21 8h-4\"></path>",
+        categories = "text,ai",
+        tags = "search,magnifier,scan,scanning,browsing,finding,find,lookup,query,locate,explore,discover,browse,inspect,examine,investigate,magnifying glass,lens,zoom,inspection,visual search,loupe,enlarge,sparkle,magic,ai,stars,glitter,shimmer,twinkle,shine,shiny,enchantment,polish,sanitize,artificial intelligence,smart,assistant,automation,generate,enhancement,semantic",
+        contributors = "colebemis,ericfennis,jguddas,karsa-mistmere"
+    ))]
+    SearchSparkles,
     #[cfg(feature = "text")]
     #[strum(props(
         svg = "<path d=\"m13.5 8.5-5 5\"></path><path d=\"m8.5 8.5 5 5\"></path><circle cx=\"11\" cy=\"11\" r=\"8\"></circle><path d=\"m21 21-4.3-4.3\"></path>",
@@ -13351,7 +13593,7 @@ pub enum LucideGlyph {
     Section,
     #[cfg(any(feature = "mail", feature = "communication"))]
     #[strum(props(
-        svg = "<path d=\"M3.71 3.04a.498.49 0 0 0-.683.62l2.84 7.62a2 2 0 0 1 0 1.39l-2.84 7.62a.498.49 0 0 0 .682.62l18-8.5a.5.5 0 0 0 0-.904z\"></path><path d=\"M6 12h16\"></path>",
+        svg = "<path d=\"M22 12H6\"></path><path d=\"M3.1 5.43a1 1 0 0 1 1.28-1.35l17 7a1 1 0 0 1 0 1.84l-17 7a1 1 0 0 1-1.28-1.35l2.5-5.28a3 3 0 0 0 0-2.58z\"></path>",
         categories = "mail,communication",
         tags = "email,message,mail,paper airplane,paper aeroplane,submit,invite,invitation",
         contributors = "danielbayley,karsa-mistmere"
@@ -13367,7 +13609,7 @@ pub enum LucideGlyph {
     SendToBack,
     #[cfg(any(feature = "mail", feature = "communication"))]
     #[strum(props(
-        svg = "<path d=\"M14.53 21.68a.5.5 0 0 0 .937-.024l6.5-19a.496.49 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.93l7.93 3.18a2 2 0 0 1 1.11 1.11z\"></path><path d=\"m21.85 2.14-10.94 10.93\"></path>",
+        svg = "<path d=\"M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z\"></path><path d=\"M20.7 3.3 9.34 14.66\"></path>",
         categories = "mail,communication",
         tags = "email,message,mail,paper airplane,paper aeroplane,submit,invite,invitation",
         contributors = "colebemis,ericfennis,karsa-mistmere"
@@ -13415,7 +13657,7 @@ pub enum LucideGlyph {
     ServerNas,
     #[cfg(any(feature = "development", feature = "devices"))]
     #[strum(props(
-        svg = "<path d=\"M7 2h13a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-5\"></path><path d=\"M10 10 2.5 2.5C2 2 2 2.5 2 5v3a2 2 0 0 0 2 2h6z\"></path><path d=\"M22 17v-1a2 2 0 0 0-2-2h-1\"></path><path d=\"M4 14a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16.5l1-.5.5.5-8-8H4z\"></path><path d=\"M6 18h.01\"></path><path d=\"m2 2 20 20\"></path>",
+        svg = "<path d=\"M7 2h13a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-5\"></path><path d=\"M10 10 2.5 2.5C2 2 2 2.5 2 5v3a2 2 0 0 0 2 2z\"></path><path d=\"M22 17v-1a2 2 0 0 0-2-2h-1\"></path><path d=\"M4 14a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16.5l1-.5.5.5-8-8z\"></path><path d=\"M6 18h.01\"></path><path d=\"m2 2 20 20\"></path>",
         categories = "development,devices",
         tags = "cloud,storage,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line",
         contributors = "yukosgiti,ericfennis,csandman"
@@ -13605,7 +13847,7 @@ pub enum LucideGlyph {
         feature = "connectivity"
     ))]
     #[strum(props(
-        svg = "<path d=\"M15 22a1 1 0 01-1-1v-4a1 1 0 01.44-.832l3-2a1 1 0 011.11 0l3 2A1 1 0 0122 17v4a1 1 0 01-1 1z\"></path><path d=\"M18 22v-3\"></path><path d=\"M20 10.41V6a1 1 0 00-1-1c-2 0-4.49-1.19-6.24-2.72a1.17 1.17 0 00-1.52 0C9.5 3.8 7 5 5 5a1 1 0 00-1 1v7c0 4.60 2.67 7.1 6.03 8.60\"></path>",
+        svg = "<path d=\"M15 22a1 1 0 0 1-1-1v-4a1 1 0 0 1 .445-.832l3-2a1 1 0 0 1 1.11 0l3 2A1 1 0 0 1 22 17v4a1 1 0 0 1-1 1z\"></path><path d=\"M18 22v-3\"></path><path d=\"M20 10.41V6a1 1 0 0 0-1-1c-2 0-4.49-1.19-6.24-2.72a1.17 1.17 0 0 0-1.52 0C9.5 3.8 7 5 5 5a1 1 0 0 0-1 1v7c0 4.60 2.67 7.1 6.03 8.60\"></path>",
         categories = "security,development,home,connectivity",
         tags = "shield,privacy,safeguard,security,cybersecurity,secure,safety,protection,protected,guard,guardian,defense,defence,defender,prevention,armored,armoured,block,threat,antivirus,vigilance,vigilant,detection,scan,find,strength,strong,tough,invincible,invincibility,invulnerable,undamaged,audit,admin,verification,crest,bravery,knight,foot soldier,infantry,trooper,pawn,battle,war,military,army,cadet,scout,property,household,connectivity,building,residence",
         contributors = "benhaube"
@@ -13613,7 +13855,7 @@ pub enum LucideGlyph {
     ShieldHouse,
     #[cfg(any(feature = "account", feature = "security", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"M12 13v3\"></path><path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 01-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 011-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 011.52 0C14.51 3.81 17 5 19 5a1 1 0 011 1z\"></path><circle cx=\"12\" cy=\"11\" r=\"2\"></circle>",
+        svg = "<path d=\"M12 13v3\"></path><path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"></path><circle cx=\"12\" cy=\"11\" r=\"2\"></circle>",
         categories = "account,security,development",
         tags = "shield,privacy,safeguard,security,cybersecurity,secure,safety,protection,protected,guard,guardian,defense,defence,defender,prevention,armored,armoured,block,threat,antivirus,vigilance,vigilant,detection,scan,find,strength,strong,tough,invincible,invincibility,invulnerable,undamaged,audit,admin,verification,crest,bravery,knight,foot soldier,infantry,trooper,pawn,battle,war,military,army,cadet,scout",
         contributors = "karsa-mistmere"
@@ -13621,7 +13863,7 @@ pub enum LucideGlyph {
     ShieldKeyhole,
     #[cfg(any(feature = "security", feature = "account"))]
     #[strum(props(
-        svg = "<path d=\"M20 9.80V6a1 1 0 00-1-1c-2 0-4.49-1.19-6.24-2.72a1.17 1.17 0 00-1.52 0C9.5 3.8 7 5 5 5a1 1 0 00-1 1v7c0 3.88 2.10 6.25 5 7.79\"></path><path d=\"M19 17v-2a2 2 0 00-4 0v2\"></path><rect height=\"5\" rx=\"1\" width=\"8\" x=\"13\" y=\"17\"></rect>",
+        svg = "<path d=\"M20 9.80V6a1 1 0 0 0-1-1c-2 0-4.49-1.19-6.24-2.72a1.17 1.17 0 0 0-1.52 0C9.5 3.8 7 5 5 5a1 1 0 0 0-1 1v7c0 3.88 2.10 6.25 5 7.79\"></path><path d=\"M19 17v-2a2 2 0 0 0-4 0v2\"></path><rect height=\"5\" rx=\"1\" width=\"8\" x=\"13\" y=\"17\"></rect>",
         categories = "security,account",
         tags = "shield,privacy,safeguard,security,cybersecurity,secure,safety,protection,protected,guard,guardian,defense,defence,defender,prevention,armored,armoured,block,threat,antivirus,vigilance,vigilant,detection,scan,find,strength,strong,tough,invincible,invincibility,invulnerable,undamaged,audit,admin,verification,crest,bravery,knight,foot soldier,infantry,trooper,pawn,battle,war,military,army,cadet,scout,lock,padlock,private,password,restricted,encrypted,authorization,read-only,blocked,locked,authentication,credentials,data protection,encryption,login,ssl,tls,two-factor authentication,vpn",
         contributors = "caisere,karsa-mistmere"
@@ -13647,7 +13889,7 @@ pub enum LucideGlyph {
         feature = "gaming"
     ))]
     #[strum(props(
-        svg = "<path d=\"m2 2 20 20\"></path><path d=\"M5 5a1 1 0 0 0-1 1v7c0 5 3.5 7.5 7.67 8.94a1 1 0 0 0 .67.01c2.35-.82 4.48-1.97 5.9-3.71\"></path><path d=\"M9.30 3.65A12.25 12.25 0 0 0 11.24 2.28a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1v7a9.78 9.78 0 0 1-.08 1.26\"></path>",
+        svg = "<path d=\"m2 2 20 20\"></path><path d=\"M5 5a1 1 0 0 0-1 1v7c0 5 3.5 7.5 7.67 8.94a1 1 0 0 0 .67.01c2.35-.82 4.48-1.97 5.9-3.71\"></path><path d=\"M9.30 3.65A12.3 12.3 0 0 0 11.24 2.28a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1v7a10 10 0 0 1-.08 1.26\"></path>",
         categories = "account,security,development,gaming",
         tags = "shield,privacy,safeguard,security,cybersecurity,secure,safety,protection,protected,guard,guardian,defense,defence,defender,prevention,armored,armoured,block,threat,antivirus,vigilance,vigilant,detection,scan,find,strength,strong,tough,invincible,invincibility,invulnerable,undamaged,audit,admin,verification,crest,bravery,knight,foot soldier,infantry,trooper,pawn,battle,war,military,army,cadet,scout,off,disable,hide,restricted,turn off,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,unshielded,insecure,unsecured,unsafe,unprotected,unguarded,unarmored,unarmoured,defenseless,defenceless,undefended,interception,unprevented,undetected,exploit,vulnerability,vulnerable,weakness,infected,infection,compromised,data leak,unaudited,unverified,error,damaged,injured,hit,expired,eliminated",
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere"
@@ -13674,7 +13916,7 @@ pub enum LucideGlyph {
         feature = "gaming"
     ))]
     #[strum(props(
-        svg = "<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 01-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 011-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 011.52 0C14.51 3.81 17 5 19 5a1 1 0 011 1z\"></path><path d=\"M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5\"></path><path d=\"M12 17h.01\"></path>",
+        svg = "<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"></path><path d=\"M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5\"></path><path d=\"M12 17h.01\"></path>",
         categories = "account,security,development,gaming",
         tags = "shield,privacy,safeguard,security,cybersecurity,secure,safety,protection,protected,guard,guardian,defense,defence,defender,prevention,armored,armoured,block,threat,antivirus,vigilance,vigilant,detection,scan,find,strength,strong,tough,invincible,invincibility,invulnerable,undamaged,audit,admin,verification,crest,bravery,knight,foot soldier,infantry,trooper,pawn,battle,war,military,army,cadet,scout,help,assistance,support,guide,tutorial,manual,faq,hint,query,unknown,unidentified,unspecified,uncertain,unsure,doubt,undetermined,missing,to be determined,mystery,question,question mark,?,quiz,inquiry,enquiry,ask,punctuation,symbol,unshielded,insecure,unsecured,unsafe,unprotected,unguarded,unarmored,unarmoured,defenseless,defenceless,undefended,unprevented,undetected,exploit,vulnerability,vulnerable,weakness,infection,compromised,data leak,unverified,uncertified,inactive",
         contributors = "danielbayley,jguddas,karsa-mistmere"
@@ -13721,7 +13963,7 @@ pub enum LucideGlyph {
         feature = "logistics"
     ))]
     #[strum(props(
-        svg = "<path d=\"M12 15v-3\"></path><path d=\"M12 2v2\"></path><path d=\"M16.5 12V9a1 1 0 011-1h1a1 1 0 001-1V5a1 1 0 00-1-1h-13a1 1 0 00-1 1v2a1 1 0 001 1h1a1 1 0 011 1v3\"></path><path d=\"M19.38 19c1.07-1.81 1.63-4.89 1.62-6.00a1 1 0 00-1-.992H3.98a1 1 0 00-1 .984c-.03 1.86.97 5.62 2.82 7.77\"></path><path d=\"M2 20c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1\"></path>",
+        svg = "<path d=\"M12 15v-3\"></path><path d=\"M12 2v2\"></path><path d=\"M16.5 12V9a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1h-13a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h1a1 1 0 0 1 1 1v3\"></path><path d=\"M19.38 19c1.07-1.81 1.63-4.89 1.62-6.00a1 1 0 0 0-1-.992H3.98a1 1 0 0 0-1 .984c-.03 1.86.97 5.62 2.82 7.77\"></path><path d=\"M2 20c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1\"></path>",
         categories = "transportation,navigation,travel,logistics",
         tags = "boat,knots,nautical mile,maritime,sailing,yacht,cruise,ocean liner,tanker,vessel,navy,trip,releases,cargo,container,freighter,freight,shipping,port,harbor,dock,logistics,import,export",
         contributors = "l0uisgrange,karsa-mistmere,jguddas"
@@ -13737,7 +13979,7 @@ pub enum LucideGlyph {
     ShipWheel,
     #[cfg(any(feature = "transportation", feature = "navigation", feature = "travel"))]
     #[strum(props(
-        svg = "<path d=\"M12 2v2\"></path><path d=\"M12 9.18V13\"></path><path d=\"M19 12V6a2 2 0 00-2-2H7a2 2 0 00-2 2v6\"></path><path d=\"M19.38 19A11.6 11.6 0 0021 13l-8.18-3.63a2 2 0 00-1.62 0L3 13.00a11.6 11.6 0 002.81 7.76\"></path><path d=\"M2 20c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1\"></path>",
+        svg = "<path d=\"M12 2v2\"></path><path d=\"M12 9.18V13\"></path><path d=\"M19 12V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6\"></path><path d=\"M19.38 19A11.6 11.6 0 0 0 21 13l-8.18-3.63a2 2 0 0 0-1.62 0L3 13.00a11.6 11.6 0 0 0 2.81 7.76\"></path><path d=\"M2 20c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1\"></path>",
         categories = "transportation,navigation,travel",
         tags = "boat,knots,nautical mile,maritime,sailing,yacht,cruise,ocean liner,tanker,vessel,navy,trip,releases",
         contributors = "karsa-mistmere,jguddas"
@@ -13745,7 +13987,7 @@ pub enum LucideGlyph {
     Ship,
     #[cfg(feature = "shopping")]
     #[strum(props(
-        svg = "<path d=\"M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z\"></path>",
+        svg = "<path d=\"M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23\"></path>",
         categories = "shopping",
         tags = "t-shirt,shopping,store,clothing,clothes",
         contributors = "lscheibel,csandman,ericfennis"
@@ -13769,7 +14011,7 @@ pub enum LucideGlyph {
     ShoppingBasket,
     #[cfg(feature = "shopping")]
     #[strum(props(
-        svg = "<path d=\"M16 5h6\"></path><path d=\"m2.05 2.05 1.09-.028a1 1 0 011.00.815l2.69 14.34A1 1 0 007.83 18H18\"></path><path d=\"M4.56 5H12\"></path><path d=\"M6.25 14h12.71a2 2 0 001.99-1.57l.514-3.11\"></path><circle cx=\"18\" cy=\"20\" r=\"2\"></circle><circle cx=\"8\" cy=\"20\" r=\"2\"></circle>",
+        svg = "<path d=\"M16 5h6\"></path><path d=\"m2.05 2.05 1.09-.028a1 1 0 0 1 1.00.815l2.69 14.34A1 1 0 0 0 7.83 18H18\"></path><path d=\"M4.56 5H12\"></path><path d=\"M6.25 14h12.71a2 2 0 0 0 1.99-1.57l.514-3.11\"></path><circle cx=\"18\" cy=\"20\" r=\"2\"></circle><circle cx=\"8\" cy=\"20\" r=\"2\"></circle>",
         categories = "shopping",
         tags = "trolley,cart,basket,e-commerce,store,purchase,products,items,ingredients,minus,remove,delete,cancel,erase,subtract,reduce,clear,exclude,-,ecommerce,checkout,order,retail,decrease,quantity",
         contributors = "ajay199210,jguddas,ericfennis,karsa-mistmere"
@@ -13777,7 +14019,7 @@ pub enum LucideGlyph {
     ShoppingCartMinus,
     #[cfg(feature = "shopping")]
     #[strum(props(
-        svg = "<path d=\"M16 5h6\"></path><path d=\"M19 2v6\"></path><path d=\"m2.05 2.05 1.09-.028a1 1 0 011.00.815l2.69 14.34A1 1 0 007.83 18H18\"></path><path d=\"M4.56 5H12\"></path><path d=\"M6.25 14h12.71a2 2 0 001.99-1.57l.172-1.04\"></path><circle cx=\"18\" cy=\"20\" r=\"2\"></circle><circle cx=\"8\" cy=\"20\" r=\"2\"></circle>",
+        svg = "<path d=\"M16 5h6\"></path><path d=\"M19 2v6\"></path><path d=\"m2.05 2.05 1.09-.028a1 1 0 0 1 1.00.815l2.69 14.34A1 1 0 0 0 7.83 18H18\"></path><path d=\"M4.56 5H12\"></path><path d=\"M6.25 14h12.71a2 2 0 0 0 1.99-1.57l.172-1.04\"></path><circle cx=\"18\" cy=\"20\" r=\"2\"></circle><circle cx=\"8\" cy=\"20\" r=\"2\"></circle>",
         categories = "shopping",
         tags = "trolley,cart,basket,e-commerce,store,purchase,products,items,ingredients,plus,add,new,create,+,increase,increment,extra,insert,addition,added,ecommerce,checkout,order,retail,quantity,buy",
         contributors = "ajay199210,jguddas,ericfennis,karsa-mistmere"
@@ -13817,7 +14059,7 @@ pub enum LucideGlyph {
     Shredder,
     #[cfg(any(feature = "animals", feature = "food_beverage"))]
     #[strum(props(
-        svg = "<path d=\"M10 2a3.28 3.28 0 003.22 1.79l6.17-.561A1 1 0 1119.61 8H13.5\"></path><path d=\"M11 20c-.5.5-1.12 1-2.5 1a1 1 0 010-5H12a7 7 0 003.28-.817\"></path><path d=\"M11 22c-.5-.5-1.12-1-2.5-1a6.5 6.5 0 01-5.63-3.25 6.44 6.44 0 015.23-9.74\"></path><path d=\"M18.04 12.54A7 7 0 0019 9V8\"></path><path d=\"m2 2 20 20\"></path><path d=\"M8 16c-2 0-4.5-4-4-6\"></path><path d=\"M9.43 9.33A8.5 8.5 0 0010 16\"></path>",
+        svg = "<path d=\"M10 2a3.28 3.28 0 0 0 3.22 1.79l6.17-.561A1 1 0 1 1 19.61 8H13.5\"></path><path d=\"M11 20c-.5.5-1.12 1-2.5 1a1 1 0 0 1 0-5H12a7 7 0 0 0 3.28-.817\"></path><path d=\"M11 22c-.5-.5-1.12-1-2.5-1a6.5 6.5 0 0 1-5.63-3.25 6.44 6.44 0 0 1 5.23-9.74\"></path><path d=\"M18.04 12.54A7 7 0 0 0 19 9V8\"></path><path d=\"m2 2 20 20\"></path><path d=\"M8 16c-2 0-4.5-4-4-6\"></path><path d=\"M9.43 9.33A8.5 8.5 0 0 0 10 16\"></path>",
         categories = "animals,food-beverage",
         tags = "seafood,shellfish,crustacean,prawn,scallop,whelk,arthropod,littleneck,quahog,marine,creature,fisherman,ocean,fresh,cuisine,marine-life,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,allergy,intolerance,diet",
         contributors = "karsa-mistmere,jguddas"
@@ -13825,7 +14067,7 @@ pub enum LucideGlyph {
     ShrimpOff,
     #[cfg(any(feature = "animals", feature = "food_beverage"))]
     #[strum(props(
-        svg = "<path d=\"M10 2a3.28 3.28 0 003.22 1.79l6.17-.561A1 1 0 1119.61 8H8.5a6.44 6.44 0 00-5.63 9.75A6.5 6.5 0 008.5 21c1.38 0 2-.5 2.5-1\"></path><path d=\"M10 8a8.5 8.5 0 000 8\"></path><path d=\"M11 22c-.5-.5-1.12-1-2.5-1a1 1 0 010-5H12a7 7 0 007-7V8\"></path><path d=\"M13 12h.01\"></path><path d=\"M8 16c-2 0-4.5-4-4-6\"></path>",
+        svg = "<path d=\"M10 2a3.28 3.28 0 0 0 3.22 1.79l6.17-.561A1 1 0 1 1 19.61 8H8.5a6.44 6.44 0 0 0-5.63 9.75A6.5 6.5 0 0 0 8.5 21c1.38 0 2-.5 2.5-1\"></path><path d=\"M10 8a8.5 8.5 0 0 0 0 8\"></path><path d=\"M11 22c-.5-.5-1.12-1-2.5-1a1 1 0 0 1 0-5H12a7 7 0 0 0 7-7V8\"></path><path d=\"M13 12h.01\"></path><path d=\"M8 16c-2 0-4.5-4-4-6\"></path>",
         categories = "animals,food-beverage",
         tags = "seafood,shellfish,crustacean,prawn,scallop,whelk,arthropod,littleneck,quahog,marine,creature,fisherman,ocean,fresh,cuisine,marine-life",
         contributors = "karsa-mistmere"
@@ -13857,7 +14099,7 @@ pub enum LucideGlyph {
     Shuffle,
     #[cfg(any(feature = "sports", feature = "gaming"))]
     #[strum(props(
-        svg = "<path d=\"m12 18-6-6-2.79 2.79a1 1 0 006 6z\"></path><path d=\"m19 10 2.31.772a1 1 0 01.68.949v2.53a1 1 0 01-.713.95L12 18\"></path><path d=\"m3.20 14.79 6 6\"></path><path d=\"m6 12 2.78-9.28A1 1 0 019.74 2h2.53a1 1 0 01.94.684L14 5\"></path><path d=\"m8 14 6-9h4a1 1 0 011 1v4l-9 6\"></path>",
+        svg = "<path d=\"m12 18-6-6-2.79 2.79a1 1 0 0 0 6 6z\"></path><path d=\"m19 10 2.31.772a1 1 0 0 1 .684.94v2.53a1 1 0 0 1-.713.95L12 18\"></path><path d=\"m3.20 14.79 6 6\"></path><path d=\"m6 12 2.78-9.28A1 1 0 0 1 9.74 2h2.53a1 1 0 0 1 .949.68L14 5\"></path><path d=\"m8 14 6-9h4a1 1 0 0 1 1 1v4l-9 6\"></path>",
         categories = "sports,gaming",
         tags = "badminton,birdie,feather,racket,racquet,net,sports,equipment",
         contributors = "karsa-mistmere,felipeajzanetti"
@@ -13982,7 +14224,7 @@ pub enum LucideGlyph {
     SkipForward,
     #[cfg(feature = "gaming")]
     #[strum(props(
-        svg = "<path d=\"m12.5 17-.5-1-.5 1h1z\"></path><path d=\"M15 22a1 1 0 0 0 1-1v-1a2 2 0 0 0 1.56-3.25 8 8 0 1 0-11.12 0A2 2 0 0 0 8 20v1a1 1 0 0 0 1 1z\"></path><circle cx=\"15\" cy=\"12\" r=\"1\"></circle><circle cx=\"9\" cy=\"12\" r=\"1\"></circle>",
+        svg = "<path d=\"m12.5 17-.5-1-.5 1z\"></path><path d=\"M15 22a1 1 0 0 0 1-1v-1a2 2 0 0 0 1.56-3.25 8 8 0 1 0-11.12 0A2 2 0 0 0 8 20v1a1 1 0 0 0 1 1z\"></path><circle cx=\"15\" cy=\"12\" r=\"1\"></circle><circle cx=\"9\" cy=\"12\" r=\"1\"></circle>",
         categories = "gaming",
         tags = "death,danger,bone",
         contributors = "ericfennis"
@@ -14038,7 +14280,7 @@ pub enum LucideGlyph {
     SmartphoneNfc,
     #[cfg(any(feature = "account", feature = "devices", feature = "people"))]
     #[strum(props(
-        svg = "<path d=\"M10 18h.01\"></path><path d=\"M21 22a4 4 0 00-8 0\"></path><path d=\"M9 22H6a2 2 0 01-2-2V4a2 2 0 012-2h8a2 2 0 012 2v4\"></path><circle cx=\"17\" cy=\"15\" r=\"3\"></circle>",
+        svg = "<path d=\"M10 18h.01\"></path><path d=\"M21 22a4 4 0 0 0-8 0\"></path><path d=\"M9 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4\"></path><circle cx=\"17\" cy=\"15\" r=\"3\"></circle>",
         categories = "account,devices,people",
         tags = "phone,cellphone,device,mobile,screen,display,touchscreen,portable,responsive,user,people,identity,individual,personal,person,account,contact,profile,member,client,participant,guest,customer,username,avatar,owner,authentication",
         contributors = "hitanshu-machhi,colebemis,csandman,ericfennis,karsa-mistmere,jguddas,mittalyashu"
@@ -14054,7 +14296,7 @@ pub enum LucideGlyph {
     Smartphone,
     #[cfg(any(feature = "animals", feature = "food_beverage"))]
     #[strum(props(
-        svg = "<path d=\"M2 13a6 6 0 1 0 12 0 4 4 0 1 0-8 0 2 2 0 0 0 4 0\"></path><circle cx=\"10\" cy=\"13\" r=\"8\"></circle><path d=\"M2 21h12c4.4 0 8-3.6 8-8V7a2 2 0 1 0-4 0v6\"></path><path d=\"M18 3 19.1 5.2\"></path><path d=\"M22 3 20.9 5.2\"></path>",
+        svg = "<path d=\"M2 13a6 6 0 1 0 12 0 4 4 0 1 0-8 0 2 2 0 0 0 4 0\"></path><circle cx=\"10\" cy=\"13\" r=\"8\"></circle><path d=\"M2 21h12c4.4 0 8-3.6 8-8V7a2 2 0 1 0-4 0v6\"></path><path d=\"m18 3 1.1 2.2\"></path><path d=\"m22 3-1.1 2.2\"></path>",
         categories = "animals,food-beverage",
         tags = "animal,insect,slow,speed,delicacy,spiral",
         contributors = "danielbayley,karsa-mistmere"
@@ -14094,7 +14336,7 @@ pub enum LucideGlyph {
     SolarPanel,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M11.24 3c.273.1.80.53.74 1.36-.05.83-.938 1.2-.989 2.02-.06.78.33 1.24.72 1.62\"></path><path d=\"M16.25 3c.268.1.79.53.74 1.36-.06.83-.923 1.2-.993 2.02-.05.78.33 1.24.72 1.62\"></path><path d=\"M19.5 12 22 6\"></path><path d=\"M4 12a1 1 0 00-.99 1.13A9 9 0 0012 21a9 9 0 008.99-7.86A1 1 0 0020 12z\"></path><path d=\"M6.25 3c.268.1.79.53.74 1.36-.06.83-.923 1.2-.993 2.02-.05.78.33 1.24.73 1.62\"></path><path d=\"M7 21h10\"></path>",
+        svg = "<path d=\"M11.24 3c.273.1.80.53.74 1.36-.05.83-.938 1.2-.989 2.02-.06.78.33 1.24.72 1.62\"></path><path d=\"M16.25 3c.268.1.79.53.74 1.36-.06.83-.923 1.2-.993 2.02-.05.78.33 1.24.72 1.62\"></path><path d=\"M19.5 12 22 6\"></path><path d=\"M4 12a1 1 0 0 0-.99 1.13A9 9 0 0 0 12 21a9 9 0 0 0 8.99-7.86A1 1 0 0 0 20 12z\"></path><path d=\"M6.25 3c.268.1.79.53.74 1.36-.06.83-.923 1.2-.993 2.02-.05.78.33 1.24.73 1.62\"></path><path d=\"M7 21h10\"></path>",
         categories = "food-beverage",
         tags = "food,dish,restaurant,course,meal,bowl,starter",
         contributors = "kemie"
@@ -14142,7 +14384,7 @@ pub enum LucideGlyph {
     Speaker,
     #[cfg(any(feature = "accessibility", feature = "communication"))]
     #[strum(props(
-        svg = "<path d=\"M8.8 20v-4.1l1.9.2a2.3 2.3 0 0 0 2.16-2.1V8.3A5.37 5.37 0 0 0 2 8.25c0 2.8.65 3.05 1 4.55a5.77 5.77 0 0 1 .029 2.75L2 20\"></path><path d=\"M19.8 17.8a7.5 7.5 0 0 0 .003-10.60\"></path><path d=\"M17 15a3.5 3.5 0 0 0-.025-4.97\"></path>",
+        svg = "<path d=\"M8.8 20v-4.1l1.9.2a2.3 2.3 0 0 0 2.16-2.1V8.3A5.37 5.37 0 0 0 2 8.25c0 2.8.65 3.05 1 4.55a5.8 5.8 0 0 1 .029 2.75L2 20\"></path><path d=\"M19.8 17.8a7.5 7.5 0 0 0 .003-10.60\"></path><path d=\"M17 15a3.5 3.5 0 0 0-.025-4.97\"></path>",
         categories = "accessibility,communication",
         tags = "disability,disabled,dda,human,accessibility,people,sound",
         contributors = "doerge,airone01,jguddas,karsa-mistmere"
@@ -14214,7 +14456,7 @@ pub enum LucideGlyph {
     Spotlight,
     #[cfg(any(feature = "design", feature = "tools"))]
     #[strum(props(
-        svg = "<path d=\"m12 19 8-3\"></path><path d=\"M14 6h-2\"></path><path d=\"M18 8.17V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v3.17\"></path><path d=\"m20 11-8 3\"></path><path d=\"M20 20a2 2 0 01-2 2h-4a2 2 0 01-2-2v-9a3 3 0 013-3h2a3 3 0 013 3z\"></path><path d=\"M4 10h.01\"></path><path d=\"M4 2h.01\"></path><path d=\"M4 6h.01\"></path><path d=\"M8 4h.01\"></path><path d=\"M8 8h.01\"></path>",
+        svg = "<path d=\"m12 19 8-3\"></path><path d=\"M14 6h-2\"></path><path d=\"M18 8.17V5a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3.17\"></path><path d=\"m20 11-8 3\"></path><path d=\"M20 20a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-9a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3z\"></path><path d=\"M4 10h.01\"></path><path d=\"M4 2h.01\"></path><path d=\"M4 6h.01\"></path><path d=\"M8 4h.01\"></path><path d=\"M8 8h.01\"></path>",
         categories = "design,tools",
         tags = "paint,color,graffiti,decoration,aerosol,deodorant,shaving foam,air freshener",
         contributors = "danielbayley,karsa-mistmere"
@@ -14243,7 +14485,7 @@ pub enum LucideGlyph {
     SquareActivity,
     #[cfg(any(feature = "arrows", feature = "files"))]
     #[strum(props(
-        svg = "<path d=\"M12 3v10\"></path><path d=\"M16 3h3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h3\"></path><path d=\"m8 9 4 4 4-4\"></path>",
+        svg = "<path d=\"M12 3v10\"></path><path d=\"M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3\"></path><path d=\"m8 9 4 4 4-4\"></path>",
         categories = "arrows,files",
         tags = "direction,movement,vertical,downward,downwards,south,descend,page down,in,inside,inwards,input,incoming,import,insert,entry,entrance,ingress,pane,grid,resize,window,merge,resizing,download,press,cell,split",
         contributors = "danielbayley,ericfennis,6teloiv"
@@ -14251,7 +14493,7 @@ pub enum LucideGlyph {
     SquareArrowDownEnter,
     #[cfg(feature = "arrows")]
     #[strum(props(
-        svg = "<path d=\"M12 11v10\"></path><path d=\"M17.67 21H19a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h1.33\"></path><path d=\"m8 17 4 4 4-4\"></path>",
+        svg = "<path d=\"M12 11v10\"></path><path d=\"M17.67 21H19a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h1.33\"></path><path d=\"m8 17 4 4 4-4\"></path>",
         categories = "arrows",
         tags = "direction,movement,vertical,downward,downwards,south,descend,page down,out,outside,outwards,output,outgoing,export,leave,egress,exit,pane,grid,resize,window,merge,resizing,pour,empty,cell,expand,unfold",
         contributors = "danielbayley,ericfennis,6teloiv"
@@ -14259,7 +14501,7 @@ pub enum LucideGlyph {
     SquareArrowDownExit,
     #[cfg(feature = "arrows")]
     #[strum(props(
-        svg = "<path d=\"M11 7v6h6\"></path><path d=\"m20 4-9 9\"></path><path d=\"M21 8.67V19a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h10.33\"></path>",
+        svg = "<path d=\"M11 7v6h6\"></path><path d=\"m20 4-9 9\"></path><path d=\"M21 8.67V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h10.33\"></path>",
         categories = "arrows",
         tags = "direction,movement,diagonal,southwest,south-west,south west,in,inside,inwards,input,incoming,import,insert,entry,entrance,ingress,pane,grid,resize,window,merge,resizing,collapse,fold,exit,close,return,dock",
         contributors = "danielbayley,6teloiv"
@@ -14283,7 +14525,7 @@ pub enum LucideGlyph {
     SquareArrowDownLeft,
     #[cfg(feature = "arrows")]
     #[strum(props(
-        svg = "<path d=\"M13 7v6H7\"></path><path d=\"m4 4 9 9\"></path><path d=\"M8.67 3H19a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V8.67\"></path>",
+        svg = "<path d=\"M13 7v6H7\"></path><path d=\"m4 4 9 9\"></path><path d=\"M8.67 3H19a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8.67\"></path>",
         categories = "arrows",
         tags = "direction,movement,diagonal,southeast,south-east,south east,in,inside,inwards,input,incoming,import,insert,entry,entrance,ingress,pane,grid,resize,window,merge,resizing",
         contributors = "danielbayley,6teloiv"
@@ -14315,7 +14557,7 @@ pub enum LucideGlyph {
     SquareArrowDown,
     #[cfg(feature = "arrows")]
     #[strum(props(
-        svg = "<path d=\"m15 8-4 4 4 4\"></path><path d=\"M21 12H11\"></path><path d=\"M21 16v3a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v3\"></path>",
+        svg = "<path d=\"m15 8-4 4 4 4\"></path><path d=\"M21 12H11\"></path><path d=\"M21 16v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3\"></path>",
         categories = "arrows",
         tags = "direction,movement,horizontal,leftward,leftwards,west,in,inside,inwards,input,incoming,import,insert,entry,entrance,ingress,pane,grid,resize,window,merge,resizing,reverse,back,<-,cell,expand,unfold,collapse,fold,split",
         contributors = "danielbayley,ericfennis,6teloiv"
@@ -14323,7 +14565,7 @@ pub enum LucideGlyph {
     SquareArrowLeftEnter,
     #[cfg(feature = "arrows")]
     #[strum(props(
-        svg = "<path d=\"M13 12H3\"></path><path d=\"M3 17.67V19a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v1.33\"></path><path d=\"m7 8-4 4 4 4\"></path>",
+        svg = "<path d=\"M13 12H3\"></path><path d=\"M3 17.67V19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v1.33\"></path><path d=\"m7 8-4 4 4 4\"></path>",
         categories = "arrows",
         tags = "direction,movement,horizontal,leftward,leftwards,west,out,outside,outwards,output,outgoing,export,leave,egress,exit,pane,grid,resize,window,merge,resizing,back,reverse,<-,collapse,fold",
         contributors = "danielbayley,ericfennis,6teloiv"
@@ -14339,7 +14581,7 @@ pub enum LucideGlyph {
     SquareArrowLeft,
     #[cfg(any(feature = "arrows", feature = "account", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"M3 12h10\"></path><path d=\"M3 8V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2v-3\"></path><path d=\"m9 16 4-4-4-4\"></path>",
+        svg = "<path d=\"M3 12h10\"></path><path d=\"M3 8V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3\"></path><path d=\"m9 16 4-4-4-4\"></path>",
         categories = "arrows,account,development",
         tags = "direction,movement,horizontal,rightward,rightwards,east,in,inside,inwards,input,incoming,import,insert,entry,entrance,ingress,pane,grid,resize,window,merge,resizing,left,source,place,->,sign in,log in,login,join,auth,data flow,node editor,panel,expand,unfold",
         contributors = "ethanhazel,karsa-mistmere,ericfennis,6teloiv,lukedukeus"
@@ -14347,7 +14589,7 @@ pub enum LucideGlyph {
     SquareArrowRightEnter,
     #[cfg(any(feature = "arrows", feature = "account", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"M11 12h10\"></path><path d=\"m17 16 4-4-4-4\"></path><path d=\"M21 6.33V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-1.33\"></path>",
+        svg = "<path d=\"M11 12h10\"></path><path d=\"m17 16 4-4-4-4\"></path><path d=\"M21 6.33V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-1.33\"></path>",
         categories = "arrows,account,development",
         tags = "direction,movement,horizontal,rightward,rightwards,east,out,outside,outwards,output,outgoing,export,leave,egress,exit,pane,grid,resize,window,merge,resizing,->,sign out,log out,logout,auth,data flow,node editor,expand,unfold,panel,cell,outbound",
         contributors = "ethanhazel,karsa-mistmere,ericfennis,6teloiv,lukedukeus"
@@ -14363,7 +14605,7 @@ pub enum LucideGlyph {
     SquareArrowRight,
     #[cfg(feature = "arrows")]
     #[strum(props(
-        svg = "<path d=\"M12 21V11\"></path><path d=\"m16 15-4-4-4 4\"></path><path d=\"M8 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2h-3\"></path>",
+        svg = "<path d=\"M12 21V11\"></path><path d=\"m16 15-4-4-4 4\"></path><path d=\"M8 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3\"></path>",
         categories = "arrows",
         tags = "direction,movement,vertical,upward,upwards,north,ascend,page up,in,inside,inwards,input,incoming,import,insert,entry,entrance,ingress,pane,grid,resize,window,merge,resizing,project,cast,screen,projection,presentation,expand,unfold,cell",
         contributors = "danielbayley,ericfennis,6teloiv"
@@ -14371,7 +14613,7 @@ pub enum LucideGlyph {
     SquareArrowUpEnter,
     #[cfg(any(feature = "arrows", feature = "files", feature = "social"))]
     #[strum(props(
-        svg = "<path d=\"M12 13V3\"></path><path d=\"m16 7-4-4-4 4\"></path><path d=\"M6.33 3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2h-1.33\"></path>",
+        svg = "<path d=\"M12 13V3\"></path><path d=\"m16 7-4-4-4 4\"></path><path d=\"M6.33 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-1.33\"></path>",
         categories = "arrows,files,social",
         tags = "direction,movement,vertical,upward,upwards,north,ascend,page up,out,outside,outwards,output,outgoing,export,leave,egress,exit,upload,share,external link,pop out,open in new window",
         contributors = "danielbayley,ericfennis,6teloiv"
@@ -14379,7 +14621,7 @@ pub enum LucideGlyph {
     SquareArrowUpExit,
     #[cfg(feature = "arrows")]
     #[strum(props(
-        svg = "<path d=\"M15.33 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v10.33\"></path><path d=\"M17 11h-6v6\"></path><path d=\"m20 20-9-9\"></path>",
+        svg = "<path d=\"M15.33 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10.33\"></path><path d=\"M17 11h-6v6\"></path><path d=\"m20 20-9-9\"></path>",
         categories = "arrows",
         tags = "direction,movement,diagonal,northwest,north-west,north west,in,inside,inwards,input,incoming,import,insert,entry,entrance,ingress,pane,grid,resize,window,merge,resizing,merging",
         contributors = "danielbayley,6teloiv"
@@ -14403,7 +14645,7 @@ pub enum LucideGlyph {
     SquareArrowUpLeft,
     #[cfg(feature = "arrows")]
     #[strum(props(
-        svg = "<path d=\"M13 17v-6H7\"></path><path d=\"M3 15.33V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2H8.67\"></path><path d=\"m4 20 9-9\"></path>",
+        svg = "<path d=\"M13 17v-6H7\"></path><path d=\"M3 15.33V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H8.67\"></path><path d=\"m4 20 9-9\"></path>",
         categories = "arrows",
         tags = "direction,movement,diagonal,northeast,north-east,north east,in,inside,inwards,input,incoming,import,insert,entry,entrance,ingress,pane,grid,resize,window,merge,resizing,expand,unfold,collapse,fold,contract",
         contributors = "danielbayley,6teloiv"
@@ -14462,25 +14704,25 @@ pub enum LucideGlyph {
         contributors = "ericfennis,karsa-mistmere"
     ))]
     SquareAxisDashedVertical,
-    #[cfg(any(feature = "design", feature = "photography"))]
+    #[cfg(any(feature = "design", feature = "photography", feature = "layout"))]
     #[strum(props(
         svg = "<path d=\"M21 16v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3\"></path><path d=\"M21 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v3\"></path><path d=\"M22 12H2\"></path>",
-        categories = "design,photography",
-        tags = "reflect,flip,mirror,alignment,centerline",
-        contributors = "karsa-mistmere"
+        categories = "design,photography,layout",
+        tags = "reflect,flip,mirror,alignment,centerline,split,divide",
+        contributors = "karsa-mistmere,Patchethium,ericfennis,jguddas"
     ))]
     SquareAxisHorizontal,
-    #[cfg(any(feature = "design", feature = "photography"))]
+    #[cfg(any(feature = "design", feature = "photography", feature = "layout"))]
     #[strum(props(
         svg = "<path d=\"M12 2v20\"></path><path d=\"M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3\"></path><path d=\"M8 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3\"></path>",
-        categories = "design,photography",
-        tags = "reflect,flip,mirror,alignment,centerline",
-        contributors = "karsa-mistmere"
+        categories = "design,photography,layout",
+        tags = "reflect,flip,mirror,alignment,centerline,split,divide",
+        contributors = "karsa-mistmere,Patchethium,ericfennis,jguddas"
     ))]
     SquareAxisVertical,
     #[cfg(any(feature = "photography", feature = "multimedia"))]
     #[strum(props(
-        svg = "<path d=\"M11 3v7.75a.25.25 0 00.40.195l2.28-1.83a.5.5 0 01.62 0l2.28 1.83a.25.25 0 00.40-.195V3\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
+        svg = "<path d=\"M11 3v7.75a.25.25 0 0 0 .407.19l2.28-1.83a.5.5 0 0 1 .627 0l2.28 1.83a.25.25 0 0 0 .406-.195V3\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
         categories = "photography,multimedia",
         tags = "photo,book",
         contributors = "ericfennis,csandman,mittalyashu,karsa-mistmere"
@@ -14494,7 +14736,7 @@ pub enum LucideGlyph {
         feature = "development"
     ))]
     #[strum(props(
-        svg = "<path d=\"M14 21h1\"></path><path d=\"m17 17-2.18-2.18\"></path><path d=\"M5 21a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2\"></path><path d=\"M9 21h1\"></path><path d=\"M9.56 14.44 17 7\"></path><path d=\"M9.56 9.56 12 12\"></path><circle cx=\"8.5\" cy=\"15.5\" r=\"1.5\"></circle><circle cx=\"8.5\" cy=\"8.5\" r=\"1.5\"></circle>",
+        svg = "<path d=\"M14 21h1\"></path><path d=\"m17 17-2.18-2.18\"></path><path d=\"M5 21a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2\"></path><path d=\"M9 21h1\"></path><path d=\"M9.56 14.44 17 7\"></path><path d=\"M9.56 9.56 12 12\"></path><circle cx=\"8.5\" cy=\"15.5\" r=\"1.5\"></circle><circle cx=\"8.5\" cy=\"8.5\" r=\"1.5\"></circle>",
         categories = "text,design,tools,files,development",
         tags = "dashed,dotted,broken line,cut,snippet,chop,stationery,crafts",
         contributors = "danielbayley,eden881"
@@ -14558,7 +14800,7 @@ pub enum LucideGlyph {
     SquareChevronUp,
     #[cfg(any(feature = "arrows", feature = "navigation", feature = "multimedia"))]
     #[strum(props(
-        svg = "<path d=\"M9 14L12 17L15 14\"></path><path d=\"M9 8L12 11L15 8\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
+        svg = "<path d=\"m9 14 3 3 3-3\"></path><path d=\"m9 8 3 3 3-3\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
         categories = "arrows,navigation,multimedia",
         tags = "bottom,descend,page,page down,scroll,jump,south,caret,button,keyboard,skip,end,last page,latest,feed,chat,pagination,fast,media,menu,panel,double-arrow,outlined,border,seek,rewind,controls,fast-forward",
         contributors = "karsa-mistmere,jguddas,AlexandrePhilibert,danielbayley,ericfennis,colebemis,ypotti"
@@ -14566,7 +14808,7 @@ pub enum LucideGlyph {
     SquareChevronsDown,
     #[cfg(any(feature = "arrows", feature = "navigation", feature = "multimedia"))]
     #[strum(props(
-        svg = "<path d=\"M10 9L7 12L10 15\"></path><path d=\"M16 9L13 12L16 15\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
+        svg = "<path d=\"m10 9-3 3 3 3\"></path><path d=\"m16 9-3 3 3 3\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
         categories = "arrows,navigation,multimedia",
         tags = "previous,back,rewind,backward,first,beginning,start,west,music,caret,button,keyboard,menu,panel,pagination,skip,skip-back,seek-back,media-controls,player,playlist,track,chapter,jump,timeline,controls,seek,media",
         contributors = "karsa-mistmere,jguddas,AlexandrePhilibert,danielbayley,ericfennis,colebemis,ypotti"
@@ -14574,7 +14816,7 @@ pub enum LucideGlyph {
     SquareChevronsLeft,
     #[cfg(any(feature = "arrows", feature = "navigation", feature = "multimedia"))]
     #[strum(props(
-        svg = "<path d=\"M14 15L17 12L14 9\"></path><path d=\"M8 15L11 12L8 9\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
+        svg = "<path d=\"m14 15 3-3-3-3\"></path><path d=\"m8 15 3-3-3-3\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
         categories = "arrows,navigation,multimedia",
         tags = "next,forward,skip,fast forward,last,end,east,music,caret,button,keyboard,menu,panel,pagination,jump,seek,seek forward,player control,chapter,track,timeline,navigation control,double arrow,media controls,toolbar,keyboard shortcut,skip-to-end,end-of-list",
         contributors = "karsa-mistmere,jguddas,AlexandrePhilibert,danielbayley,ericfennis,colebemis,ypotti"
@@ -14587,7 +14829,7 @@ pub enum LucideGlyph {
         feature = "layout"
     ))]
     #[strum(props(
-        svg = "<path d=\"M15 10L12 7L9 10\"></path><path d=\"M15 16L12 13L9 16\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
+        svg = "<path d=\"m15 10-3-3-3 3\"></path><path d=\"m15 16-3-3-3 3\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
         categories = "arrows,navigation,multimedia,layout",
         tags = "top,ascend,page,page up,back to top,scroll,jump,north,caret,button,keyboard,skip,pagination,first page,fast,fast scroll,rewind,jump to start,floating action button,anchor,mac,control,ctrl,menu,panel,timeline,start,first,return,double arrow,seek,playlist,floating action",
         contributors = "karsa-mistmere,jguddas,AlexandrePhilibert,danielbayley,ericfennis,colebemis,ypotti"
@@ -14643,7 +14885,7 @@ pub enum LucideGlyph {
     SquareDashedPlus,
     #[cfg(any(feature = "design", feature = "cursors"))]
     #[strum(props(
-        svg = "<path d=\"M14 3h1\"></path><path d=\"M19 3a2 2 0 012 2\"></path><path d=\"m21 21-1.87-1.87\"></path><path d=\"M21 9v1\"></path><path d=\"M3 14v1\"></path><path d=\"M3 9v1\"></path><path d=\"M5 21a2 2 0 01-2-2\"></path><path d=\"M5 3a2 2 0 00-2 2\"></path><path d=\"M9 21h1\"></path><path d=\"M9 3h1\"></path><circle cx=\"17\" cy=\"17\" r=\"3\"></circle>",
+        svg = "<path d=\"M14 3h1\"></path><path d=\"M19 3a2 2 0 0 1 2 2\"></path><path d=\"m21 21-1.87-1.87\"></path><path d=\"M21 9v1\"></path><path d=\"M3 14v1\"></path><path d=\"M3 9v1\"></path><path d=\"M5 21a2 2 0 0 1-2-2\"></path><path d=\"M5 3a2 2 0 0 0-2 2\"></path><path d=\"M9 21h1\"></path><path d=\"M9 3h1\"></path><circle cx=\"17\" cy=\"17\" r=\"3\"></circle>",
         categories = "design,cursors",
         tags = "dashed,dotted,broken line,selection,square,rectangular,marquee,tool,box,region,area,region of interest,search,magnifier,scan,scanning,browsing,finding,find,lookup,query,locate,explore,discover,browse,inspect,examine,investigate,magnifying glass,lens,zoom,inspection,visual search,loupe",
         contributors = "llaenowyd,mishkaio,ericfennis,karsa-mistmere,chessurisme,domarku"
@@ -14667,7 +14909,7 @@ pub enum LucideGlyph {
     SquareDashedTopSolid,
     #[cfg(any(feature = "design", feature = "development", feature = "layout"))]
     #[strum(props(
-        svg = "<path d=\"M14 3h1\"></path><path d=\"m16 16 5 5\"></path><path d=\"M19 3a2 2 0 012 2\"></path><path d=\"m21 16-5 5\"></path><path d=\"M21 9v1\"></path><path d=\"M3 14v1\"></path><path d=\"M3 9v1\"></path><path d=\"M5 21a2 2 0 01-2-2\"></path><path d=\"M5 3a2 2 0 00-2 2\"></path><path d=\"M9 21h1\"></path><path d=\"M9 3h1\"></path>",
+        svg = "<path d=\"M14 3h1\"></path><path d=\"m16 16 5 5\"></path><path d=\"M19 3a2 2 0 0 1 2 2\"></path><path d=\"m21 16-5 5\"></path><path d=\"M21 9v1\"></path><path d=\"M3 14v1\"></path><path d=\"M3 9v1\"></path><path d=\"M5 21a2 2 0 0 1-2-2\"></path><path d=\"M5 3a2 2 0 0 0-2 2\"></path><path d=\"M9 21h1\"></path><path d=\"M9 3h1\"></path>",
         categories = "design,development,layout",
         tags = "dashed,dotted,broken line,selection,square,rectangular,marquee,tool,box,region,area,region of interest,x,remove,delete,cancel,clear,close,discard,dismiss,erase,abort,reject,canceled,cancelled,cancellation,cross,times,ex,×,deny,decline,refuse,disabled,failed,unavailable,error,deselect,unselect,select,border,width,layout,style,design,rectangle,aspect ratio,1:1",
         contributors = "llaenowyd,mishkaio,ericfennis,karsa-mistmere,jguddas,chessurisme,ethanhazel"
@@ -14675,7 +14917,7 @@ pub enum LucideGlyph {
     SquareDashedXCorner,
     #[cfg(any(feature = "design", feature = "development", feature = "layout"))]
     #[strum(props(
-        svg = "<path d=\"M14 21h1\"></path><path d=\"M14 3h1\"></path><path d=\"M19 3a2 2 0 012 2\"></path><path d=\"M21 14v1\"></path><path d=\"M21 19a2 2 0 01-2 2\"></path><path d=\"M21 9v1\"></path><path d=\"M3 14v1\"></path><path d=\"M3 9v1\"></path><path d=\"M5 21a2 2 0 01-2-2\"></path><path d=\"M5 3a2 2 0 00-2 2\"></path><path d=\"m9 15 6-6\"></path><path d=\"M9 21h1\"></path><path d=\"M9 3h1\"></path><path d=\"m9 9 6 6\"></path>",
+        svg = "<path d=\"M14 21h1\"></path><path d=\"M14 3h1\"></path><path d=\"M19 3a2 2 0 0 1 2 2\"></path><path d=\"M21 14v1\"></path><path d=\"M21 19a2 2 0 0 1-2 2\"></path><path d=\"M21 9v1\"></path><path d=\"M3 14v1\"></path><path d=\"M3 9v1\"></path><path d=\"M5 21a2 2 0 0 1-2-2\"></path><path d=\"M5 3a2 2 0 0 0-2 2\"></path><path d=\"m9 15 6-6\"></path><path d=\"M9 21h1\"></path><path d=\"M9 3h1\"></path><path d=\"m9 9 6 6\"></path>",
         categories = "design,development,layout",
         tags = "dashed,dotted,broken line,selection,square,rectangular,marquee,tool,box,region,area,region of interest,x,remove,delete,cancel,clear,close,discard,dismiss,erase,abort,reject,canceled,cancelled,cancellation,cross,times,ex,×,deny,decline,refuse,disabled,failed,unavailable,error,deselect,unselect,select,border,width,layout,style,design,rectangle,aspect ratio,1:1",
         contributors = "llaenowyd,mishkaio,ericfennis,karsa-mistmere,jguddas,chessurisme,ethanhazel"
@@ -14744,7 +14986,7 @@ pub enum LucideGlyph {
         feature = "layout"
     ))]
     #[strum(props(
-        svg = "<path d=\"M12 7v4\"></path><path d=\"M12.35 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v7.35\"></path><path d=\"M15 18h6\"></path><path d=\"M16 7v4.53\"></path><path d=\"M18 21v-6\"></path><path d=\"M8 7v7\"></path>",
+        svg = "<path d=\"M12 7v4\"></path><path d=\"M12.35 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7.35\"></path><path d=\"M15 18h6\"></path><path d=\"M16 7v4.53\"></path><path d=\"M18 21v-6\"></path><path d=\"M8 7v7\"></path>",
         categories = "charts,development,design,layout",
         tags = "board,project,add,create,plus,agile,tickets,issues,productivity,columns,workflow,planning,dashboard,workspace,collaboration,cards",
         contributors = "KesleyDavid,jguddas"
@@ -14768,7 +15010,7 @@ pub enum LucideGlyph {
     SquareLetterA,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M9 12h4.84a2.24 2.24 0 011.52.586 2 2 0 01.00 2.82 2.24 2.24 0 01-1.52.586H9.5a.5.5 0 01-.5-.5v-7a.5.5 0 01.5-.5H13a2 2 0 010 4\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
+        svg = "<path d=\"M9 12h4.84a2.24 2.24 0 0 1 1.52.586 2 2 0 0 1 .001 2.82 2.24 2.24 0 0 1-1.52.586H9.5a.5.5 0 0 1-.5-.5v-7a.5.5 0 0 1 .5-.5H13a2 2 0 0 1 0 4\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
         categories = "letters-digits",
         tags = "strong,emphasis,format,alphabet,character,text,font,typography,uppercase,bold,blood type,byte,computing,b-side,bus,transit",
         contributors = "colebemis,csandman,ericfennis,jguddas,karsa-mistmere"
@@ -14784,7 +15026,7 @@ pub enum LucideGlyph {
     SquareLetterC,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M12 8a4 4 0 010 8H9.41A.41.41 0 019 15.58V8.41A.41.41 0 019.41 8z\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
+        svg = "<path d=\"M12 8a4 4 0 0 1 0 8H9.41A.41.41 0 0 1 9 15.58V8.41A.41.41 0 0 1 9.41 8z\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,drive,gear,diameter,measurement,vitamin,grade,rating",
         contributors = "karsa-mistmere"
@@ -14808,7 +15050,7 @@ pub enum LucideGlyph {
     SquareLetterF,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M12.5 12H15v2.26a.88.88 0 01-.263.65A4 4 0 1112 8h2.5\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
+        svg = "<path d=\"M12.5 12H15v2.26a.88.88 0 0 1-.263.65A4 4 0 1 1 12 8h2.5\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,gravity,g-force,gram,measurement",
         contributors = "karsa-mistmere"
@@ -14832,7 +15074,7 @@ pub enum LucideGlyph {
     SquareLetterI,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M14 8v5.5a1 1 0 01-5 0V13\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
+        svg = "<path d=\"M14 8v5.5a1 1 0 0 1-5 0V13\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,joule,energy,java,javascript,code",
         contributors = "karsa-mistmere"
@@ -14868,7 +15110,7 @@ pub enum LucideGlyph {
     SquareLetterM,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M9 16V8.57a.496.49 0 01.93-.243l4.12 7.43A.496.49 0 0015 15.52V8\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
+        svg = "<path d=\"M9 16V8.57a.496.49 0 0 1 .937-.243l4.12 7.43A.496.49 0 0 0 15 15.52V8\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,north,neutral,gear,new,nitrogen,chemistry,newton,force,sample size,statistics",
         contributors = "karsa-mistmere"
@@ -14888,7 +15130,7 @@ pub enum LucideGlyph {
         feature = "navigation"
     ))]
     #[strum(props(
-        svg = "<path d=\"M12 12h1a2 2 0 000-4H9.5a.5.5 0 00-.5.5V9\"></path><path d=\"M15.34 21H5a2 2 0 01-2-2V8.65\"></path><path d=\"M22 22 2 2\"></path><path d=\"M3.58 3.58A2 2 0 015 3h14a2 2 0 012 2v14a2 2 0 01-.586 1.41\"></path><path d=\"M9 14.65V16\"></path>",
+        svg = "<path d=\"M12 12h1a2 2 0 0 0 0-4H9.5a.5.5 0 0 0-.5.5V9\"></path><path d=\"M15.34 21H5a2 2 0 0 1-2-2V8.65\"></path><path d=\"M22 22 2 2\"></path><path d=\"M3.58 3.58A2 2 0 0 1 5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-.586 1.41\"></path><path d=\"M9 14.65V16\"></path>",
         categories = "letters-digits,transportation,navigation",
         tags = "parking lot,car park,alphabet,character,text,font,typography,uppercase,parking,phosphorus,chemistry,p-value,statistics,piano,soft,music,page,probability,math,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,no parking",
         contributors = "karsa-mistmere,jguddas,danielbayley"
@@ -14924,7 +15166,7 @@ pub enum LucideGlyph {
     SquareLetterR,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"M14.5 8H11a2 2 0 100 4h2a2 2 0 110 4H9\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
+        svg = "<path d=\"M14.5 8H11a2 2 0 1 0 0 4h2a2 2 0 1 1 0 4H9\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,south,small,size,second,time,sulfur,chemistry,save,siemens,electricity",
         contributors = "ericfennis,johnletey,csandman,karsa-mistmere"
@@ -14956,7 +15198,7 @@ pub enum LucideGlyph {
     SquareLetterV,
     #[cfg(feature = "letters_digits")]
     #[strum(props(
-        svg = "<path d=\"m16 8-1.59 7.59a.497.49 0 01-.97.03l-.96-3.27a.5.5 0 00-.959 0l-.96 3.27a.496.49 0 01-.969-.038L8 8\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
+        svg = "<path d=\"m16 8-1.59 7.59a.497.49 0 0 1-.97.03l-.96-3.27a.5.5 0 0 0-.959 0l-.96 3.27a.496.49 0 0 1-.969-.038L8 8\"></path><rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect>",
         categories = "letters-digits",
         tags = "alphabet,character,text,font,typography,uppercase,watt,power,west,width,measurement,tungsten,chemistry,win",
         contributors = "karsa-mistmere"
@@ -14994,6 +15236,14 @@ pub enum LucideGlyph {
         contributors = "danielbayley"
     ))]
     SquareLibrary,
+    #[cfg(any(feature = "text", feature = "layout"))]
+    #[strum(props(
+        svg = "<rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect><path d=\"M12 12h4\"></path><path d=\"M12 16h4\"></path><path d=\"M12 8h4\"></path><path d=\"M8 12h.01\"></path><path d=\"M8 16h.01\"></path><path d=\"M8 8h.01\"></path>",
+        categories = "text,layout",
+        tags = "text,typography,typesetting,formatting,writing,lines,paragraph,options,bullets,unordered,items,menu,navigation,view,toolbar,button",
+        contributors = "karsa-mistmere"
+    ))]
+    SquareList,
     #[cfg(feature = "layout")]
     #[strum(props(
         svg = "<rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect><path d=\"M7 8h10\"></path><path d=\"M7 12h10\"></path><path d=\"M7 16h10\"></path>",
@@ -15020,7 +15270,7 @@ pub enum LucideGlyph {
     SquareMousePointer,
     #[cfg(any(feature = "shapes", feature = "design"))]
     #[strum(props(
-        svg = "<path d=\"M20.4 20.4a2 2 0 01-1.4.6H5a2 2 0 01-2-2V5a2 2 0 01.59-1.41\"></path><path d=\"M21 15.3V5a2 2 0 00-2-2H8.7\"></path><path d=\"M22 22 2 2\"></path>",
+        svg = "<path d=\"M20.4 20.4a2 2 0 0 1-1.4.6H5a2 2 0 0 1-2-2V5a2 2 0 0 1 .59-1.41\"></path><path d=\"M21 15.3V5a2 2 0 0 0-2-2H8.7\"></path><path d=\"M22 22 2 2\"></path>",
         categories = "shapes,design",
         tags = "off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,not,none,stopped,checkbox,unchecked,toggle,negation,form,ui",
         contributors = "colebemis,ericfennis,october-learns"
@@ -15137,7 +15387,7 @@ pub enum LucideGlyph {
     SquarePlay,
     #[cfg(any(feature = "math", feature = "development", feature = "text"))]
     #[strum(props(
-        svg = "<path d=\"M12.35 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v7.35\"></path><path d=\"M15 18h6\"></path><path d=\"M18 15v6\"></path>",
+        svg = "<path d=\"M12.35 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7.35\"></path><path d=\"M15 18h6\"></path><path d=\"M18 15v6\"></path>",
         categories = "math,development,text",
         tags = "plus,add,new,create,+,increase,increment,extra,insert,addition,added,positive,calculate,calculator,button,keyboard,toolbar,maximum,upgrade,operator,join,concatenate,code,coding",
         contributors = "Alberto6677"
@@ -15191,7 +15441,7 @@ pub enum LucideGlyph {
     SquareScissors,
     #[cfg(any(feature = "letters_digits", feature = "text", feature = "math"))]
     #[strum(props(
-        svg = "<rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect><path d=\"M15 9a1 1 0 00-.999-1H9.49a.5.5 0 00-.416.77l1.77 2.67a1 1 0 010 1.10l-1.77 2.67a.5.5 0 00.41.776h4.60a.9.9 0 00.9-.9\"></path>",
+        svg = "<rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect><path d=\"M15 9a1 1 0 0 0-.999-1H9.49a.5.5 0 0 0-.416.77l1.77 2.67a1 1 0 0 1 0 1.10l-1.77 2.67a.5.5 0 0 0 .416.77h4.60a.9.9 0 0 0 .9-.9\"></path>",
         categories = "letters-digits,text,math",
         tags = "alphabet,character,text,font,typography,sum,calculate,formula,math,enumeration,enumerate",
         contributors = "danielbayley"
@@ -15207,28 +15457,12 @@ pub enum LucideGlyph {
     SquareSlash,
     #[cfg(any(feature = "photography", feature = "multimedia", feature = "ai"))]
     #[strum(props(
-        svg = "<path d=\"M11 15H7\"></path><path d=\"M15.41 2.49a.6.6 0 011.18 0l.63 3.33a1.2 1.2 0 00.95.955l3.33.631a.6.6 0 010 1.18l-3.33.63a1.2 1.2 0 00-.955.95l-.631 3.33a.6.6 0 01-1.18 0l-.63-3.33a1.2 1.2 0 00-.956-.955L10.49 8.59a.6.6 0 010-1.18l3.33-.63a1.2 1.2 0 00.95-.956z\"></path><path d=\"M21 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h6\"></path><path d=\"M9 13v4\"></path>",
+        svg = "<path d=\"M11 15H7\"></path><path d=\"M15.41 2.49a.6.6 0 0 1 1.18 0l.63 3.33a1.2 1.2 0 0 0 .956.95l3.33.631a.6.6 0 0 1 0 1.18l-3.33.63a1.2 1.2 0 0 0-.955.95l-.631 3.33a.6.6 0 0 1-1.18 0l-.63-3.33a1.2 1.2 0 0 0-.956-.955L10.49 8.59a.6.6 0 0 1 0-1.18l3.33-.63a1.2 1.2 0 0 0 .955-.956z\"></path><path d=\"M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6\"></path><path d=\"M9 13v4\"></path>",
         categories = "photography,multimedia,ai",
         tags = "sparkle,magic,ai,stars,glitter,shimmer,twinkle,shine,shiny,enchantment,polish,sanitize,artificial intelligence,smart,assistant,automation,generate,enhancement,picture,photo",
         contributors = "colebemis,karsa-mistmere,ericfennis,nananecy"
     ))]
     SquareSparkles,
-    #[cfg(feature = "layout")]
-    #[strum(props(
-        svg = "<path d=\"M12 2v20\"></path><path d=\"M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3\"></path><path d=\"M8 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3\"></path>",
-        categories = "layout",
-        tags = "split,divide",
-        contributors = "Patchethium,ericfennis,jguddas"
-    ))]
-    SquareSplitHorizontal,
-    #[cfg(feature = "layout")]
-    #[strum(props(
-        svg = "<path d=\"M2 12h20\"></path><path d=\"M21 16v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3\"></path><path d=\"M3 8V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3\"></path>",
-        categories = "layout",
-        tags = "split,divide",
-        contributors = "Patchethium,ericfennis,jguddas"
-    ))]
-    SquareSplitVertical,
     #[cfg(feature = "layout")]
     #[strum(props(
         svg = "<rect height=\"18\" rx=\"2\" width=\"18\" x=\"3\" y=\"3\"></rect><rect height=\"8\" rx=\"1\" width=\"8\" x=\"8\" y=\"8\"></rect>",
@@ -15383,7 +15617,7 @@ pub enum LucideGlyph {
     Square,
     #[cfg(feature = "design")]
     #[strum(props(
-        svg = "<path d=\"M16 12v2a2 2 0 0 1-2 2H9a1 1 0 0 0-1 1v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2h0\"></path><path d=\"M4 16a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3a1 1 0 0 1-1 1h-5a2 2 0 0 0-2 2v2\"></path>",
+        svg = "<path d=\"M16 12v2a2 2 0 0 1-2 2H9a1 1 0 0 0-1 1v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2\"></path><path d=\"M4 16a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3a1 1 0 0 1-1 1h-5a2 2 0 0 0-2 2v2\"></path>",
         categories = "design",
         tags = "square,pathfinder,path,exclude,invert,xor,shape,vector",
         contributors = "EthanHazel,jguddas,jamiemlaw,karsa-mistmere"
@@ -15680,7 +15914,7 @@ pub enum LucideGlyph {
     Strikethrough,
     #[cfg(any(feature = "design", feature = "shapes"))]
     #[strum(props(
-        svg = "<path d=\"M14 12h2\"></path><path d=\"M2 12h2\"></path><path d=\"M2 4h18a2 2 0 012 2v12a2 2 0 01-2 2H2\"></path><path d=\"M20 12h2\"></path><path d=\"M8 12h2\"></path>",
+        svg = "<path d=\"M14 12h2\"></path><path d=\"M2 12h2\"></path><path d=\"M2 4h18a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2\"></path><path d=\"M20 12h2\"></path><path d=\"M8 12h2\"></path>",
         categories = "design,shapes",
         tags = "stroke,path,segment,vector,graphics,design,shape,curve,endpoint,flat,flush",
         contributors = "karsa-mistmere"
@@ -15688,7 +15922,7 @@ pub enum LucideGlyph {
     StrokeLineCapButt,
     #[cfg(any(feature = "design", feature = "shapes"))]
     #[strum(props(
-        svg = "<path d=\"M13.99 12H14\"></path><path d=\"M2 12h2\"></path><path d=\"M2 4h12a8 8 0 010 16H2\"></path><path d=\"M8 12h2\"></path>",
+        svg = "<path d=\"M13.99 12H14\"></path><path d=\"M2 12h2\"></path><path d=\"M2 4h12a8 8 0 0 1 0 16H2\"></path><path d=\"M8 12h2\"></path>",
         categories = "design,shapes",
         tags = "stroke,path,segment,vector,graphics,design,shape,curve,endpoint,arc,circular,smooth",
         contributors = "karsa-mistmere"
@@ -15696,7 +15930,7 @@ pub enum LucideGlyph {
     StrokeLineCapRound,
     #[cfg(any(feature = "design", feature = "shapes"))]
     #[strum(props(
-        svg = "<path d=\"M13.99 12H14\"></path><path d=\"M2 12h2\"></path><path d=\"M2 4h18a2 2 0 012 2v12a2 2 0 01-2 2H2\"></path><path d=\"M8 12h2\"></path>",
+        svg = "<path d=\"M13.99 12H14\"></path><path d=\"M2 12h2\"></path><path d=\"M2 4h18a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2\"></path><path d=\"M8 12h2\"></path>",
         categories = "design,shapes",
         tags = "stroke,path,segment,vector,graphics,design,shape,curve,endpoint,projecting,extended,flat",
         contributors = "karsa-mistmere"
@@ -15704,7 +15938,7 @@ pub enum LucideGlyph {
     StrokeLineCapSquare,
     #[cfg(any(feature = "design", feature = "shapes"))]
     #[strum(props(
-        svg = "<path d=\"M11 21v-2.00\"></path><path d=\"M3 3h8.00a2.4 2.4 0 011.70.706l7.58 7.58A2.4 2.4 0 0121 12.99V21\"></path><path d=\"M5 13H3\"></path><path d=\"M9 13h1a1 1 0 011 1v1\"></path>",
+        svg = "<path d=\"M11 21v-2.00\"></path><path d=\"M3 3h8.00a2.4 2.4 0 0 1 1.70.706l7.58 7.58A2.4 2.4 0 0 1 21 12.99V21\"></path><path d=\"M5 13H3\"></path><path d=\"M9 13h1a1 1 0 0 1 1 1v1\"></path>",
         categories = "design,shapes",
         tags = "stroke,path,segment,vector,graphics,design,shape,curve,edge,intersection,angle,chamfer,trim,flat,diagonal",
         contributors = "rrod497,karsa-mistmere"
@@ -15712,7 +15946,7 @@ pub enum LucideGlyph {
     StrokeLineJoinBevel,
     #[cfg(any(feature = "design", feature = "shapes"))]
     #[strum(props(
-        svg = "<path d=\"M11 21v-2.00\"></path><path d=\"M3 3h16a2 2 0 012 2v16\"></path><path d=\"M5 13H3\"></path><path d=\"M9 13h1a1 1 0 011 1v1\"></path>",
+        svg = "<path d=\"M11 21v-2.00\"></path><path d=\"M3 3h16a2 2 0 0 1 2 2v16\"></path><path d=\"M5 13H3\"></path><path d=\"M9 13h1a1 1 0 0 1 1 1v1\"></path>",
         categories = "design,shapes",
         tags = "stroke,path,segment,vector,graphics,design,shape,curve,edge,intersection,angle,sharp,rect",
         contributors = "rrod497,karsa-mistmere"
@@ -15720,7 +15954,7 @@ pub enum LucideGlyph {
     StrokeLineJoinMiter,
     #[cfg(any(feature = "design", feature = "shapes"))]
     #[strum(props(
-        svg = "<path d=\"M11 21v-2.00\"></path><path d=\"M3 3h8a10 10 0 0110 10v8\"></path><path d=\"M5 13H3\"></path><path d=\"M9 13h1a1 1 0 011 1v1\"></path>",
+        svg = "<path d=\"M11 21v-2.00\"></path><path d=\"M3 3h8a10 10 0 0 1 10 10v8\"></path><path d=\"M5 13H3\"></path><path d=\"M9 13h1a1 1 0 0 1 1 1v1\"></path>",
         categories = "design,shapes",
         tags = "stroke,path,segment,vector,graphics,design,shape,curve,edge,intersection,angle,arc,circular,smooth",
         contributors = "rrod497,karsa-mistmere"
@@ -15796,7 +16030,7 @@ pub enum LucideGlyph {
     Sun,
     #[cfg(any(feature = "weather", feature = "time"))]
     #[strum(props(
-        svg = "<path d=\"M12 3v6\"></path><path d=\"M16 17a4 4 0 00-8 0\"></path><path d=\"m19.07 9.93-1.41 1.41\"></path><path d=\"M2 17h2\"></path><path d=\"M20 17h2\"></path><path d=\"M22 21H2\"></path><path d=\"m4.93 9.93 1.41 1.41\"></path><path d=\"m9 6 3-3 3 3\"></path>",
+        svg = "<path d=\"M12 3v6\"></path><path d=\"M16 17a4 4 0 0 0-8 0\"></path><path d=\"m19.07 9.93-1.41 1.41\"></path><path d=\"M2 17h2\"></path><path d=\"M20 17h2\"></path><path d=\"M22 21H2\"></path><path d=\"m4.93 9.93 1.41 1.41\"></path><path d=\"m9 6 3-3 3 3\"></path>",
         categories = "weather,time",
         tags = "weather,time,morning,day",
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere"
@@ -15804,7 +16038,7 @@ pub enum LucideGlyph {
     Sunrise,
     #[cfg(any(feature = "weather", feature = "time"))]
     #[strum(props(
-        svg = "<path d=\"M12 9V3\"></path><path d=\"m15 6-3 3-3-3\"></path><path d=\"M16 17a4 4 0 00-8 0\"></path><path d=\"m19.07 9.93-1.41 1.41\"></path><path d=\"M2 17h2\"></path><path d=\"M20 17h2\"></path><path d=\"M22 21H2\"></path><path d=\"m4.93 9.93 1.41 1.41\"></path>",
+        svg = "<path d=\"M12 9V3\"></path><path d=\"m15 6-3 3-3-3\"></path><path d=\"M16 17a4 4 0 0 0-8 0\"></path><path d=\"m19.07 9.93-1.41 1.41\"></path><path d=\"M2 17h2\"></path><path d=\"M20 17h2\"></path><path d=\"M22 21H2\"></path><path d=\"m4.93 9.93 1.41 1.41\"></path>",
         categories = "weather,time",
         tags = "weather,time,evening,night",
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere"
@@ -15820,7 +16054,7 @@ pub enum LucideGlyph {
     Superscript,
     #[cfg(any(feature = "design", feature = "photography"))]
     #[strum(props(
-        svg = "<path d=\"M11 17a4 4 0 0 1-8 0V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2Z\"></path><path d=\"M16.7 13H19a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H7\"></path><path d=\"M 7 17h.01\"></path><path d=\"m11 8 2.3-2.3a2.4 2.4 0 0 1 3.40.004L18.6 7.6a2.4 2.4 0 0 1 .026 3.43L9.9 19.8\"></path>",
+        svg = "<path d=\"M11 17a4 4 0 0 1-8 0V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2Z\"></path><path d=\"M16.7 13H19a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H7\"></path><path d=\"M7 17h.01\"></path><path d=\"m11 8 2.3-2.3a2.4 2.4 0 0 1 3.40.004L18.6 7.6a2.4 2.4 0 0 1 .026 3.43L9.9 19.8\"></path>",
         categories = "design,photography",
         tags = "colors,colours,swatches,pantone,shades,tint,hue,saturation,brightness,theme,scheme,palette,samples,textile,carpet",
         contributors = "danielbayley"
@@ -15828,7 +16062,7 @@ pub enum LucideGlyph {
     SwatchBook,
     #[cfg(feature = "finance")]
     #[strum(props(
-        svg = "<path d=\"M10 10h7\"></path><path d=\"M10 20V5a1 1 0 011-1h7\"></path><path d=\"M6 16h9\"></path>",
+        svg = "<path d=\"M10 10h7\"></path><path d=\"M10 20V5a1 1 0 0 1 1-1h7\"></path><path d=\"M6 16h9\"></path>",
         categories = "finance",
         tags = "currency,money,cash,banknote,funds,finance,payment,balance,transaction,bill,invoice,receipt,fee,subscription,price,cost,amount,revenue,income,expense,banking,exchange,financial,economy,pricing,prices,monetization",
         contributors = "ericfennis,mittalyashu"
@@ -15848,7 +16082,7 @@ pub enum LucideGlyph {
     SwitchCamera,
     #[cfg(feature = "gaming")]
     #[strum(props(
-        svg = "<path d=\"m11 19-6-6\"></path><path d=\"m5 21-2-2\"></path><path d=\"m8 16-4 4\"></path><path d=\"M9.5 17.5 20.41 6.58A2 2 0 0021 5.17V3h-2.17a2 2 0 00-1.41.586L6.5 14.5\"></path>",
+        svg = "<path d=\"m11 19-6-6\"></path><path d=\"m5 21-2-2\"></path><path d=\"m8 16-4 4\"></path><path d=\"M9.5 17.5 20.41 6.58A2 2 0 0 0 21 5.17V3h-2.17a2 2 0 0 0-1.41.586L6.5 14.5\"></path>",
         categories = "gaming",
         tags = "battle,challenge,combat,duel,fantasy,game,knight,melee,medieval,offense,rpg,sharp,weapon,war,warrior",
         contributors = "karsa-mistmere,jguddas,ericfennis"
@@ -15856,7 +16090,7 @@ pub enum LucideGlyph {
     Sword,
     #[cfg(feature = "gaming")]
     #[strum(props(
-        svg = "<path d=\"m13 19 6-6\"></path><path d=\"M14.5 17.5 3.58 6.58A2 2 0 013 5.17V3h2.17a2 2 0 011.41.586L17.5 14.5\"></path><path d=\"m14.82 6.17 2.58-2.58A2 2 0 0118.82 3H21v2.17a2 2 0 01-.586 1.41l-2.58 2.58\"></path><path d=\"m16 16 4 4\"></path><path d=\"m19 21 2-2\"></path><path d=\"m5 14 4 4\"></path><path d=\"m5 21-2-2\"></path><path d=\"M7.5 16.5 4 20\"></path>",
+        svg = "<path d=\"m13 19 6-6\"></path><path d=\"M14.5 17.5 3.58 6.58A2 2 0 0 1 3 5.17V3h2.17a2 2 0 0 1 1.41.586L17.5 14.5\"></path><path d=\"m14.82 6.17 2.58-2.58A2 2 0 0 1 18.82 3H21v2.17a2 2 0 0 1-.586 1.41l-2.58 2.58\"></path><path d=\"m16 16 4 4\"></path><path d=\"m19 21 2-2\"></path><path d=\"m5 14 4 4\"></path><path d=\"m5 21-2-2\"></path><path d=\"M7.5 16.5 4 20\"></path>",
         categories = "gaming",
         tags = "battle,challenge,combat,conflict,crossed,duel,faction,fantasy,game,melee,medieval,opponent,rivalry,rpg,versus,weapon,war,warrior",
         contributors = "karsa-mistmere,ericfennis,jguddas"
@@ -15928,7 +16162,7 @@ pub enum LucideGlyph {
     TableRowsSplit,
     #[cfg(any(feature = "sports", feature = "gaming"))]
     #[strum(props(
-        svg = "<path d=\"M20.92 15.27A9 9 0 006.63 4.63L4.77 6.49a6 6 0 000 8.48l.267.26a.5.5 0 010 .707l-2.41 2.41a1 1 0 103.00 3l2.42-2.42a.5.5 0 01.70 0l.267.26a6 6 0 006.03 1.48\"></path><path d=\"M3.79 7.79 14 18\"></path><circle cx=\"18\" cy=\"18\" r=\"4\"></circle>",
+        svg = "<path d=\"M20.92 15.27A9 9 0 0 0 6.63 4.63L4.77 6.49a6 6 0 0 0 0 8.48l.267.26a.5.5 0 0 1 0 .707l-2.41 2.41a1 1 0 1 0 3.00 3l2.42-2.42a.5.5 0 0 1 .708 0l.267.26a6 6 0 0 0 6.03 1.48\"></path><path d=\"M3.79 7.79 14 18\"></path><circle cx=\"18\" cy=\"18\" r=\"4\"></circle>",
         categories = "sports,gaming",
         tags = "ping-pong,bat,paddle,racquet,racket,net,bounce,score",
         contributors = "danielbayley,karsa-mistmere"
@@ -15944,7 +16178,7 @@ pub enum LucideGlyph {
     Table,
     #[cfg(any(feature = "devices", feature = "design", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"M5 4a2 2 0 012-2h12a2 2 0 012 2v16a2 2 0 01-2 2h-4.4\"></path><path d=\"M7 18h.01\"></path><rect height=\"14\" rx=\"2\" width=\"8\" x=\"3\" y=\"8\"></rect>",
+        svg = "<path d=\"M5 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2h-4.4\"></path><path d=\"M7 18h.01\"></path><rect height=\"14\" rx=\"2\" width=\"8\" x=\"3\" y=\"8\"></rect>",
         categories = "devices,design,development",
         tags = "device,mobile,screen,display,touchscreen,portable,responsive,phone,cellphone,screens,browser,testing",
         contributors = "danielbayley"
@@ -16064,7 +16298,7 @@ pub enum LucideGlyph {
     Telescope,
     #[cfg(any(feature = "sports", feature = "gaming"))]
     #[strum(props(
-        svg = "<circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"M2 12A10 10 0 0012 2\"></path><path d=\"M22 12a10 10 0 00-10 10\"></path>",
+        svg = "<circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"M2 12A10 10 0 0 0 12 2\"></path><path d=\"M22 12a10 10 0 0 0-10 10\"></path>",
         categories = "sports,gaming",
         tags = "court,racquet,racket,net,deuce,love,bounce",
         contributors = "danielbayley,karsa-mistmere"
@@ -16096,7 +16330,7 @@ pub enum LucideGlyph {
     Terminal,
     #[cfg(feature = "science")]
     #[strum(props(
-        svg = "<path d=\"M21 7 6.82 21.18a2.83 2.83 0 0 1-3.99-.01a2.83 2.83 0 0 1 0-4L17 3\"></path><path d=\"m16 2 6 6\"></path><path d=\"M12 16H4\"></path>",
+        svg = "<path d=\"M21 7 6.82 21.18a2.83 2.83 0 0 1-3.99-.01 2.83 2.83 0 0 1 0-4L17 3\"></path><path d=\"m16 2 6 6\"></path><path d=\"M12 16H4\"></path>",
         categories = "science",
         tags = "tube,vial,phial,flask,ampoule,ampule,lab,chemistry,experiment,test",
         contributors = "danielbayley,karsa-mistmere"
@@ -16104,7 +16338,7 @@ pub enum LucideGlyph {
     TestTubeDiagonal,
     #[cfg(feature = "science")]
     #[strum(props(
-        svg = "<path d=\"M14.5 2v17.5c0 1.4-1.1 2.5-2.5 2.5c-1.4 0-2.5-1.1-2.5-2.5V2\"></path><path d=\"M8.5 2h7\"></path><path d=\"M14.5 16h-5\"></path>",
+        svg = "<path d=\"M14.5 2v17.5c0 1.4-1.1 2.5-2.5 2.5s-2.5-1.1-2.5-2.5V2\"></path><path d=\"M8.5 2h7\"></path><path d=\"M14.5 16h-5\"></path>",
         categories = "science",
         tags = "tube,vial,phial,flask,ampoule,ampule,lab,chemistry,experiment,test",
         contributors = "danielbayley"
@@ -16112,7 +16346,7 @@ pub enum LucideGlyph {
     TestTube,
     #[cfg(feature = "science")]
     #[strum(props(
-        svg = "<path d=\"M9 2v17.5A2.5 2.5 0 0 1 6.5 22A2.5 2.5 0 0 1 4 19.5V2\"></path><path d=\"M20 2v17.5a2.5 2.5 0 0 1-2.5 2.5a2.5 2.5 0 0 1-2.5-2.5V2\"></path><path d=\"M3 2h7\"></path><path d=\"M14 2h7\"></path><path d=\"M9 16H4\"></path><path d=\"M20 16h-5\"></path>",
+        svg = "<path d=\"M9 2v17.5A2.5 2.5 0 0 1 6.5 22 2.5 2.5 0 0 1 4 19.5V2\"></path><path d=\"M20 2v17.5a2.5 2.5 0 0 1-2.5 2.5 2.5 2.5 0 0 1-2.5-2.5V2\"></path><path d=\"M3 2h7\"></path><path d=\"M14 2h7\"></path><path d=\"M9 16H4\"></path><path d=\"M20 16h-5\"></path>",
         categories = "science",
         tags = "tubes,vials,phials,flasks,ampoules,ampules,lab,chemistry,experiment,test",
         contributors = "danielbayley"
@@ -16200,7 +16434,7 @@ pub enum LucideGlyph {
     TextInitial,
     #[cfg(any(feature = "text", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"M12 12H3\"></path><path d=\"M21 5H3\"></path><path d=\"M21.37 14.62a1 1 0 10-3.00-3.00l-5.01 5.01a2 2 0 00-.506.85l-.837 2.87a.5.5 0 00.62.62l2.87-.837a2 2 0 00.85-.506z\"></path><path d=\"M8 19H3\"></path>",
+        svg = "<path d=\"M12 12H3\"></path><path d=\"M21 5H3\"></path><path d=\"M21.37 14.62a1 1 0 1 0-3.00-3.00l-5.01 5.01a2 2 0 0 0-.506.85l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z\"></path><path d=\"M8 19H3\"></path>",
         categories = "text,development",
         tags = "edit,modify,update,revise,amend,create,change,write,writer,writing,pencil,compose,draft,author,annotate,comment,note,draw,sketch,doodle,rename,customize,text,typography,typesetting,formatting,lines,paragraph,quick,autosave,prompt,scratch,authoring",
         contributors = "colebemis,ericfennis,karsa-mistmere,rrod497"
@@ -16256,7 +16490,7 @@ pub enum LucideGlyph {
     ThermometerSun,
     #[cfg(feature = "weather")]
     #[strum(props(
-        svg = "<path d=\"M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z\"></path>",
+        svg = "<path d=\"M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0\"></path>",
         categories = "weather",
         tags = "temperature,celsius,fahrenheit,weather",
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere"
@@ -16264,7 +16498,7 @@ pub enum LucideGlyph {
     Thermometer,
     #[cfg(any(feature = "social", feature = "emoji"))]
     #[strum(props(
-        svg = "<path d=\"M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z\"></path><path d=\"M17 14V2\"></path>",
+        svg = "<path d=\"M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88\"></path><path d=\"M17 14V2\"></path>",
         categories = "social,emoji",
         tags = "dislike,bad,emotion",
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere"
@@ -16272,7 +16506,7 @@ pub enum LucideGlyph {
     ThumbsDown,
     #[cfg(any(feature = "social", feature = "emoji"))]
     #[strum(props(
-        svg = "<path d=\"M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z\"></path><path d=\"M7 10v12\"></path>",
+        svg = "<path d=\"M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88\"></path><path d=\"M7 10v12\"></path>",
         categories = "social,emoji",
         tags = "like,good,emotion,recommend,recommendation",
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere"
@@ -16416,7 +16650,7 @@ pub enum LucideGlyph {
     Toilet,
     #[cfg(any(feature = "gaming", feature = "navigation", feature = "development"))]
     #[strum(props(
-        svg = "<path d=\"M11 10h2\"></path><path d=\"M19 21V10a7 7 0 00-14 0v11\"></path><path d=\"M2 21h20\"></path><path d=\"M9 14h6\"></path>",
+        svg = "<path d=\"M11 10h2\"></path><path d=\"M19 21V10a7 7 0 0 0-14 0v11\"></path><path d=\"M2 21h20\"></path><path d=\"M9 14h6\"></path>",
         categories = "gaming,navigation,development",
         tags = "grave,gravestone,headstone,cemetery,graveyard,death,memorial,funeral,halloween,rip,obituary,deceased,epitaph,mourning,bereavement,condolence,deprecated,retired,archived,decommissioned",
         contributors = "jguddas,ryck"
@@ -16424,7 +16658,7 @@ pub enum LucideGlyph {
     Tombstone,
     #[cfg(any(feature = "tools", feature = "development", feature = "home"))]
     #[strum(props(
-        svg = "<path d=\"M10 15h4\"></path><path d=\"m14.5 4.05.571-1.42a1 1 0 011.3-.558l5 2a1 1 0 01.54.534.88.88 0 01.01.76l-2.33 5.83\"></path><path d=\"M15.63 11a2 2 0 00-.186-.34l-1.17-1.75 1.31-1.65a2 2 0 00-2.10-3.16l-2.03.57-1.17-1.75a2 2 0 00-3.66 1.02l-.086 2.11-2.03.568a2 2 0 00-.155 3.8l1.61.6\"></path><path d=\"M4 12.00A1 1 0 014.99 11H19a1 1 0 011 1v7a2 2 0 01-2 2H6a2 2 0 01-2-2z\"></path>",
+        svg = "<path d=\"M10 15h4\"></path><path d=\"m14.5 4.05.571-1.42a1 1 0 0 1 1.3-.558l5 2a1 1 0 0 1 .549.53.88.88 0 0 1 .01.76l-2.33 5.83\"></path><path d=\"M15.63 11a2 2 0 0 0-.186-.34l-1.17-1.75 1.31-1.65a2 2 0 0 0-2.10-3.16l-2.03.57-1.17-1.75a2 2 0 0 0-3.66 1.02l-.086 2.11-2.03.568a2 2 0 0 0-.155 3.8l1.61.6\"></path><path d=\"M4 12.00A1 1 0 0 1 4.99 11H19a1 1 0 0 1 1 1v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z\"></path>",
         categories = "tools,development,home",
         tags = "tools,maintenance,repair",
         contributors = "AlexNaskida,karsa-mistmere,jguddas"
@@ -16432,7 +16666,7 @@ pub enum LucideGlyph {
     ToolCase,
     #[cfg(any(feature = "tools", feature = "home"))]
     #[strum(props(
-        svg = "<path d=\"M16 12v4\"></path><path d=\"M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2\"></path><path d=\"M17 6a2 2 0 011.41.586l3 3A2 2 0 0122 11v8a2 2 0 01-2 2H4a2 2 0 01-2-2v-8a2 2 0 01.58-1.41l3-3A2 2 0 017 6z\"></path><path d=\"M2 14h20\"></path><path d=\"M8 12v4\"></path>",
+        svg = "<path d=\"M16 12v4\"></path><path d=\"M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2\"></path><path d=\"M17 6a2 2 0 0 1 1.41.586l3 3A2 2 0 0 1 22 11v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 .586-1.41l3-3A2 2 0 0 1 7 6z\"></path><path d=\"M2 14h20\"></path><path d=\"M8 12v4\"></path>",
         categories = "tools,home",
         tags = "toolkit,tools,trunk,chest,box,storage,utility,utilities,container,kit,set,repair,fix,service,maintenance,mechanic,workshop,construction,hardware,equipment,gear,handyman,engineering,craft,diy",
         contributors = "karsa-mistmere"
@@ -16440,7 +16674,7 @@ pub enum LucideGlyph {
     Toolbox,
     #[cfg(any(feature = "home", feature = "travel", feature = "medical"))]
     #[strum(props(
-        svg = "<path d=\"M10 3H8\"></path><path d=\"M14.58 11.41 22 4\"></path><path d=\"M15 11a8 8 0 01-.429.4\"></path><path d=\"m2 22 7-7c1.85-1.85 3.71-1.99 5.57-3.6l-1.98-1.98A2 2 0 0114 6a2 2 0 012-2 2 2 0 013.26-1.55l2.15 2.13\"></path><path d=\"M20 15v4\"></path><path d=\"M22 17h-4\"></path><path d=\"M4 5v4\"></path><path d=\"M6 7H2\"></path><path d=\"M9 2v2\"></path>",
+        svg = "<path d=\"M10 3H8\"></path><path d=\"M14.58 11.41 22 4\"></path><path d=\"M15 11a8 8 0 0 1-.429.4\"></path><path d=\"m2 22 7-7c1.85-1.85 3.71-1.99 5.57-3.6l-1.98-1.98A2 2 0 0 1 14 6a2 2 0 0 1 2-2 2 2 0 0 1 3.26-1.55l2.15 2.13\"></path><path d=\"M20 15v4\"></path><path d=\"M22 17h-4\"></path><path d=\"M4 5v4\"></path><path d=\"M6 7H2\"></path><path d=\"M9 2v2\"></path>",
         categories = "home,travel,medical",
         tags = "dental care,oral hygiene,brushing,teeth,dentist,bathroom,toiletries,personal care,cleaning,bristles,handle,plaque,toothpaste,self care,grooming,sparkle,magic,ai,stars,glitter,shimmer,twinkle,shine,shiny,enchantment,polish,sanitize,artificial intelligence,smart,assistant,automation,generate,enhancement,fresh,clean",
         contributors = "jamiemlaw,karsa-mistmere,jguddas"
@@ -16448,7 +16682,7 @@ pub enum LucideGlyph {
     ToothbrushSparkles,
     #[cfg(any(feature = "home", feature = "travel", feature = "medical"))]
     #[strum(props(
-        svg = "<path d=\"M15 11c-2 2-4 2-6 4l-7 7\"></path><path d=\"m22 4-7.41 7.41-2-2A2 2 0 0114 6c0-.512.19-1.02.586-1.41A2 2 0 0116 4a2 2 0 013.26-1.55l2.15 2.13\"></path>",
+        svg = "<path d=\"M15 11c-2 2-4 2-6 4l-7 7\"></path><path d=\"m22 4-7.41 7.41-2-2A2 2 0 0 1 14 6c0-.512.19-1.02.586-1.41A2 2 0 0 1 16 4a2 2 0 0 1 3.26-1.55l2.15 2.13\"></path>",
         categories = "home,travel,medical",
         tags = "dental care,oral hygiene,brushing,teeth,dentist,bathroom,toiletries,personal care,cleaning,bristles,handle,plaque,toothpaste,self care,grooming",
         contributors = "jamiemlaw,karsa-mistmere"
@@ -16537,7 +16771,7 @@ pub enum LucideGlyph {
     TrafficCone,
     #[cfg(any(feature = "transportation", feature = "logistics"))]
     #[strum(props(
-        svg = "<path d=\"M10 11.34V10\"></path><path d=\"M14 13v-3\"></path><path d=\"M18 17V8a2 2 0 00-2-2H4a2 2 0 00-2 2v7a2 2 0 002 2h2\"></path><path d=\"M22 15v1a1 1 0 01-1 1H10\"></path><path d=\"M6 11.34V10\"></path><circle cx=\"8\" cy=\"17\" r=\"2\"></circle>",
+        svg = "<path d=\"M10 11.34V10\"></path><path d=\"M14 13v-3\"></path><path d=\"M18 17V8a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2\"></path><path d=\"M22 15v1a1 1 0 0 1-1 1H10\"></path><path d=\"M6 11.34V10\"></path><circle cx=\"8\" cy=\"17\" r=\"2\"></circle>",
         categories = "transportation,logistics",
         tags = "tow,shipping,delivery,haulage,vehicle,equipment,freight",
         contributors = "MadsMadsDk,karsa-mistmere"
@@ -16561,7 +16795,7 @@ pub enum LucideGlyph {
     TrainFront,
     #[cfg(any(feature = "transportation", feature = "travel"))]
     #[strum(props(
-        svg = "<path d=\"M2 21h20\"></path><path d=\"M2 3c4 0 11 0 18 7 2 2 4 7 -2 7 H2\"></path><path d=\"M2 9h3a1 1 0 0 1 0 4H2\"></path><path d=\"M9 4c0 4 3 7 11 7\"></path>",
+        svg = "<path d=\"M2 21h20\"></path><path d=\"M2 3c4 0 11 0 18 7 2 2 4 7-2 7H2\"></path><path d=\"M2 9h3a1 1 0 0 1 0 4H2\"></path><path d=\"M9 4c0 4 3 7 11 7\"></path>",
         categories = "transportation,travel",
         tags = "railway,metro,subway,underground,high-speed,bullet,fast,track,line,station,transportation,vehicle,commute,travel,rail,liner,passenger",
         contributors = "SlDo,rrod497,ericfennis"
@@ -16601,7 +16835,7 @@ pub enum LucideGlyph {
     TrashLeaf,
     #[cfg(any(feature = "files", feature = "mail"))]
     #[strum(props(
-        svg = "<path d=\"M10 11v6\"></path><path d=\"M14 17v-3\"></path><path d=\"M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-1.57.768\"></path><path d=\"M19 6v7.34\"></path><path d=\"m2 2 20 20\"></path><path d=\"M21 6h-9.34\"></path><path d=\"M3 6h3\"></path><path d=\"M5 6v14a2 2 0 002 2h10a2 2 0 002-2v-1\"></path>",
+        svg = "<path d=\"M10 11v6\"></path><path d=\"M14 17v-3\"></path><path d=\"M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-1.57.768\"></path><path d=\"M19 6v7.34\"></path><path d=\"m2 2 20 20\"></path><path d=\"M21 6h-9.34\"></path><path d=\"M3 6h3\"></path><path d=\"M5 6v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-1\"></path>",
         categories = "files,mail",
         tags = "minus,remove,delete,cancel,erase,subtract,reduce,clear,exclude,-,empty,deletion,cleanup,junk,garbage,bin,waste,recycle,discard,rubbish,off,disable,hide,restricted,turn off,block,/,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,trash,prevent,locked,protected",
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere,drewcobleRH"
@@ -16633,7 +16867,7 @@ pub enum LucideGlyph {
     TreePalm,
     #[cfg(any(feature = "nature", feature = "sustainability"))]
     #[strum(props(
-        svg = "<path d=\"m17 14 3 3.3a1 1 0 0 1-.7 1.7H4.7a1 1 0 0 1-.7-1.7L7 14h-.3a1 1 0 0 1-.7-1.7L9 9h-.2A1 1 0 0 1 8 7.3L12 3l4 4.3a1 1 0 0 1-.8 1.7H15l3 3.3a1 1 0 0 1-.7 1.7H17Z\"></path><path d=\"M12 22v-3\"></path>",
+        svg = "<path d=\"m17 14 3 3.3a1 1 0 0 1-.7 1.7H4.7a1 1 0 0 1-.7-1.7L7 14h-.3a1 1 0 0 1-.7-1.7L9 9h-.2A1 1 0 0 1 8 7.3L12 3l4 4.3a1 1 0 0 1-.8 1.7H15l3 3.3a1 1 0 0 1-.7 1.7z\"></path><path d=\"M12 22v-3\"></path>",
         categories = "nature,sustainability",
         tags = "tree,pine,forest,park,nature",
         contributors = "karsa-mistmere,jguddas,danielbayley"
@@ -16641,7 +16875,7 @@ pub enum LucideGlyph {
     TreePine,
     #[cfg(any(feature = "nature", feature = "sustainability"))]
     #[strum(props(
-        svg = "<path d=\"M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0Z\"></path><path d=\"M7 16v6\"></path><path d=\"M13 19v3\"></path><path d=\"M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5\"></path>",
+        svg = "<path d=\"M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0\"></path><path d=\"M7 16v6\"></path><path d=\"M13 19v3\"></path><path d=\"M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5\"></path>",
         categories = "nature,sustainability",
         tags = "tree,forest,park,nature",
         contributors = "karsa-mistmere"
@@ -16742,7 +16976,7 @@ pub enum LucideGlyph {
     TubeLotion,
     #[cfg(feature = "finance")]
     #[strum(props(
-        svg = "<path d=\"m14 10-8 4\"></path><path d=\"M14 5 6 9\"></path><path d=\"M18 12a8 8 0 01-7.00 7.93c-.547.07-.997-.385-.997-.937V4\"></path>",
+        svg = "<path d=\"m14 10-8 4\"></path><path d=\"M14 5 6 9\"></path><path d=\"M18 12a8 8 0 0 1-7.00 7.93c-.547.07-.997-.385-.997-.937V4\"></path>",
         categories = "finance",
         tags = "currency,money,cash,banknote,funds,finance,payment,balance,transaction,bill,invoice,receipt,fee,subscription,price,cost,amount,revenue,income,expense,banking,exchange,financial,economy,pricing,prices,monetization",
         contributors = "jamiemlaw"
@@ -16758,7 +16992,7 @@ pub enum LucideGlyph {
     Turntable,
     #[cfg(feature = "animals")]
     #[strum(props(
-        svg = "<path d=\"m12 10 2 4v3a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-3a8 8 0 1 0-16 0v3a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-3l2-4h4Z\"></path><path d=\"M4.82 7.9 8 10\"></path><path d=\"M15.18 7.9 12 10\"></path><path d=\"M16.93 10H20a2 2 0 0 1 0 4H2\"></path>",
+        svg = "<path d=\"m12 10 2 4v3a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-3a8 8 0 1 0-16 0v3a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-3l2-4z\"></path><path d=\"M4.82 7.9 8 10\"></path><path d=\"M15.18 7.9 12 10\"></path><path d=\"M16.93 10H20a2 2 0 0 1 0 4H2\"></path>",
         categories = "animals",
         tags = "animal,pet,tortoise,slow,speed",
         contributors = "danielbayley"
@@ -16830,7 +17064,7 @@ pub enum LucideGlyph {
     Underline,
     #[cfg(any(feature = "text", feature = "arrows"))]
     #[strum(props(
-        svg = "<path d=\"M9 14 4 9l5-5\"></path><path d=\"M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11\"></path>",
+        svg = "<path d=\"M9 14 4 9l5-5\"></path><path d=\"M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5 5.5 5.5 0 0 1-5.5 5.5H11\"></path>",
         categories = "text,arrows",
         tags = "redo,rerun,history,back,return,reverse,revert,direction,u-turn",
         contributors = "lscheibel,danielbayley,karsa-mistmere"
@@ -16918,7 +17152,7 @@ pub enum LucideGlyph {
     UserCog,
     #[cfg(feature = "account")]
     #[strum(props(
-        svg = "<path d=\"M15 15H9a4 4 0 00-4 4v2\"></path><path d=\"M18.98 13v4\"></path><path d=\"M18.98 21h.01\"></path><circle cx=\"12\" cy=\"7\" r=\"4\"></circle>",
+        svg = "<path d=\"M15 15H9a4 4 0 0 0-4 4v2\"></path><path d=\"M18.98 13v4\"></path><path d=\"M18.98 21h.01\"></path><circle cx=\"12\" cy=\"7\" r=\"4\"></circle>",
         categories = "account",
         tags = "user,people,identity,individual,personal,person,account,contact,profile,member,client,participant,guest,customer,username,alert,warning,danger,caution,notice,error,risk,concern,hazard,exclamation mark,exclamation point,!,critical,urgent,severity,punctuation,symbol,flagged,suspicious,reported,violation,moderation,account issue,review",
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere"
@@ -16926,7 +17160,7 @@ pub enum LucideGlyph {
     UserExclamationPoint,
     #[cfg(any(feature = "account", feature = "people", feature = "social"))]
     #[strum(props(
-        svg = "<path d=\"M17 21v-1a2 2 0 00-2-2H9a2 2 0 00-2 2v1\"></path><path d=\"M19 10h1a2 2 0 012 2v1\"></path><path d=\"M5 10H4a2 2 0 00-2 2v1\"></path><circle cx=\"12\" cy=\"11\" r=\"3\"></circle><circle cx=\"18\" cy=\"4\" r=\"2\"></circle><circle cx=\"6\" cy=\"4\" r=\"2\"></circle>",
+        svg = "<path d=\"M17 21v-1a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2v1\"></path><path d=\"M19 10h1a2 2 0 0 1 2 2v1\"></path><path d=\"M5 10H4a2 2 0 0 0-2 2v1\"></path><circle cx=\"12\" cy=\"11\" r=\"3\"></circle><circle cx=\"18\" cy=\"4\" r=\"2\"></circle><circle cx=\"6\" cy=\"4\" r=\"2\"></circle>",
         categories = "account,people,social",
         tags = "user,people,identity,individual,personal,person,account,contact,profile,member,client,participant,guest,customer,username,group,team,community,membership,collaboration,organization,directory,staff,family,ancestry,ancestors,lineage,parents",
         contributors = "karsa-mistmere"
@@ -16990,7 +17224,7 @@ pub enum LucideGlyph {
     UserRoundCheck,
     #[cfg(any(feature = "account", feature = "time", feature = "people"))]
     #[strum(props(
-        svg = "<path d=\"M17 15.5v1.7l1 .625\"></path><path d=\"M2 21a8 8 0 016.89-7.92\"></path><path d=\"M8.98 12.89a5 5 0 116.00-4.67\"></path><circle cx=\"17\" cy=\"17\" r=\"5\"></circle>",
+        svg = "<path d=\"M17 15.5v1.7l1 .625\"></path><path d=\"M2 21a8 8 0 0 1 6.89-7.92\"></path><path d=\"M8.98 12.89a5 5 0 1 1 6.00-4.67\"></path><circle cx=\"17\" cy=\"17\" r=\"5\"></circle>",
         categories = "account,time,people",
         tags = "user,people,identity,individual,personal,person,account,contact,profile,member,client,participant,guest,customer,username,clock,time,hour,minute,second,timestamp,timer,duration,interval,frequency,schedule,deadline,pending,delayed,watch,history,log,recent,activity,session,avatar,badge,reminder,audit",
         contributors = "karsa-mistmere,jamiemlaw,jguddas"
@@ -17006,7 +17240,7 @@ pub enum LucideGlyph {
     UserRoundCog,
     #[cfg(feature = "account")]
     #[strum(props(
-        svg = "<path d=\"M19.99 13v4\"></path><path d=\"M19.99 21H20\"></path><path d=\"M4 21a8 8 0 0111.99-6.93\"></path><circle cx=\"12\" cy=\"8\" r=\"5\"></circle>",
+        svg = "<path d=\"M19.99 13v4\"></path><path d=\"M19.99 21H20\"></path><path d=\"M4 21a8 8 0 0 1 11.99-6.93\"></path><circle cx=\"12\" cy=\"8\" r=\"5\"></circle>",
         categories = "account",
         tags = "user,people,identity,individual,personal,person,account,contact,profile,member,client,participant,guest,customer,username,alert,warning,danger,caution,notice,error,risk,concern,hazard,exclamation mark,exclamation point,!,critical,urgent,severity,punctuation,symbol,flagged,suspicious,reported,violation,moderation,account issue,review",
         contributors = "karsa-mistmere"
@@ -17014,7 +17248,7 @@ pub enum LucideGlyph {
     UserRoundExclamationPoint,
     #[cfg(any(feature = "account", feature = "people", feature = "social"))]
     #[strum(props(
-        svg = "<path d=\"M17 21a5 5 0 00-10 0\"></path><path d=\"M22 10.5a3.5 3.5 0 00-5.50-2.86\"></path><path d=\"M7.50 7.63A3.5 3.5 0 002 10.5\"></path><circle cx=\"12\" cy=\"13\" r=\"3\"></circle><circle cx=\"18.5\" cy=\"4.5\" r=\"2.5\"></circle><circle cx=\"5.5\" cy=\"4.5\" r=\"2.5\"></circle>",
+        svg = "<path d=\"M17 21a5 5 0 0 0-10 0\"></path><path d=\"M22 10.5a3.5 3.5 0 0 0-5.50-2.86\"></path><path d=\"M7.50 7.63A3.5 3.5 0 0 0 2 10.5\"></path><circle cx=\"12\" cy=\"13\" r=\"3\"></circle><circle cx=\"18.5\" cy=\"4.5\" r=\"2.5\"></circle><circle cx=\"5.5\" cy=\"4.5\" r=\"2.5\"></circle>",
         categories = "account,people,social",
         tags = "user,people,identity,individual,personal,person,account,contact,profile,member,client,participant,guest,customer,username,group,team,community,membership,collaboration,organization,directory,staff,family,ancestry,ancestors,lineage,parents",
         contributors = "karsa-mistmere"
@@ -17076,6 +17310,14 @@ pub enum LucideGlyph {
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere"
     ))]
     UserRoundStar,
+    #[cfg(any(feature = "account", feature = "medical"))]
+    #[strum(props(
+        svg = "<path d=\"M12 21a2 2.5 0 0 1 4 0\"></path><path d=\"M14 13.25V18.5\"></path><path d=\"M20 21a8 8 0 0 0-16 0\"></path><path d=\"M8 14.08V19\"></path><circle cx=\"12\" cy=\"8\" r=\"5\"></circle>",
+        categories = "account,medical",
+        tags = "user,people,identity,individual,personal,person,account,contact,profile,member,client,participant,guest,customer,username,doctor,physician,clinician,practitioner,healthcare,medical,medicine,hospital,clinic,stethoscope,health,consultation,examination,diagnosis,care provider,medical staff",
+        contributors = "karsa-mistmere,AdeboyeDN,jamiemlaw,ericfennis"
+    ))]
+    UserRoundStethoscope,
     #[cfg(feature = "account")]
     #[strum(props(
         svg = "<path d=\"m16.5 16.5 5 5\"></path><path d=\"M2 21a8 8 0 0 1 11.53-7.18\"></path><path d=\"m21.5 16.5-5 5\"></path><circle cx=\"10\" cy=\"8\" r=\"5\"></circle>",
@@ -17134,7 +17376,7 @@ pub enum LucideGlyph {
     User,
     #[cfg(any(feature = "account", feature = "people", feature = "social"))]
     #[strum(props(
-        svg = "<path d=\"M12.92 3.04a9 9 0 017.61 6.11\"></path><path d=\"M13 22a2 2 0 012-2h4a2 2 0 012 2\"></path><path d=\"M3 12a2 2 0 012-2h4a2 2 0 012 2\"></path><path d=\"M3.88 15.9a9 9 0 005.24 4.63\"></path><circle cx=\"17\" cy=\"14\" r=\"2\"></circle><circle cx=\"7\" cy=\"4\" r=\"2\"></circle>",
+        svg = "<path d=\"M12.92 3.04a9 9 0 0 1 7.61 6.11\"></path><path d=\"M13 22a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2\"></path><path d=\"M3 12a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2\"></path><path d=\"M3.88 15.9a9 9 0 0 0 5.24 4.63\"></path><circle cx=\"17\" cy=\"14\" r=\"2\"></circle><circle cx=\"7\" cy=\"4\" r=\"2\"></circle>",
         categories = "account,people,social",
         tags = "user,people,identity,individual,personal,person,account,contact,profile,member,client,participant,guest,customer,username,group,collaboration,team,communication,cooperative,workspace,peer-to-peer,p2p,shared,delegation,handoff,coauthor",
         contributors = "rrod497,karsa-mistmere"
@@ -17142,7 +17384,7 @@ pub enum LucideGlyph {
     UsersCollaboration,
     #[cfg(any(feature = "account", feature = "people", feature = "social"))]
     #[strum(props(
-        svg = "<path d=\"M20.45 8.91a9 9 0 00-6.69-5.73\"></path><path d=\"M21 22a4 4 0 00-8 0\"></path><path d=\"M3 12a4 4 0 017.96-.543\"></path><path d=\"M3.88 15.9a9 9 0 005.24 4.63\"></path><circle cx=\"17\" cy=\"15\" r=\"3\"></circle><circle cx=\"7\" cy=\"5\" r=\"3\"></circle>",
+        svg = "<path d=\"M20.45 8.91a9 9 0 0 0-6.69-5.73\"></path><path d=\"M21 22a4 4 0 0 0-8 0\"></path><path d=\"M3 12a4 4 0 0 1 7.96-.543\"></path><path d=\"M3.88 15.9a9 9 0 0 0 5.24 4.63\"></path><circle cx=\"17\" cy=\"15\" r=\"3\"></circle><circle cx=\"7\" cy=\"5\" r=\"3\"></circle>",
         categories = "account,people,social",
         tags = "user,people,identity,individual,personal,person,account,contact,profile,member,client,participant,guest,customer,username,group,collaboration,team,communication,cooperative,workspace,peer-to-peer,p2p,shared,delegation,handoff,coauthor",
         contributors = "rrod497,karsa-mistmere"
@@ -17166,7 +17408,7 @@ pub enum LucideGlyph {
     Users,
     #[cfg(any(feature = "food_beverage", feature = "travel", feature = "navigation"))]
     #[strum(props(
-        svg = "<path d=\"m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8\"></path><path d=\"M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7\"></path><path d=\"m2.1 21.8 6.4-6.3\"></path><path d=\"m19 5-7 7\"></path>",
+        svg = "<path d=\"m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8\"></path><path d=\"M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0zm0 0 7 7\"></path><path d=\"m2.1 21.8 6.4-6.3\"></path><path d=\"m19 5-7 7\"></path>",
         categories = "food-beverage,travel,navigation",
         tags = "fork,knife,cutlery,flatware,tableware,silverware,food,restaurant,meal,breakfast,dinner,supper",
         contributors = "karsa-mistmere"
@@ -17174,7 +17416,7 @@ pub enum LucideGlyph {
     UtensilsCrossed,
     #[cfg(any(feature = "food_beverage", feature = "travel", feature = "navigation"))]
     #[strum(props(
-        svg = "<path d=\"M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2\"></path><path d=\"M7 2v20\"></path><path d=\"M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7\"></path>",
+        svg = "<path d=\"M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2\"></path><path d=\"M7 2v20\"></path><path d=\"M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7\"></path>",
         categories = "food-beverage,travel,navigation",
         tags = "fork,knife,cutlery,flatware,tableware,silverware,food,restaurant,meal,breakfast,dinner,supper",
         contributors = "karsa-mistmere,ericfennis"
@@ -17222,7 +17464,7 @@ pub enum LucideGlyph {
     VectorPolygon,
     #[cfg(any(feature = "shapes", feature = "math", feature = "design"))]
     #[strum(props(
-        svg = "<path d=\"M17.05 4.53a24 24 0 00-10.11 0\"></path><path d=\"M19.46 17.05a24 24 0 000-10.11\"></path><path d=\"M4.53 6.94a24 24 0 000 10.11\"></path><path d=\"M6.94 19.46a24 24 0 0010.11 0\"></path><circle cx=\"19\" cy=\"19\" r=\"2\"></circle><circle cx=\"19\" cy=\"5\" r=\"2\"></circle><circle cx=\"5\" cy=\"19\" r=\"2\"></circle><circle cx=\"5\" cy=\"5\" r=\"2\"></circle>",
+        svg = "<path d=\"M17.05 4.53a24 24 0 0 0-10.11 0\"></path><path d=\"M19.46 17.05a24 24 0 0 0 0-10.11\"></path><path d=\"M4.53 6.94a24 24 0 0 0 0 10.11\"></path><path d=\"M6.94 19.46a24 24 0 0 0 10.11 0\"></path><circle cx=\"19\" cy=\"19\" r=\"2\"></circle><circle cx=\"19\" cy=\"5\" r=\"2\"></circle><circle cx=\"5\" cy=\"19\" r=\"2\"></circle><circle cx=\"5\" cy=\"5\" r=\"2\"></circle>",
         categories = "shapes,math,design",
         tags = "shape,geometry,art,width,height,size,calculate,measure,select,graphics,box",
         contributors = "chessurisme,jguddas"
@@ -17262,7 +17504,7 @@ pub enum LucideGlyph {
     Venus,
     #[cfg(any(feature = "devices", feature = "notifications"))]
     #[strum(props(
-        svg = "<path d=\"M10.65 5H14a2 2 0 012 2v3.34\"></path><path d=\"M16 16v1a2 2 0 01-2 2h-4a2 2 0 01-2-2V8\"></path><path d=\"m2 2 20 20\"></path><path d=\"m2 8 2 2-2 2 2 2-2 2\"></path><path d=\"m22 8-2 2 2 2-2 2 2 2\"></path>",
+        svg = "<path d=\"M10.65 5H14a2 2 0 0 1 2 2v3.34\"></path><path d=\"M16 16v1a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V8\"></path><path d=\"m2 2 20 20\"></path><path d=\"m2 8 2 2-2 2 2 2-2 2\"></path><path d=\"m22 8-2 2 2 2-2 2 2 2\"></path>",
         categories = "devices,notifications",
         tags = "smartphone,notification,rumble,haptic feedback,screen,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,notifications",
         contributors = "lscheibel,ericfennis"
@@ -17325,7 +17567,7 @@ pub enum LucideGlyph {
     View,
     #[cfg(any(feature = "medical", feature = "science", feature = "security"))]
     #[strum(props(
-        svg = "<path d=\"M10.01 10h.01\"></path><path d=\"M12 14.99h.01\"></path><path d=\"M12 22v-3\"></path><path d=\"M12 2v3\"></path><path d=\"M13 22h-2\"></path><path d=\"M13 2h-2\"></path><path d=\"m16.5 19.79-1-1.73\"></path><path d=\"m16.5 4.20-1 1.73\"></path><path d=\"M18.89 13.23a7 7 0 00-8.12-8.12\"></path><path d=\"m19.79 7.5-1.73 1\"></path><path d=\"M2 12h3\"></path><path d=\"M2 13v-2\"></path><path d=\"m2 2 20 20\"></path><path d=\"M22 12h-3\"></path><path d=\"M22 13v-2\"></path><path d=\"m4.20 16.5 1.73-1\"></path><path d=\"m4.20 7.5 1.73 1\"></path><path d=\"M7.05 7.05a7 7 0 009.9 9.9\"></path><path d=\"m7.5 19.79 1-1.73\"></path><path d=\"M9 12h.01\"></path>",
+        svg = "<path d=\"M10.01 10h.01\"></path><path d=\"M12 14.99h.01\"></path><path d=\"M12 22v-3\"></path><path d=\"M12 2v3\"></path><path d=\"M13 22h-2\"></path><path d=\"M13 2h-2\"></path><path d=\"m16.5 19.79-1-1.73\"></path><path d=\"m16.5 4.20-1 1.73\"></path><path d=\"M18.89 13.23a7 7 0 0 0-8.12-8.12\"></path><path d=\"m19.79 7.5-1.73 1\"></path><path d=\"M2 12h3\"></path><path d=\"M2 13v-2\"></path><path d=\"m2 2 20 20\"></path><path d=\"M22 12h-3\"></path><path d=\"M22 13v-2\"></path><path d=\"m4.20 16.5 1.73-1\"></path><path d=\"m4.20 7.5 1.73 1\"></path><path d=\"M7.05 7.05a7 7 0 0 0 9.9 9.9\"></path><path d=\"m7.5 19.79 1-1.73\"></path><path d=\"M9 12h.01\"></path>",
         categories = "medical,science,security",
         tags = "pathogen,infection,disease,illness,contagion,outbreak,pandemic,epidemic,covid,coronavirus,germ,microbe,microorganism,biology,medical,healthcare,malware,cybersecurity,threat,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,antivirus,removed,clean,safe,prevention,quarantine",
         contributors = "karsa-mistmere"
@@ -17397,7 +17639,7 @@ pub enum LucideGlyph {
     Volume,
     #[cfg(feature = "social")]
     #[strum(props(
-        svg = "<path d=\"m9 12 2 2 4-4\"></path><path d=\"M5 7c0-1.1.9-2 2-2h10a2 2 0 0 1 2 2v12H5V7Z\"></path><path d=\"M22 19H2\"></path>",
+        svg = "<path d=\"m9 12 2 2 4-4\"></path><path d=\"M5 7c0-1.1.9-2 2-2h10a2 2 0 0 1 2 2v12H5z\"></path><path d=\"M22 19H2\"></path>",
         categories = "social",
         tags = "vote,poll,ballot,political,social,check,tick",
         contributors = "ptrgast,karsa-mistmere"
@@ -17597,7 +17839,7 @@ pub enum LucideGlyph {
     Weight,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"m2 22 10-10\"></path><path d=\"m16 8-1.17 1.17\"></path><path d=\"M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z\"></path><path d=\"m8 8-.53.53a3.5 3.5 0 0 0 0 4.94L9 15l1.53-1.53c.55-.55.88-1.25.98-1.97\"></path><path d=\"M10.91 5.26c.15-.26.34-.51.56-.73L13 3l1.53 1.53a3.5 3.5 0 0 1 .28 4.62\"></path><path d=\"M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z\"></path><path d=\"M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z\"></path><path d=\"m16 16-.53.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.49 3.49 0 0 1 1.97-.98\"></path><path d=\"M18.74 13.09c.26-.15.51-.34.73-.56L21 11l-1.53-1.53a3.5 3.5 0 0 0-4.62-.28\"></path><line x1=\"2\" x2=\"22\" y1=\"2\" y2=\"22\"></line>",
+        svg = "<path d=\"m2 22 10-10\"></path><path d=\"m16 8-1.17 1.17\"></path><path d=\"M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94\"></path><path d=\"m8 8-.53.53a3.5 3.5 0 0 0 0 4.94L9 15l1.53-1.53c.55-.55.88-1.25.98-1.97\"></path><path d=\"M10.91 5.26c.15-.26.34-.51.56-.73L13 3l1.53 1.53a3.5 3.5 0 0 1 .28 4.62\"></path><path d=\"M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4\"></path><path d=\"M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0\"></path><path d=\"m16 16-.53.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.5 3.5 0 0 1 1.97-.98\"></path><path d=\"M18.74 13.09c.26-.15.51-.34.73-.56L21 11l-1.53-1.53a3.5 3.5 0 0 0-4.62-.28\"></path><line x1=\"2\" x2=\"22\" y1=\"2\" y2=\"22\"></line>",
         categories = "food-beverage",
         tags = "corn,cereal,grain,gluten,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,gluten free,allergy,intolerance,diet",
         contributors = "karsa-mistmere,ericfennis"
@@ -17605,7 +17847,7 @@ pub enum LucideGlyph {
     WheatOff,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M2 22 16 8\"></path><path d=\"M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z\"></path><path d=\"M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z\"></path><path d=\"M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z\"></path><path d=\"M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z\"></path><path d=\"M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z\"></path><path d=\"M15.47 13.47 17 15l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z\"></path><path d=\"M19.47 9.47 21 11l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L13 11l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z\"></path>",
+        svg = "<path d=\"M2 22 16 8\"></path><path d=\"M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94\"></path><path d=\"M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94\"></path><path d=\"M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94\"></path><path d=\"M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4\"></path><path d=\"M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0\"></path><path d=\"M15.47 13.47 17 15l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.5 3.5 0 0 1 4.94 0\"></path><path d=\"M19.47 9.47 21 11l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L13 11l1.53-1.53a3.5 3.5 0 0 1 4.94 0\"></path>",
         categories = "food-beverage",
         tags = "corn,cereal,grain,gluten",
         contributors = "karsa-mistmere"
@@ -17629,7 +17871,7 @@ pub enum LucideGlyph {
     WholeWord,
     #[cfg(any(feature = "connectivity", feature = "devices"))]
     #[strum(props(
-        svg = "<path d=\"m14.30 19.53.92-.382\"></path><path d=\"m15.22 16.85-.923-.383\"></path><path d=\"m16.85 15.22-.383-.923\"></path><path d=\"m16.85 20.77-.383.92\"></path><path d=\"m19.14 15.22.383-.923\"></path><path d=\"m19.53 21.69-.382-.924\"></path><path d=\"M2 8.82a15 15 0 0120 0\"></path><path d=\"m20.77 16.85.924-.383\"></path><path d=\"m20.77 19.14.924.38\"></path><path d=\"M5 12.85a10 10 0 0110.18-2.34\"></path><path d=\"M8.5 16.42a5 5 0 011.99-1.2\"></path><circle cx=\"18\" cy=\"18\" r=\"3\"></circle>",
+        svg = "<path d=\"m14.30 19.53.92-.382\"></path><path d=\"m15.22 16.85-.923-.383\"></path><path d=\"m16.85 15.22-.383-.923\"></path><path d=\"m16.85 20.77-.383.92\"></path><path d=\"m19.14 15.22.383-.923\"></path><path d=\"m19.53 21.69-.382-.924\"></path><path d=\"M2 8.82a15 15 0 0 1 20 0\"></path><path d=\"m20.77 16.85.924-.383\"></path><path d=\"m20.77 19.14.924.38\"></path><path d=\"M5 12.85a10 10 0 0 1 10.18-2.34\"></path><path d=\"M8.5 16.42a5 5 0 0 1 1.99-1.2\"></path><circle cx=\"18\" cy=\"18\" r=\"3\"></circle>",
         categories = "connectivity,devices",
         tags = "connection,signal,wireless,network,cog,cogwheel,gear,pinion,sprocket,settings,configuration,preferences,options,customization,controls,control panel,edit,tools,directory,control",
         contributors = "colebemis,ericfennis,jguddas,karsa-mistmere,luisdlopera"
@@ -17645,7 +17887,7 @@ pub enum LucideGlyph {
     WifiHigh,
     #[cfg(any(feature = "connectivity", feature = "devices", feature = "security"))]
     #[strum(props(
-        svg = "<path d=\"M2 8.82a15 15 0 0120 0\"></path><path d=\"M20 16v-2a2 2 0 00-4 0v2\"></path><path d=\"M5 12.85a10 10 0 018.43-2.75\"></path><path d=\"M8.5 16.42a5 5 0 011.79-1.13\"></path><rect height=\"5\" rx=\"1\" width=\"8\" x=\"14\" y=\"16\"></rect>",
+        svg = "<path d=\"M2 8.82a15 15 0 0 1 20 0\"></path><path d=\"M20 16v-2a2 2 0 0 0-4 0v2\"></path><path d=\"M5 12.85a10 10 0 0 1 8.43-2.75\"></path><path d=\"M8.5 16.42a5 5 0 0 1 1.79-1.13\"></path><rect height=\"5\" rx=\"1\" width=\"8\" x=\"14\" y=\"16\"></rect>",
         categories = "connectivity,devices,security",
         tags = "connection,signal,wireless,network,lock,padlock,private,privacy,protection,password,secure,security,safety,protected,restricted,encrypted,authorization,read-only,blocked,locked,admin,hotspot,ssid,guest,router,access,authentication",
         contributors = "benhaube,colebemis,csandman,ericfennis,jguddas"
@@ -17701,7 +17943,7 @@ pub enum LucideGlyph {
     Wifi,
     #[cfg(any(feature = "weather", feature = "sustainability"))]
     #[strum(props(
-        svg = "<path d=\"M11 3v6\"></path><path d=\"M12.8 20.6A2 2 0 1014 17H2\"></path><path d=\"M17.5 9a2.5 2.5 0 112 4H2\"></path><path d=\"m8 6 3 3 3-3\"></path>",
+        svg = "<path d=\"M11 3v6\"></path><path d=\"M12.8 20.6A2 2 0 1 0 14 17H2\"></path><path d=\"M17.5 9a2.5 2.5 0 1 1 2 4H2\"></path><path d=\"m8 6 3 3 3-3\"></path>",
         categories = "weather,sustainability",
         tags = "weather,air,blow,direction,movement,vertical,downward,downwards,south,descend,page down,pressure",
         contributors = "colebemis,csandman,ericfennis,jamiemlaw"
@@ -17709,7 +17951,7 @@ pub enum LucideGlyph {
     WindArrowDown,
     #[cfg(any(feature = "weather", feature = "sustainability"))]
     #[strum(props(
-        svg = "<path d=\"M11 3v6\"></path><path d=\"M12.8 20.6A2 2 0 1014 17H2\"></path><path d=\"M17.5 9a2.5 2.5 0 112 4H2\"></path><path d=\"m8 6 3-3 3 3\"></path>",
+        svg = "<path d=\"M11 3v6\"></path><path d=\"M12.8 20.6A2 2 0 1 0 14 17H2\"></path><path d=\"M17.5 9a2.5 2.5 0 1 1 2 4H2\"></path><path d=\"m8 6 3-3 3 3\"></path>",
         categories = "weather,sustainability",
         tags = "weather,air,blow,direction,movement,vertical,upward,upwards,north,ascend,page up,pressure,gust,windy,sort,increase",
         contributors = "colebemis,csandman,ericfennis,jamiemlaw,jamesgpearce"
@@ -17725,7 +17967,7 @@ pub enum LucideGlyph {
     Wind,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M8 22h8\"></path><path d=\"M7 10h3m7 0h-1.34\"></path><path d=\"M12 15v7\"></path><path d=\"M7.30 7.30A12.33 12.33 0 0 0 7 10a5 5 0 0 0 7.39 4.39M8.63 2.98C8.75 2.66 8.87 2.34 9 2h6c1.5 4 2 6 2 8 0 .407-.05.80-.145 1.19\"></path><line x1=\"2\" x2=\"22\" y1=\"2\" y2=\"22\"></line>",
+        svg = "<path d=\"M8 22h8\"></path><path d=\"M7 10h3m7 0h-1.34\"></path><path d=\"M12 15v7\"></path><path d=\"M7.30 7.30A12.3 12.3 0 0 0 7 10a5 5 0 0 0 7.39 4.39M8.63 2.98Q8.80 2.51 9 2h6c1.5 4 2 6 2 8q-.001.61-.145 1.19\"></path><line x1=\"2\" x2=\"22\" y1=\"2\" y2=\"22\"></line>",
         categories = "food-beverage",
         tags = "alcohol,beverage,bar,drink,glass,sommelier,vineyard,winery,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line,alcohol free,abstinence,abstaining,teetotalism,allergy,intolerance",
         contributors = "karsa-mistmere,ericfennis"
@@ -17733,7 +17975,7 @@ pub enum LucideGlyph {
     WineOff,
     #[cfg(feature = "food_beverage")]
     #[strum(props(
-        svg = "<path d=\"M8 22h8\"></path><path d=\"M7 10h10\"></path><path d=\"M12 15v7\"></path><path d=\"M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z\"></path>",
+        svg = "<path d=\"M8 22h8\"></path><path d=\"M7 10h10\"></path><path d=\"M12 15v7\"></path><path d=\"M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5\"></path>",
         categories = "food-beverage",
         tags = "alcohol,beverage,bar,drink,glass,sommelier,vineyard,winery",
         contributors = "karsa-mistmere,ericfennis"
@@ -17797,7 +18039,7 @@ pub enum LucideGlyph {
     X,
     #[cfg(any(feature = "photography", feature = "devices"))]
     #[strum(props(
-        svg = "<path d=\"M10.76 5.11 13.44 2.44a1.5 1.5 0 012.47 1.56l-1.63 4.62\"></path><path d=\"m18.88 13.23.672-.672A1.5 1.5 0 0018.5 10h-2.84\"></path><path d=\"m2 2 20 20\"></path><path d=\"m7.94 7.94-3.5 3.49A1.5 1.5 0 005.5 14h4.00a.5.5 0 01.47.666L8.08 20a1.5 1.5 0 002.47 1.56l5.5-5.5\"></path>",
+        svg = "<path d=\"M10.76 5.11 13.44 2.44a1.5 1.5 0 0 1 2.47 1.56l-1.63 4.62\"></path><path d=\"m18.88 13.23.672-.672A1.5 1.5 0 0 0 18.5 10h-2.84\"></path><path d=\"m2 2 20 20\"></path><path d=\"m7.94 7.94-3.5 3.49A1.5 1.5 0 0 0 5.5 14h4.00a.5.5 0 0 1 .471.66L8.08 20a1.5 1.5 0 0 0 2.47 1.56l5.5-5.5\"></path>",
         categories = "photography,devices",
         tags = "flash,camera,lightning,electricity,energy,power,quick,thunder,thunderbolt,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line",
         contributors = "colebemis,karsa-mistmere,ericfennis,kapowaz"
@@ -17805,7 +18047,7 @@ pub enum LucideGlyph {
     ZapOff,
     #[cfg(any(feature = "photography", feature = "weather", feature = "devices"))]
     #[strum(props(
-        svg = "<path d=\"M15.91 4a1.5 1.5 0 00-2.47-1.56l-9 9A1.5 1.5 0 005.5 14h4.00a.5.5 0 01.47.666L8.08 20a1.5 1.5 0 002.47 1.56l9-9A1.5 1.5 0 0018.5 10h-3.99a.5.5 0 01-.472-.667z\"></path>",
+        svg = "<path d=\"M15.91 4a1.5 1.5 0 0 0-2.47-1.56l-9 9A1.5 1.5 0 0 0 5.5 14h4.00a.5.5 0 0 1 .471.66L8.08 20a1.5 1.5 0 0 0 2.47 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.99a.5.5 0 0 1-.472-.667z\"></path>",
         categories = "photography,weather,devices",
         tags = "flash,camera,lightning,electricity,energy,power,quick,thunder,thunderbolt",
         contributors = "colebemis,karsa-mistmere,kapowaz"
@@ -17837,7 +18079,7 @@ pub enum LucideGlyph {
     ZodiacCancer,
     #[cfg(any(feature = "social", feature = "emoji"))]
     #[strum(props(
-        svg = "<path d=\"M11 21a3 3 0 0 0 3-3V6.5a1 1 0 0 0-7 0\"></path><path d=\"M7 19V6a3 3 0 0 0-3-3h0\"></path><circle cx=\"17\" cy=\"17\" r=\"3\"></circle>",
+        svg = "<path d=\"M11 21a3 3 0 0 0 3-3V6.5a1 1 0 0 0-7 0\"></path><path d=\"M7 19V6a3 3 0 0 0-3-3\"></path><circle cx=\"17\" cy=\"17\" r=\"3\"></circle>",
         categories = "social,emoji",
         tags = "goat,mountain,ambition,earth,discipline,astrology,star sign,horoscope,constellation,celestial",
         contributors = "karsa-mistmere,jguddas"
@@ -17869,7 +18111,7 @@ pub enum LucideGlyph {
     ZodiacLibra,
     #[cfg(any(feature = "social", feature = "emoji"))]
     #[strum(props(
-        svg = "<path d=\"M3 10A6.06 6.06 0 0 1 12 10 A6.06 6.06 0 0 0 21 10\"></path><path d=\"M6 3v12a6 6 0 0 0 12 0V3\"></path>",
+        svg = "<path d=\"M3 10a6.06 6.06 0 0 1 9 0 6.06 6.06 0 0 0 9 0\"></path><path d=\"M6 3v12a6 6 0 0 0 12 0V3\"></path>",
         categories = "social,emoji",
         tags = "serpent,snake holder,healing,knowledge,astronomy,astrology,star sign,horoscope,constellation,celestial",
         contributors = "karsa-mistmere"
@@ -17909,7 +18151,7 @@ pub enum LucideGlyph {
     ZodiacTaurus,
     #[cfg(any(feature = "social", feature = "emoji"))]
     #[strum(props(
-        svg = "<path d=\"M11 5.5a1 1 0 0 1 5 0V16a5 5 0 0 0 5 5\"></path><path d=\"M16 11.5a1 1 0 0 1 5 0V16a5 5 0 0 1-5 5\"></path><path d=\"M6 19V6a3 3 0 0 0-3-3h0\"></path><path d=\"M6 5.5a1 1 0 0 1 5 0V19\"></path>",
+        svg = "<path d=\"M11 5.5a1 1 0 0 1 5 0V16a5 5 0 0 0 5 5\"></path><path d=\"M16 11.5a1 1 0 0 1 5 0V16a5 5 0 0 1-5 5\"></path><path d=\"M6 19V6a3 3 0 0 0-3-3\"></path><path d=\"M6 5.5a1 1 0 0 1 5 0V19\"></path>",
         categories = "social,emoji",
         tags = "virgin,maiden,harvest,precision,earth,analysis,astrology,star sign,horoscope,constellation,celestial",
         contributors = "karsa-mistmere,jguddas"
@@ -18686,6 +18928,14 @@ impl LucideGlyph {
     /// Lucide alias `mic-2` of [`LucideGlyph::MicVocal`].
     #[deprecated(note = "renamed to `LucideGlyph::MicVocal`")]
     pub const Mic2: Self = Self::MicVocal;
+    #[cfg(feature = "navigation")]
+    /// Lucide alias `navigation-2-off` of [`LucideGlyph::NavigationVerticalOff`].
+    #[deprecated(note = "renamed to `LucideGlyph::NavigationVerticalOff`")]
+    pub const Navigation2Off: Self = Self::NavigationVerticalOff;
+    #[cfg(feature = "navigation")]
+    /// Lucide alias `navigation-2` of [`LucideGlyph::NavigationVertical`].
+    #[deprecated(note = "renamed to `LucideGlyph::NavigationVertical`")]
+    pub const Navigation2: Self = Self::NavigationVertical;
     #[cfg(any(feature = "shapes", feature = "notifications"))]
     /// Lucide alias `alert-octagon` of [`LucideGlyph::OctagonExclamationPoint`].
     #[deprecated(note = "renamed to `LucideGlyph::OctagonExclamationPoint`")]
@@ -18751,6 +19001,23 @@ impl LucideGlyph {
     /// Lucide alias `edit-2` of [`LucideGlyph::Pen`].
     #[deprecated(note = "renamed to `LucideGlyph::Pen`")]
     pub const Edit2: Self = Self::Pen;
+    #[cfg(any(feature = "accessibility", feature = "people"))]
+    /// Lucide alias `person-standing` of [`LucideGlyph::PersonArmsSpread`].
+    #[deprecated(note = "renamed to `LucideGlyph::PersonArmsSpread`")]
+    pub const PersonStanding: Self = Self::PersonArmsSpread;
+    #[cfg(any(feature = "transportation", feature = "people", feature = "sports"))]
+    /// Lucide alias `bike` of [`LucideGlyph::PersonCycling`].
+    #[deprecated(note = "renamed to `LucideGlyph::PersonCycling`")]
+    pub const Bike: Self = Self::PersonCycling;
+    #[cfg(any(
+        feature = "people",
+        feature = "accessibility",
+        feature = "medical",
+        feature = "transportation"
+    ))]
+    /// Lucide alias `accessibility` of [`LucideGlyph::PersonWheelchairMobility`].
+    #[deprecated(note = "renamed to `LucideGlyph::PersonWheelchairMobility`")]
+    pub const Accessibility: Self = Self::PersonWheelchairMobility;
     #[cfg(feature = "devices")]
     /// Lucide alias `plug-zap-2` of [`LucideGlyph::PlugZap`].
     #[deprecated(note = "renamed to `LucideGlyph::PlugZap`")]
@@ -18919,6 +19186,22 @@ impl LucideGlyph {
     /// Lucide alias `square-centerline-dashed-horizontal` of [`LucideGlyph::SquareAxisDashedVertical`].
     #[deprecated(note = "renamed to `LucideGlyph::SquareAxisDashedVertical`")]
     pub const SquareCenterlineDashedHorizontal: Self = Self::SquareAxisDashedVertical;
+    #[cfg(any(feature = "design", feature = "photography", feature = "layout"))]
+    /// Lucide alias `square-split-vertical` of [`LucideGlyph::SquareAxisHorizontal`].
+    #[deprecated(note = "renamed to `LucideGlyph::SquareAxisHorizontal`")]
+    pub const SquareSplitVertical: Self = Self::SquareAxisHorizontal;
+    #[cfg(any(feature = "design", feature = "photography", feature = "layout"))]
+    /// Lucide alias `split-square-vertical` of [`LucideGlyph::SquareAxisHorizontal`].
+    #[deprecated(note = "renamed to `LucideGlyph::SquareAxisHorizontal`")]
+    pub const SplitSquareVertical: Self = Self::SquareAxisHorizontal;
+    #[cfg(any(feature = "design", feature = "photography", feature = "layout"))]
+    /// Lucide alias `square-split-horizontal` of [`LucideGlyph::SquareAxisVertical`].
+    #[deprecated(note = "renamed to `LucideGlyph::SquareAxisVertical`")]
+    pub const SquareSplitHorizontal: Self = Self::SquareAxisVertical;
+    #[cfg(any(feature = "design", feature = "photography", feature = "layout"))]
+    /// Lucide alias `split-square-horizontal` of [`LucideGlyph::SquareAxisVertical`].
+    #[deprecated(note = "renamed to `LucideGlyph::SquareAxisVertical`")]
+    pub const SplitSquareHorizontal: Self = Self::SquareAxisVertical;
     #[cfg(any(feature = "photography", feature = "multimedia"))]
     /// Lucide alias `album` of [`LucideGlyph::SquareBookmark`].
     #[deprecated(note = "renamed to `LucideGlyph::SquareBookmark`")]
@@ -19132,14 +19415,6 @@ impl LucideGlyph {
     /// Lucide alias `slash-square` of [`LucideGlyph::SquareSlash`].
     #[deprecated(note = "renamed to `LucideGlyph::SquareSlash`")]
     pub const SlashSquare: Self = Self::SquareSlash;
-    #[cfg(feature = "layout")]
-    /// Lucide alias `split-square-horizontal` of [`LucideGlyph::SquareSplitHorizontal`].
-    #[deprecated(note = "renamed to `LucideGlyph::SquareSplitHorizontal`")]
-    pub const SplitSquareHorizontal: Self = Self::SquareSplitHorizontal;
-    #[cfg(feature = "layout")]
-    /// Lucide alias `split-square-vertical` of [`LucideGlyph::SquareSplitVertical`].
-    #[deprecated(note = "renamed to `LucideGlyph::SquareSplitVertical`")]
-    pub const SplitSquareVertical: Self = Self::SquareSplitVertical;
     #[cfg(feature = "development")]
     /// Lucide alias `terminal-square` of [`LucideGlyph::SquareTerminal`].
     #[deprecated(note = "renamed to `LucideGlyph::SquareTerminal`")]
