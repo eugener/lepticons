@@ -1609,6 +1609,14 @@ pub enum LucideGlyph {
         contributors = "karsa-mistmere"
     ))]
     BicepsFlexed,
+    #[cfg(any(feature = "weather", feature = "nature"))]
+    #[strum(props(
+        svg = "<path d=\"M2 14c.6.5 1.2 1 2.5 1 .633 0 1.10-.128 1.5-.32\"></path><path d=\"M2 20c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1\"></path><path d=\"M2 7.38C4.58 5.31 6.39 3 10 3c1.98 0 3.63 1.08 3.94 2.50.06.27-.17.49-.446.49a1 1 0 1 0 0 9c3 0 3-2 6-2 1.3 0 1.9.5 2.5 1\"></path>",
+        categories = "weather,nature",
+        tags = "tsunami,water,sea,ocean,surf,swell,tide,coast,flood,disaster,hazard",
+        contributors = "ericfennis"
+    ))]
+    BigWave,
     #[cfg(any(feature = "text", feature = "development"))]
     #[strum(props(
         svg = "<rect height=\"6\" rx=\"2\" width=\"4\" x=\"14\" y=\"14\"></rect><rect height=\"6\" rx=\"2\" width=\"4\" x=\"6\" y=\"4\"></rect><path d=\"M6 20h4\"></path><path d=\"M14 10h4\"></path><path d=\"M6 14h2v6\"></path><path d=\"M14 4h2v6\"></path>",
@@ -2743,7 +2751,7 @@ pub enum LucideGlyph {
     Calendars,
     #[cfg(any(feature = "photography", feature = "devices", feature = "multimedia"))]
     #[strum(props(
-        svg = "<path d=\"M10 10a2 2 0 11-2-2\"></path><path d=\"M10.00 4.34A6 6 0 0113.65 8H20a2 2 0 012 2v4a2 2 0 01-.767 1.57\"></path><path d=\"M12 14.47V18a2 2 0 01-2 2H5.91a2 2 0 01-2-2v-3.60\"></path><path d=\"M12 16h4\"></path><path d=\"M13.12 13.12a6 6 0 11-8.24-8.24\"></path><path d=\"m2 2 20 20\"></path>",
+        svg = "<path d=\"M10 10a2 2 0 1 1-2-2\"></path><path d=\"M10.00 4.34A6 6 0 0 1 13.65 8H20a2 2 0 0 1 2 2v4a2 2 0 0 1-.767 1.57\"></path><path d=\"M12 14.47V18a2 2 0 0 1-2 2H5.91a2 2 0 0 1-2-2v-3.60\"></path><path d=\"M12 16h4\"></path><path d=\"M13.12 13.12a6 6 0 1 1-8.24-8.24\"></path><path d=\"m2 2 20 20\"></path>",
         categories = "photography,devices,multimedia",
         tags = "camera,video,recording,capture,footage,film,movie,lens,equipment,off,disable,hide,restricted,turn off,block,/,cancel,cancelled,disabled,inactive,unavailable,deactivated,slash,blocked,ban,prohibited,forbidden,disallowed,hidden,invisible,strikethrough,crossed out,diagonal line",
         contributors = "HACENE-IHAB,karsa-mistmere"
@@ -2751,7 +2759,7 @@ pub enum LucideGlyph {
     CamcorderOff,
     #[cfg(any(feature = "photography", feature = "devices", feature = "multimedia"))]
     #[strum(props(
-        svg = "<path d=\"M12 14.47V18a2 2 0 01-2 2H5.91a2 2 0 01-2-2v-3.60\"></path><path d=\"M12 16h8a2 2 0 002-2v-4a2 2 0 00-2-2h-6.34\"></path><circle cx=\"8\" cy=\"10\" r=\"2\"></circle><circle cx=\"8\" cy=\"10\" r=\"6\"></circle>",
+        svg = "<path d=\"M12 14.47V18a2 2 0 0 1-2 2H5.91a2 2 0 0 1-2-2v-3.60\"></path><path d=\"M12 16h8a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-6.34\"></path><circle cx=\"8\" cy=\"10\" r=\"2\"></circle><circle cx=\"8\" cy=\"10\" r=\"6\"></circle>",
         categories = "photography,devices,multimedia",
         tags = "camera,video,recording,capture,footage,film,movie,lens,equipment",
         contributors = "HACENE-IHAB,karsa-mistmere"
@@ -8381,6 +8389,14 @@ pub enum LucideGlyph {
         contributors = "jguddas,karsa-mistmere,danielbayley,UsamaKhan,ajaxjiang96"
     ))]
     HouseCog,
+    #[cfg(any(feature = "buildings", feature = "nature"))]
+    #[strum(props(
+        svg = "<path d=\"m12 16-2.76 1.76a.5.5 0 0 0-.067.79l1.62 1.46a.5.5 0 0 1-.051.78L9 22\"></path><path d=\"m12.96 16.32 1.21-4.53a1 1 0 0 0-.709-1.22l-1.93-.52a1 1 0 0 0-1.22.71l-1.15 4.30\"></path><path d=\"M17.08 17.34a2 2 0 0 1-1.15-.032\"></path><path d=\"m18.21 17.03 1.85-6.91a1.6 1.6 0 0 0-.232-1.33L15.65 2.68a1.6 1.6 0 0 0-2.00-.538l-6.66 3.2a1.6 1.6 0 0 0-.865 1.03L3.81 15\"></path><path d=\"M2 15h6.83a1 1 0 0 1 .316.05l6.77 2.25a2 2 0 0 0 1.15.033L22 16\"></path>",
+        categories = "buildings,nature",
+        tags = "home,living,building,residence,architecture,homepage,earthquake,quake,seismic,tremor,disaster,hazard,damage,fracture,insurance",
+        contributors = "ericfennis"
+    ))]
+    HouseCrackGround,
     #[cfg(any(feature = "home", feature = "buildings"))]
     #[strum(props(
         svg = "<path d=\"M8.62 13.8A2.25 2.25 0 1 1 12 10.83a2.25 2.25 0 1 1 3.38 2.96l-2.62 2.85a.998.99 0 0 1-1.50 0z\"></path><path d=\"M3 10a2 2 0 0 1 .709-1.52l7-6a2 2 0 0 1 2.58 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"></path>",
@@ -10882,19 +10898,19 @@ pub enum LucideGlyph {
         contributors = "jwlinqx,karsa-mistmere"
     ))]
     MoundShovel,
-    #[cfg(feature = "nature")]
+    #[cfg(any(feature = "nature", feature = "travel", feature = "sports"))]
     #[strum(props(
-        svg = "<path d=\"m8 3 4 8 5-5 5 15H2z\"></path><path d=\"M4.14 15.08q3.93-2.35 7.86.42c2.74 1.94 5.49 2 8.23.19\"></path>",
-        categories = "nature",
-        tags = "alpine,climb,snow",
-        contributors = "kerkeslager,ericfennis"
+        svg = "<path d=\"m4.55 12.58 3.16 3.1a1 1 0 0 0 1.47-.082l1.83-2.24a1 1 0 0 1 1.49-.068l1.40 1.43a1 1 0 0 0 1.34.076l3.82-3.11\"></path><path d=\"M9.89 2.55a1 1 0 0 0-1.77-.021l-.06.13-6 17A1 1 0 0 0 3.00 21h18a1 1 0 0 0 .941-1.33l-5-14a1 1 0 0 0-1.71-.296l-1.20 1.99a1 1 0 0 1-1.75-.067z\"></path>",
+        categories = "nature,travel,sports",
+        tags = "climb,hike,rock,peak,summit,terrain,elevation,altitude,landscape,outdoors,wilderness,hiking,trekking,mountaineering,alpine,ridge,cliff,winter,ice,glacier,ski,skiing,snowboarding,resort,cold",
+        contributors = "kerkeslager,ericfennis,karsa-mistmere"
     ))]
     MountainSnow,
-    #[cfg(feature = "nature")]
+    #[cfg(any(feature = "nature", feature = "travel", feature = "sports"))]
     #[strum(props(
-        svg = "<path d=\"m8 3 4 8 5-5 5 15H2z\"></path>",
-        categories = "nature",
-        tags = "climb,hike,rock",
+        svg = "<path d=\"M9.89 2.55a1 1 0 0 0-1.77-.021l-.061.13-6 17A1 1 0 0 0 3 21h18a1 1 0 0 0 .942-1.33l-5-14a1 1 0 0 0-1.71-.296l-1.20 1.99a1 1 0 0 1-1.75-.067z\"></path>",
+        categories = "nature,travel,sports",
+        tags = "climb,hike,rock,peak,summit,terrain,elevation,altitude,landscape,outdoors,wilderness,hiking,trekking,mountaineering,alpine,ridge,cliff",
         contributors = "kerkeslager,ericfennis,danielbayley,karsa-mistmere"
     ))]
     Mountain,
@@ -17206,6 +17222,14 @@ pub enum LucideGlyph {
         contributors = "colebemis,csandman,ericfennis,karsa-mistmere"
     ))]
     UserPlus,
+    #[cfg(feature = "account")]
+    #[strum(props(
+        svg = "<path d=\"M13.15 15H8a4 4 0 0 0-4 4v2\"></path><path d=\"M18.98 21h.01\"></path><path d=\"M19 17.5c.5-1 2-1 2-2.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1\"></path><circle cx=\"11\" cy=\"7\" r=\"4\"></circle>",
+        categories = "account",
+        tags = "user,people,identity,individual,personal,person,account,contact,profile,member,client,participant,guest,customer,username,help,assistance,support,guide,tutorial,manual,faq,hint,query,unknown,unidentified,unspecified,uncertain,unsure,doubt,undetermined,missing,to be determined,mystery,question,question mark,?,quiz,inquiry,enquiry,ask,punctuation,symbol,anonymous,unverified,verification",
+        contributors = "colebemis,csandman,ericfennis,karsa-mistmere"
+    ))]
+    UserQuestionMark,
     #[cfg(any(feature = "account", feature = "people"))]
     #[strum(props(
         svg = "<path d=\"m19 16-3 3\"></path><path d=\"M2 21a8 8 0 0 1 12.66-6.5\"></path><path d=\"M22 19h-6l3 3\"></path><circle cx=\"10\" cy=\"8\" r=\"5\"></circle>",
@@ -17286,6 +17310,14 @@ pub enum LucideGlyph {
         contributors = "karsa-mistmere"
     ))]
     UserRoundPlus,
+    #[cfg(feature = "account")]
+    #[strum(props(
+        svg = "<path d=\"M19.99 21H20\"></path><path d=\"M20 17.5c.5-1 2-1 2-2.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1\"></path><path d=\"M3 21a8 8 0 0 1 11.02-7.40\"></path><circle cx=\"11\" cy=\"8\" r=\"5\"></circle>",
+        categories = "account",
+        tags = "user,people,identity,individual,personal,person,account,contact,profile,member,client,participant,guest,customer,username,help,assistance,support,guide,tutorial,manual,faq,hint,query,unknown,unidentified,unspecified,uncertain,unsure,doubt,undetermined,missing,to be determined,mystery,question,question mark,?,quiz,inquiry,enquiry,ask,punctuation,symbol,anonymous,unverified,verification",
+        contributors = "karsa-mistmere"
+    ))]
+    UserRoundQuestionMark,
     #[cfg(any(feature = "account", feature = "social"))]
     #[strum(props(
         svg = "<circle cx=\"10\" cy=\"8\" r=\"5\"></circle><path d=\"M2 21a8 8 0 0 1 10.43-7.62\"></path><circle cx=\"18\" cy=\"18\" r=\"3\"></circle><path d=\"m22 22-1.9-1.9\"></path>",
@@ -17589,6 +17621,14 @@ pub enum LucideGlyph {
         contributors = "colebemis,karsa-mistmere,ericfennis"
     ))]
     Voicemail,
+    #[cfg(any(feature = "nature", feature = "weather", feature = "travel"))]
+    #[strum(props(
+        svg = "<path d=\"M12 5V2\"></path><path d=\"M19 3a3 3 0 0 0-2.83 2\"></path><path d=\"M2 22c1.81-2.18 3.37-4.49 4.55-7a24.6 24.6 0 0 0 1.79-5.31.856.85 0 0 1 1.26-.566l.88.47a3 3 0 0 0 3.03 0l.878-.47a.856.85 0 0 1 1.26.565A25 25 0 0 0 17.94 16c1.10 2.12 2.48 4.11 4.05 6\"></path><path d=\"M5 3a3 3 0 0 1 2.83 2\"></path><path d=\"M6.55 15H9a2 2 0 0 1 2 2v1a2 2 0 0 0 4 0v-1a1 1 0 0 1 1-1h1.94\"></path>",
+        categories = "nature,weather,travel",
+        tags = "eruption,lava,magma,ash,crater,mountain,geology,disaster,hazard,nature",
+        contributors = "ericfennis,karsa-mistmere"
+    ))]
+    Volcano,
     #[cfg(any(feature = "sports", feature = "travel"))]
     #[strum(props(
         svg = "<path d=\"M11 7a16 16 20 0 1 10.98 4.36\"></path><path d=\"M12 12a13 13 0 0 1-8.66 5\"></path><path d=\"M16.83 13.63a16 16 0 0 1-9.26 7.32\"></path><path d=\"M20.66 17A13 13 0 0 0 12 12a13 13 0 0 1 0-10\"></path><path d=\"M8.17 15.36a16 16 0 0 1-1.71-11.69\"></path><circle cx=\"12\" cy=\"12\" r=\"10\"></circle>",
