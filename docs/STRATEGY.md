@@ -55,7 +55,7 @@ Done:
 1. PR to awesome-leptos (component libraries section) -- listed
 2. crates.io keywords: `icon-picker`, `lucide` on picker crate
 3. README badges: crates.io version, docs.rs, demo link
-4. Custom canonical domain: `lepticons.9bits.cc` (vercel.app 308s to it)
+4. Custom canonical domain: `lepticons.9bits.dev` (`lepticons.9bits.cc` and `lepticons.vercel.app` 308 to it)
 5. DrawIcon lead gif recorded: `docs/assets/drawicon.gif` (5s, 5 glyphs), embedded in the root README
 
 Pending (Phase 5 launch):

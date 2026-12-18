@@ -1,12 +1,12 @@
 [package]
 name = "lepticons-picker"
-version = "0.4.1"
+version = "0.5.0"
 edition = "2021"
 rust-version.workspace = true
 description = "Embeddable icon picker component for Leptos, powered by Lucide icons."
 license = "MIT"
 repository = "https://github.com/eugener/lepticons"
-homepage = "https://lepticons.9bits.cc"
+homepage = "https://lepticons.9bits.dev"
 documentation = "https://docs.rs/lepticons-picker"
 keywords = ["icons", "icon-picker", "lucide", "leptos", "wasm"]
 categories = ["gui", "web-programming"]
@@ -14,7 +14,7 @@ readme = "README.md"
 
 [dependencies]
 leptos = "0.8"
-lepticons = { version = "0.13", path = "../lepticons" }
+lepticons = { version = "0.14", path = "../lepticons" }
 convert_case = { workspace = true }
 web-sys = { version = "0.3", features = [
     "ScrollIntoViewOptions", "ScrollBehavior", "ScrollLogicalPosition",

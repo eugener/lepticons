@@ -100,7 +100,7 @@ When `lepticons-data` ships a new version (new icons, new metadata), every adapt
 
 - `<Icon>` component renders any `LucideGlyph` with the same defaults as `lepticons` (24px, stroke currentColor, stroke-width 1.5)
 - `<CustomIcon>` accepts inline SVG content
-- Published to crates.io with `repository`, `homepage = "https://lepticons.9bits.cc"`, license MIT
+- Published to crates.io with `repository`, `homepage = "https://lepticons.9bits.dev"`, license MIT
 - README documents framework version compatibility (e.g., "Dioxus 0.6.x")
 - Listed in the relevant awesome-{framework} repo
 - One small example in `examples/{framework}/`

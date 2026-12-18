@@ -11,6 +11,7 @@ workspace = true
 [features]
 accessibility = []
 account = []
+ai = []
 animals = []
 arrows = []
 buildings = []
@@ -21,6 +22,7 @@ cursors = []
 default = [
     "accessibility",
     "account",
+    "ai",
     "animals",
     "arrows",
     "buildings",
@@ -31,6 +33,7 @@ default = [
     "design",
     "development",
     "devices",
+    "education",
     "emoji",
     "files",
     "finance",
@@ -38,6 +41,8 @@ default = [
     "gaming",
     "home",
     "layout",
+    "letters_digits",
+    "logistics",
     "mail",
     "math",
     "medical",
@@ -48,7 +53,6 @@ default = [
     "people",
     "photography",
     "science",
-    "seasons",
     "security",
     "shapes",
     "shopping",
@@ -65,6 +69,7 @@ default = [
 design = []
 development = []
 devices = []
+education = []
 emoji = []
 files = []
 finance = []
@@ -72,6 +77,8 @@ food_beverage = []
 gaming = []
 home = []
 layout = []
+letters_digits = []
+logistics = []
 mail = []
 math = []
 medical = []
@@ -82,7 +89,6 @@ notifications = []
 people = []
 photography = []
 science = []
-seasons = []
 security = []
 shapes = []
 shopping = []
@@ -104,7 +110,7 @@ categories = ["graphics"]
 description = "Lucide icon data, search, and categories -- framework-agnostic core for the Lepticons toolkit."
 documentation = "https://docs.rs/lepticons-data"
 edition = "2021"
-homepage = "https://lepticons.9bits.cc"
+homepage = "https://lepticons.9bits.dev"
 keywords = [
     "icons",
     "lucide",
@@ -115,7 +121,7 @@ license = "MIT"
 name = "lepticons-data"
 readme = "README.md"
 repository = "https://github.com/eugener/lepticons"
-version = "0.1.2"
+version = "0.2.0"
 
 [package.rust-version]
 workspace = true

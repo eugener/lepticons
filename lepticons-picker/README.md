@@ -2,7 +2,7 @@
 
 Embeddable icon picker for [Leptos](https://leptos.dev) applications, powered by [Lucide](https://lucide.dev) icons.
 
-Search, browse, and copy 1,900 icons with a drop-in component. Fully keyboard-driven, themable through CSS variables, and persists recent picks to `localStorage`.
+Search, browse, and copy 2,000+ icons with a drop-in component. Fully keyboard-driven, themable through CSS variables, and persists recent picks to `localStorage`.
 
 Part of the [Lepticons](https://github.com/eugener/lepticons) toolkit.
 
@@ -212,7 +212,7 @@ Tailwind users: pass classes via `class`, `cell_class`, `kbd_class`, etc. Inline
 
 ## Demo
 
-[lepticons.9bits.cc/components](https://lepticons.9bits.cc/components) -- inline picker, popover trigger, live theming, keyboard nav, copy-as-code, and MRU.
+[lepticons.9bits.dev/components](https://lepticons.9bits.dev/components) -- inline picker, popover trigger, live theming, keyboard nav, copy-as-code, and MRU.
 
 ## License
 

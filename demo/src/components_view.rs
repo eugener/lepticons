@@ -452,7 +452,7 @@ fn FeatureGrid() -> impl IntoView {
             "Every color, radius, and tooltip is a CSS variable. Try the swatches above.",
         ),
         (
-            LucideGlyph::Accessibility,
+            LucideGlyph::PersonWheelchairMobility,
             "Accessible",
             "ARIA grid, gridcell, dialog, aria-selected. Roving tabindex on cells.",
         ),

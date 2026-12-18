@@ -1,12 +1,12 @@
 [package]
 name = "lepticons-animate"
-version = "0.1.6"
+version = "0.2.0"
 edition = "2021"
 rust-version.workspace = true
 description = "Icon animations for Leptos -- stroke draw-in, spin, pulse, bounce."
 license = "MIT"
 repository = "https://github.com/eugener/lepticons"
-homepage = "https://lepticons.9bits.cc"
+homepage = "https://lepticons.9bits.dev"
 documentation = "https://docs.rs/lepticons-animate"
 keywords = ["icons", "animation", "lucide", "leptos", "svg"]
 categories = ["gui", "web-programming"]
@@ -14,7 +14,7 @@ readme = "README.md"
 
 [dependencies]
 leptos = "0.8"
-lepticons = { version = "0.13", path = "../lepticons" }
+lepticons = { version = "0.14", path = "../lepticons" }
 web-sys = { version = "0.3", features = [
     "SvgElement", "SvgPathElement", "SvgGeometryElement",
     "SvgCircleElement", "SvgLineElement", "SvgPolylineElement",

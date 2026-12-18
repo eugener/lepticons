@@ -264,7 +264,7 @@ fn Page() -> impl IntoView {
                     </div>
 
                     <div class="footer">
-                        <a href="https://lepticons.9bits.cc/">"Demo"</a>
+                        <a href="https://lepticons.9bits.dev/">"Demo"</a>
                         <a href="https://github.com/eugener/lepticons">"GitHub"</a>
                         <a href="https://crates.io/crates/lepticons">"crates.io"</a>
                         <a href="https://github.com/eugener/lepticons/blob/develop/docs/rendering-modes.md">"Rendering modes"</a>
