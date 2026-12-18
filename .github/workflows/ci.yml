@@ -72,3 +72,22 @@ jobs:
       - uses: rustsec/audit-check@v2.0.0
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+
+  # Scheduled workflows (Update Icons) always run the copy that lives on master,
+  # so a fix merged only to develop stays inert until the next release. The icon
+  # total in the weekly PR body was wrong for two months that way. This surfaces
+  # the gap; it does not block, because a pending fix is a normal state.
+  workflow-drift:
+    if: github.base_ref == 'develop' || (github.event_name == 'push' && github.ref_name == 'develop')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Compare .github against master
+        run: |
+          git fetch --no-tags --depth=1 origin master
+          if git diff --quiet FETCH_HEAD -- .github/workflows .github/scripts; then
+            echo "::notice::.github matches master; scheduled workflows run what develop has"
+          else
+            echo "::warning::.github differs from master, which is the copy scheduled workflows run. The diff below reads master -> this branch: lines added here are inert until the next release merge, and lines removed here are already live on master but missing from this branch."
+            git diff --stat FETCH_HEAD -- .github/workflows .github/scripts
+          fi

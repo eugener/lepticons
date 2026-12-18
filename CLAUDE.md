@@ -85,6 +85,11 @@ cd demo && trunk serve
 - `master`: production, push triggers Vercel deploy
 - Tags (`v*`): trigger crates.io publish in order -- `lepticons-data`, `lepticons`, `lepticons-picker`, `lepticons-animate`
 - Weekly automated PR updates `lucide/` submodule
+- Scheduled workflows run the copy on `master`, not `develop`. A fix to
+  `.github/workflows/` or `.github/scripts/` merged only to `develop` does
+  nothing until the next release merge. Land it on `master` directly when it
+  must take effect before then. The `workflow-drift` CI job warns while the two
+  branches disagree.
 
 ## Publishing
 
