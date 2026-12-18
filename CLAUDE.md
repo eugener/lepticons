@@ -50,7 +50,7 @@ cd demo && trunk serve
 ## Design Decisions (do not regress)
 
 - Strum derives (`EnumIter`, `EnumProperty`, `EnumString`, `IntoStaticStr`) for icon metadata
-- Category features, not per-icon features (42 vs 1694)
+- Category features, not per-icon features (45 vs 2186)
 - `OnceLock` for search index and categories cache
 - `inner_html` for SVG content in Icon component
 - `&'static str` from `IntoStaticStr` for `name()`, strum props for `svg()`/`tags_str()`/`categories_str()`
@@ -74,7 +74,7 @@ cd demo && trunk serve
 ## Pitfalls
 
 - `lepticons-data/src/lucide_icon_data.rs` is generated -- never edit, run `codegen` to regenerate
-- `lepticons-data` is `publish = false`; the public surface ships through `lepticons` re-exports
+- `lepticons-data` is published to crates.io before `lepticons`; most users consume it through `lepticons` re-exports
 - `lucide/` is a git submodule -- `git clone --recurse-submodules`
 - `use leptos::ev::*` causes name conflicts (`input`, `reset`, `toggle`) -- use selective imports
 - `TextProp` is Clone not Copy -- clone for dual use, `StoredValue` in reactive closures
