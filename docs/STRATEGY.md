@@ -37,15 +37,16 @@ See individual phase documents:
 - [Phase 7: Animations v2](phase-7-animations-v2.md) -- PLANNED (target `lepticons-animate 0.2.0`)
 - [Phase 8: Data Extraction](phase-8-data-extraction.md) -- COMPLETE (`lepticons-data 0.1.0`, lepticons re-exports preserved)
 - [Phase 9: Framework Adapters](phase-9-framework-adapters.md) -- SPECULATIVE (gated on user signal)
+- [Phase 10: Adoption](phase-10-adoption.md) -- PLANNED (researched 2026-12-18; who uses the crate and why the renderer was refused)
 
 ## Current Versions
 
 | Crate | Version |
 |-------|---------|
-| `lepticons` | 0.13.2 |
-| `lepticons-data` | 0.1.2 |
-| `lepticons-picker` | 0.4.1 |
-| `lepticons-animate` | 0.1.6 |
+| `lepticons` | 0.14.0 |
+| `lepticons-data` | 0.2.0 |
+| `lepticons-picker` | 0.5.0 |
+| `lepticons-animate` | 0.2.0 |
 
 ## Discoverability
 
